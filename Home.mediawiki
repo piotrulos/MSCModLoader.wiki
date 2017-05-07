@@ -4,7 +4,7 @@ Select below:
 For players:
 * [[How to install MSCLoader using MSCPatcher]]
 * [[MSCPatcher explained]]
-* How to install mods
+* [[How to install mods]]
 * How to use In-game tools 
 
 For modders:
