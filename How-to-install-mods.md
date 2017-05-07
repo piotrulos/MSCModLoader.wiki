@@ -1,0 +1,1 @@
+Installing mods is as simple as put downloaded dll file into your mods folder.
