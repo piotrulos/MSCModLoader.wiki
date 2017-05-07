@@ -2,7 +2,8 @@ Welcome to the MSC Mod Loader documentation!
 Select below
 
 For players:
-* How to use MSCPatcher
+* [How to install MSCLoader](https://github.com/piotrulos/MSCModLoader/wiki/How-to-install-MSCLoader-using-MSCPatcher)
+* [MSCPatcher explained](https://github.com/piotrulos/MSCModLoader/wiki/MSCPatcher-explained)
 * How to install mods
 * How to use In-game tools 
 
