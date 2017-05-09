@@ -5,8 +5,8 @@ For players:
 * [[How to install MSCLoader using MSCPatcher]]
 * [[MSCPatcher explained]]
 * [[How to install mods]]
-* How to use In-game tools 
 
 For modders:
-* How to create mod/plugin and configure Visual Studio
-* MSCLoader API
+* [[Install and configure Visual Studio|Install and configure Visual Studio for MSCLoader]]
+* [[How to create Mod|How to create plugin/Mod in Visual Studio]]
+* MSCLoader API (comming soon)
