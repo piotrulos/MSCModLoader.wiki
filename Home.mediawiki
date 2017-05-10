@@ -8,6 +8,7 @@ For players:
 
 For modders:
 * [[Install Visual Studio for MSCLoader]]
+* [[Install template for Visual Studio]]
 * [[How to create Mod|How to create plugin/Mod in Visual Studio]]
 * [[All known playmaker Variables and Events]]
 * MSCLoader API (comming soon)
