@@ -24,6 +24,10 @@ You may also add: `UnityEngine.UI.dll` and `PlayMaker.dll` if you will be using 
 
 ![ok](http://i.imgur.com/S9fLcI8.png)
 
+* Reason for point directly to MSC folder is: you will always have up to date version of .dlls 
 * Click **Add** and then ok on Reference manager and BAM you are good to go.
 
 ![SUPA DUPA](http://i.imgur.com/xy4ZEuv.png)
+
+**NOTE:** When building mod, always make sure you are on **Release** and to prevent included .dlls to copy to output folder, select **copy local** to **false** on them
+![info](http://i.imgur.com/aVX6h5M.png)
