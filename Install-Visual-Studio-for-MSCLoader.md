@@ -11,5 +11,5 @@ Here is how to install basic components for Visual Studio 2017 if you only want 
 1. Go to **Individual Components** and select **.Net Framework 3.5 development tools** (screenshoot below)
 ![install 3](http://i.imgur.com/Kdk0SCw.png)
 1. Now hit install and wait.
-1. After you installed you are good to go next.
+1. After you installed you are good to go [next](https://github.com/piotrulos/MSCModLoader/wiki/Install-template-for-Visual-Studio).
 ![installed](http://i.imgur.com/FCJBZPX.png)
