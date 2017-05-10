@@ -21,3 +21,9 @@ Let's go and create this I named my Mod **TestMod**.
 **These are:** `MSCLoader.dll` and `UnityEngine.dll`
 
 You may also add: `UnityEngine.UI.dll` and `PlayMaker.dll` if you will be using them.
+
+![ok](http://i.imgur.com/S9fLcI8.png)
+
+* Click **Add** and then ok on Reference manager and BAM you are good to go.
+
+![SUPA DUPA](http://i.imgur.com/xy4ZEuv.png)
