@@ -9,6 +9,7 @@ For players:
 For modders:
 * [[Install Visual Studio for MSCLoader]]
 * [[Install template for Visual Studio]]
-* [[How to use templates]]
-* [[All known playmaker Variables and Events]]
+* [[How to use templates|How to use project template]]
+* [[All included item templates]]
 * MSCLoader API (comming soon)
+* [[All known playmaker Variables and Events]]
