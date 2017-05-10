@@ -7,4 +7,9 @@ Here is how to install basic components for Visual Studio 2017 if you only want 
 ![install 1](http://i.imgur.com/J8k5Kgb.png)
 1. You also need **.NET desktop development** and** uncheck** all optional modules, since we don't want them. (screenshoot below)
 ![install 2](http://i.imgur.com/aSIx9J3.png)
-1. 
+1. Since unity uses 3.5 version of .Net framework, we also need that
+1. Go to **Individual Components** and select **.Net Framework 3.5 development tools** (screenshoot below)
+![install 3](http://i.imgur.com/Kdk0SCw.png)
+1. Now hit install and wait.
+1. After you installed you are good to go next.
+![installed](http://i.imgur.com/FCJBZPX.png)
