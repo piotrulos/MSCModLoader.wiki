@@ -5,6 +5,6 @@ To make life easier we made a template. You can manually put them on `C:\Users\[
 ![vsix1](http://i.imgur.com/Z5ZBGFz.png)
 1. Click install
 1. ???
-1. PROFIT! Go and chceck how to use templates
+1. PROFIT! Go and chceck [how to use templates](https://github.com/piotrulos/MSCModLoader/wiki/How-to-use-templates)
 ![vsix2](http://i.imgur.com/fSgNITJ.png)
 
