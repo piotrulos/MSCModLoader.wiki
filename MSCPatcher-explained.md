@@ -15,6 +15,6 @@
 **Mods Location folder** - select where you want to put mod files
 * **My Documents** - Default from 0.1 version, usualy: `C:\Users\[username]\Documents\MySummerCar\Mods\`
 * **Game Folder** - This will put mods folder near game exe, usualy: `\Steam\steamapps\common\My Summer Car\Mods\`
-* **Game Save Folder** - Folder where game store save files, usualy: `C:\Users\[username]\AppData\LocalLow\Royal John Love\My Summer Car\Mods\`
+* **Game Save Folder** - Folder where game store save files, usualy: `C:\Users\[username]\AppData\LocalLow\Amistech\My Summer Car\Mods\`
 
 **Log** - A log from MSCPatcher
