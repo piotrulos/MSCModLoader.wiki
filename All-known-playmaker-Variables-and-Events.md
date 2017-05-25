@@ -1,139 +1,139 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known variables and events.
 
-Date updated: **09.05.2017**
+Date updated: **25.05.2017** 
 
 # Variables
 
-* `AmbientTemperature`
-* `BoltScrewDistance`
-* `BoltingSpeed`
-* `CarMass`
-* `ClockHours`
-* `ClockMinutes`
-* `ClutchWear`
-* `DeathPhysicsForce`
-* `EngineFriction`
-* `EngineMinRPM`
-* `EnginePower`
-* `EnginePowerPerCylinder`
-* `EngineTemp`
-* `EngineTorqPerCylinder`
-* `EngineTorque`
-* `EngineTorqueRPM`
-* `Fuel`
-* `GlobalTime`
-* `InitateWait`
-* `OptionsFFBMultiplier`
-* `OptionsSteeringRotAngle`
-* `ParentingInterval`
-* `PlayerDirtiness`
-* `PlayerDrunk`
-* `PlayerFatigue`
-* `PlayerFines`
-* `PlayerHunger`
-* `PlayerID`
-* `PlayerMoney`
-* `PlayerMovementSpeed`
-* `PlayerNetIncome`
-* `PlayerRaycastDistance`
-* `PlayerThirst`
-* `PlayerUrine`
-* `RPM`
-* `RPMvalmet`
-* `RPMvan`
-* `RadioChannel1SongTime`
-* `RadioFolkSongTime`
-* `SettingsDrawDistance`
-* `SettingsFOV`
-* `SetupEventDelay`
-* `SoundAmbienceIn`
-* `SoundAmbienceMaxVol`
-* `SoundAmbienceOff`
-* `SoundAmbienceVolume`
-* `SpeedKMH`
-* `SpeedValmet`
-* `ToolWrenchSize`
-* `GlobalDay`
-* `OptionsFFBClamp`
-* `OptionsFFBFactor`
-* `OptionsRenderer`
-* `AudioSwear`
-* `GUIassemble`
-* `GUIbuy`
-* `GUIdisassemble`
-* `GUIdrive`
-* `GUIpassenger`
-* `GUIuse`
-* `OptionsAutoClutch`
-* `OptionsFFB`
-* `OptionsFFBInverted`
-* `OptionsFPSCounter`
-* `OptionsPartNames`
-* `OptionsPermaDeath`
-* `OptionsShifter`
-* `OptionsSteeringAid`
-* `PlayerCarControl`
-* `PlayerComputer`
-* `PlayerDrinkOn`
-* `PlayerInMenu`
-* `PlayerMuscleControl`
-* `PlayerPermaDeath`
-* `PlayerSleeps`
-* `PlayerStop`
-* `PlayerVanControl`
-* `PlayerWanted`
-* `RallyDay`
-* `SongImported`
-* `GUIgear`
-* `GUIinteraction`
-* `GUIsubtitle`
-* `GameStartDate`
-* `LeaderboardTimeMode`
-* `PickedPart`
-* `PlayerCurrentVehicle`
-* `PlayerFirstName`
-* `PlayerLastName`
-* `PlayerName`
-* `RallyBestTime`
-* `RallyCurrentTime`
-* `SaveSlot`
-* `Version`
-* `WWWdatabaseURL`
-* `WWWdb_password`
-* `WWWdb_savefile`
-* `WWWdb_username`
-* `PlayerCrashEnergy`
-* `PlayerDir`
-* `AssemblyPart`
-* `AssemblyPoint`
-* `BodyBootlid`
-* `BodyBumperFront`
-* `BodyBumperRear`
-* `BodyDoorLeft`
-* `BodyDoorRight`
-* `BodyFenderLeft`
-* `BodyFenderRight`
-* `BodyHood`
-* `HoistHook`
-* `ItemInHand`
-* `ItemPivot`
-* `LookAtTarget`
-* `Motor`
-* `POV`
-* `RoadCamSpawn`
-* `SavePlayer`
-* `SavePlayerCam`
-* `SongDatabase`
-* `Steam`
-* `TheCar`
-* `VehicleDeadBody`
-* `VehicleSpawn`
-* `MotorJointCar`
-* `MotorJointHoist`
-* `RadioOnAir`
-* `RadioOnFolk`
-* `CarLightsOff`
-* `CarLightsOn`
+* **[FsmFloat]** `AmbientTemperature`
+* **[FsmFloat]** `BoltScrewDistance`
+* **[FsmFloat]** `BoltingSpeed`
+* **[FsmFloat]** `CarMass`
+* **[FsmFloat]** `ClockHours`
+* **[FsmFloat]** `ClockMinutes`
+* **[FsmFloat]** `ClutchWear`
+* **[FsmFloat]** `DeathPhysicsForce`
+* **[FsmFloat]** `EngineFriction`
+* **[FsmFloat]** `EngineMinRPM`
+* **[FsmFloat]** `EnginePower`
+* **[FsmFloat]** `EnginePowerPerCylinder`
+* **[FsmFloat]** `EngineTemp`
+* **[FsmFloat]** `EngineTorqPerCylinder`
+* **[FsmFloat]** `EngineTorque`
+* **[FsmFloat]** `EngineTorqueRPM`
+* **[FsmFloat]** `Fuel`
+* **[FsmFloat]** `GlobalTime`
+* **[FsmFloat]** `InitateWait`
+* **[FsmFloat]** `OptionsFFBMultiplier`
+* **[FsmFloat]** `OptionsSteeringRotAngle`
+* **[FsmFloat]** `ParentingInterval`
+* **[FsmFloat]** `PlayerDirtiness`
+* **[FsmFloat]** `PlayerDrunk`
+* **[FsmFloat]** `PlayerFatigue`
+* **[FsmFloat]** `PlayerFines`
+* **[FsmFloat]** `PlayerHunger`
+* **[FsmFloat]** `PlayerID`
+* **[FsmFloat]** `PlayerMoney`
+* **[FsmFloat]** `PlayerMovementSpeed`
+* **[FsmFloat]** `PlayerNetIncome`
+* **[FsmFloat]** `PlayerRaycastDistance`
+* **[FsmFloat]** `PlayerThirst`
+* **[FsmFloat]** `PlayerUrine`
+* **[FsmFloat]** `RPM`
+* **[FsmFloat]** `RPMvalmet`
+* **[FsmFloat]** `RPMvan`
+* **[FsmFloat]** `RadioChannel1SongTime`
+* **[FsmFloat]** `RadioFolkSongTime`
+* **[FsmFloat]** `SettingsDrawDistance`
+* **[FsmFloat]** `SettingsFOV`
+* **[FsmFloat]** `SetupEventDelay`
+* **[FsmFloat]** `SoundAmbienceIn`
+* **[FsmFloat]** `SoundAmbienceMaxVol`
+* **[FsmFloat]** `SoundAmbienceOff`
+* **[FsmFloat]** `SoundAmbienceVolume`
+* **[FsmFloat]** `SpeedKMH`
+* **[FsmFloat]** `SpeedValmet`
+* **[FsmFloat]** `ToolWrenchSize`
+* **[FsmInt]** `GlobalDay`
+* **[FsmInt]** `OptionsFFBClamp`
+* **[FsmInt]** `OptionsFFBFactor`
+* **[FsmInt]** `OptionsRenderer`
+* **[FsmBool]** `AudioSwear`
+* **[FsmBool]** `GUIassemble`
+* **[FsmBool]** `GUIbuy`
+* **[FsmBool]** `GUIdisassemble`
+* **[FsmBool]** `GUIdrive`
+* **[FsmBool]** `GUIpassenger`
+* **[FsmBool]** `GUIuse`
+* **[FsmBool]** `OptionsAutoClutch`
+* **[FsmBool]** `OptionsFFB`
+* **[FsmBool]** `OptionsFFBInverted`
+* **[FsmBool]** `OptionsFPSCounter`
+* **[FsmBool]** `OptionsPartNames`
+* **[FsmBool]** `OptionsPermaDeath`
+* **[FsmBool]** `OptionsShifter`
+* **[FsmBool]** `OptionsSteeringAid`
+* **[FsmBool]** `PlayerCarControl`
+* **[FsmBool]** `PlayerComputer`
+* **[FsmBool]** `PlayerDrinkOn`
+* **[FsmBool]** `PlayerInMenu`
+* **[FsmBool]** `PlayerMuscleControl`
+* **[FsmBool]** `PlayerPermaDeath`
+* **[FsmBool]** `PlayerSleeps`
+* **[FsmBool]** `PlayerStop`
+* **[FsmBool]** `PlayerVanControl`
+* **[FsmBool]** `PlayerWanted`
+* **[FsmBool]** `RallyDay`
+* **[FsmBool]** `SongImported`
+* **[FsmString]** `GUIgear`
+* **[FsmString]** `GUIinteraction`
+* **[FsmString]** `GUIsubtitle`
+* **[FsmString]** `GameStartDate`
+* **[FsmString]** `LeaderboardTimeMode`
+* **[FsmString]** `PickedPart`
+* **[FsmString]** `PlayerCurrentVehicle`
+* **[FsmString]** `PlayerFirstName`
+* **[FsmString]** `PlayerLastName`
+* **[FsmString]** `PlayerName`
+* **[FsmString]** `RallyBestTime`
+* **[FsmString]** `RallyCurrentTime`
+* **[FsmString]** `SaveSlot`
+* **[FsmString]** `Version`
+* **[FsmString]** `WWWdatabaseURL`
+* **[FsmString]** `WWWdb_password`
+* **[FsmString]** `WWWdb_savefile`
+* **[FsmString]** `WWWdb_username`
+* **[FsmVector3]** `PlayerCrashEnergy`
+* **[FsmVector3]** `PlayerDir`
+* **[FsmGameObject]** `AssemblyPart`
+* **[FsmGameObject]** `AssemblyPoint`
+* **[FsmGameObject]** `BodyBootlid`
+* **[FsmGameObject]** `BodyBumperFront`
+* **[FsmGameObject]** `BodyBumperRear`
+* **[FsmGameObject]** `BodyDoorLeft`
+* **[FsmGameObject]** `BodyDoorRight`
+* **[FsmGameObject]** `BodyFenderLeft`
+* **[FsmGameObject]** `BodyFenderRight`
+* **[FsmGameObject]** `BodyHood`
+* **[FsmGameObject]** `HoistHook`
+* **[FsmGameObject]** `ItemInHand`
+* **[FsmGameObject]** `ItemPivot`
+* **[FsmGameObject]** `LookAtTarget`
+* **[FsmGameObject]** `Motor`
+* **[FsmGameObject]** `POV`
+* **[FsmGameObject]** `RoadCamSpawn`
+* **[FsmGameObject]** `SavePlayer`
+* **[FsmGameObject]** `SavePlayerCam`
+* **[FsmGameObject]** `SongDatabase`
+* **[FsmGameObject]** `Steam`
+* **[FsmGameObject]** `TheCar`
+* **[FsmGameObject]** `VehicleDeadBody`
+* **[FsmGameObject]** `VehicleSpawn`
+* **[FsmObject]** `MotorJointCar`
+* **[FsmObject]** `MotorJointHoist`
+* **[FsmObject]** `RadioOnAir`
+* **[FsmObject]** `RadioOnFolk`
+* **[FsmMaterial]** `CarLightsOff`
+* **[FsmMaterial]** `CarLightsOn`
 
 
 # Events
@@ -213,4 +213,5 @@ Date updated: **09.05.2017**
 * `GLOBALEVENT`
 * `HANDBRAKE`
 
-
+# Change Log
+25.05.2017 - Added type for variables
