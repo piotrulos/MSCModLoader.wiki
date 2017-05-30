@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known variables and events.
 
-Date updated: **25.05.2017** 
+Date updated: **30.05.2017** 
 
 # Variables
 
@@ -30,6 +30,7 @@ Date updated: **25.05.2017**
 * **[FsmFloat]** `PlayerDrunk`
 * **[FsmFloat]** `PlayerFatigue`
 * **[FsmFloat]** `PlayerFines`
+* **[FsmFloat]** `PlayerFinesDay`
 * **[FsmFloat]** `PlayerHunger`
 * **[FsmFloat]** `PlayerID`
 * **[FsmFloat]** `PlayerMoney`
@@ -57,6 +58,7 @@ Date updated: **25.05.2017**
 * **[FsmInt]** `OptionsFFBClamp`
 * **[FsmInt]** `OptionsFFBFactor`
 * **[FsmInt]** `OptionsRenderer`
+* **[FsmInt]** `PlayerCopChecksum`
 * **[FsmBool]** `AudioSwear`
 * **[FsmBool]** `GUIassemble`
 * **[FsmBool]** `GUIbuy`
@@ -90,6 +92,7 @@ Date updated: **25.05.2017**
 * **[FsmString]** `GameStartDate`
 * **[FsmString]** `LeaderboardTimeMode`
 * **[FsmString]** `PickedPart`
+* **[FsmString]** `PlayerBBSHandle`
 * **[FsmString]** `PlayerCurrentVehicle`
 * **[FsmString]** `PlayerFirstName`
 * **[FsmString]** `PlayerLastName`
@@ -214,4 +217,5 @@ Date updated: **25.05.2017**
 * `HANDBRAKE`
 
 # Change Log
+30.05.2017 - Added 3 new variables from 29.05 update (`PlayerFinesDay`, `PlayerCopChecksum`, `PlayerBBSHandle`)
 25.05.2017 - Added type for variables
