@@ -217,5 +217,5 @@ Date updated: **30.05.2017**
 * `HANDBRAKE`
 
 # Change Log
-30.05.2017 - Added 3 new variables from 29.05 update (`PlayerFinesDay`, `PlayerCopChecksum`, `PlayerBBSHandle`)
-25.05.2017 - Added type for variables
+**30.05.2017** - Added 3 new variables from 29.05 update (`PlayerFinesDay`, `PlayerCopChecksum`, `PlayerBBSHandle`)  
+**25.05.2017** - Added type for variables  
