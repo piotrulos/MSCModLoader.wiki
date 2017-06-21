@@ -220,6 +220,6 @@ Date updated: **21.06.2017**
 * `DANCE`
 
 # Change Log
-**21.06.2017** - Added new variable from 20.06 update (`InterfaceMute`) and 2 new events (`DANCEOFF`,`DANCE`) 
-**30.05.2017** - Added 3 new variables from 29.05 update (`PlayerFinesDay`, `PlayerCopChecksum`, `PlayerBBSHandle`)  
-**25.05.2017** - Added type for variables  
+**21.06.2017** - Added new variable from 20.06 update (`InterfaceMute`) and 2 new events (`DANCEOFF`,`DANCE`)     
+**30.05.2017** - Added 3 new variables from 29.05 update (`PlayerFinesDay`, `PlayerCopChecksum`, `PlayerBBSHandle`)    
+**25.05.2017** - Added type for variables   
