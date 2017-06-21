@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known variables and events.
 
-Date updated: **30.05.2017** 
+Date updated: **21.06.2017** 
 
 # Variables
 
@@ -66,6 +66,7 @@ Date updated: **30.05.2017**
 * **[FsmBool]** `GUIdrive`
 * **[FsmBool]** `GUIpassenger`
 * **[FsmBool]** `GUIuse`
+* **[FsmBool]** `InterfaceMute`
 * **[FsmBool]** `OptionsAutoClutch`
 * **[FsmBool]** `OptionsFFB`
 * **[FsmBool]** `OptionsFFBInverted`
@@ -215,7 +216,10 @@ Date updated: **30.05.2017**
 * `ENDCHASE`
 * `GLOBALEVENT`
 * `HANDBRAKE`
+* `DANCEOFF`
+* `DANCE`
 
 # Change Log
+**21.06.2017** - Added new variable from 20.06 update (`InterfaceMute`) and 2 new events (`DANCEOFF`,`DANCE`) 
 **30.05.2017** - Added 3 new variables from 29.05 update (`PlayerFinesDay`, `PlayerCopChecksum`, `PlayerBBSHandle`)  
 **25.05.2017** - Added type for variables  
