@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known variables and events.
 
-Date updated: **21.06.2017** 
+Date updated: **04.08.2017** 
 
 # Variables
 
@@ -78,6 +78,7 @@ Date updated: **21.06.2017**
 * **[FsmBool]** `PlayerCarControl`
 * **[FsmBool]** `PlayerComputer`
 * **[FsmBool]** `PlayerDrinkOn`
+* **[FsmBool]** `PlayerHasRatchet`
 * **[FsmBool]** `PlayerInMenu`
 * **[FsmBool]** `PlayerMuscleControl`
 * **[FsmBool]** `PlayerPermaDeath`
@@ -106,6 +107,7 @@ Date updated: **21.06.2017**
 * **[FsmString]** `WWWdb_password`
 * **[FsmString]** `WWWdb_savefile`
 * **[FsmString]** `WWWdb_username`
+* **[FsmVector3]** `GarbageSpawnPos`
 * **[FsmVector3]** `PlayerCrashEnergy`
 * **[FsmVector3]** `PlayerDir`
 * **[FsmGameObject]** `AssemblyPart`
@@ -220,6 +222,7 @@ Date updated: **21.06.2017**
 * `DANCE`
 
 # Change Log
-**21.06.2017** - Added new variable from 20.06 update (`InterfaceMute`) and 2 new events (`DANCEOFF`,`DANCE`)     
-**30.05.2017** - Added 3 new variables from 29.05 update (`PlayerFinesDay`, `PlayerCopChecksum`, `PlayerBBSHandle`)    
+**04.08.2017** - Added new variables from 31.07 update (`PlayerHasRatchet` and `GarbageSpawnPos`)   
+**21.06.2017** - Added new variable from 20.06 update (`InterfaceMute`) and 2 new events (`DANCEOFF`,`DANCE`)       
+**30.05.2017** - Added 3 new variables from 29.05 update (`PlayerFinesDay`, `PlayerCopChecksum`, `PlayerBBSHandle`)      
 **25.05.2017** - Added type for variables   
