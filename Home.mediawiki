@@ -11,5 +11,5 @@ For modders:
 * [[Install template for Visual Studio]]
 * [[How to use templates|How to use project template]]
 * [[All included item templates]]
-* MSCLoader API (comming soon)
+* [http://my-summer-car.ml MSCLoader API (comming soon)]
 * [[All known playmaker Variables and Events]]
