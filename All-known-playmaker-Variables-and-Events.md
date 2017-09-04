@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known variables and events.
 
-Date updated: **04.08.2017** 
+Date updated: **04.09.2017** 
 
 # Variables
 
@@ -37,6 +37,8 @@ Date updated: **04.08.2017**
 * **[FsmFloat]** `PlayerMovementSpeed`
 * **[FsmFloat]** `PlayerNetIncome`
 * **[FsmFloat]** `PlayerRaycastDistance`
+* **[FsmFloat]** `PlayerStress`
+* **[FsmFloat]** `PlayerStressRate`
 * **[FsmFloat]** `PlayerThirst`
 * **[FsmFloat]** `PlayerUrine`
 * **[FsmFloat]** `RPM`
@@ -58,6 +60,7 @@ Date updated: **04.08.2017**
 * **[FsmInt]** `OptionsFFBClamp`
 * **[FsmInt]** `OptionsFFBFactor`
 * **[FsmInt]** `OptionsRenderer`
+* **[FsmInt]** `PlayerCigarettes`
 * **[FsmInt]** `PlayerCopChecksum`
 * **[FsmBool]** `AudioSwear`
 * **[FsmBool]** `GUIassemble`
@@ -78,6 +81,8 @@ Date updated: **04.08.2017**
 * **[FsmBool]** `PlayerCarControl`
 * **[FsmBool]** `PlayerComputer`
 * **[FsmBool]** `PlayerDrinkOn`
+* **[FsmBool]** `PlayerHandLeft`
+* **[FsmBool]** `PlayerHandRight`
 * **[FsmBool]** `PlayerHasRatchet`
 * **[FsmBool]** `PlayerInMenu`
 * **[FsmBool]** `PlayerMuscleControl`
@@ -220,9 +225,11 @@ Date updated: **04.08.2017**
 * `HANDBRAKE`
 * `DANCEOFF`
 * `DANCE`
+* `BOOST`
 
 # Change Log
-**04.08.2017** - Added new variables from 31.07 update (`PlayerHasRatchet` and `GarbageSpawnPos`)   
+**04.09.2017** - Added 5 new variables from 04.09 update (`PlayerStress`, `PlayerStressRate`, `PlayerCigarettes`,`PlayerHandLeft` and `PlayerHandRight`) and new event (`BOOST`)  
+**04.08.2017** - Added 2 new variables from 31.07 update (`PlayerHasRatchet` and `GarbageSpawnPos`)   
 **21.06.2017** - Added new variable from 20.06 update (`InterfaceMute`) and 2 new events (`DANCEOFF`,`DANCE`)       
 **30.05.2017** - Added 3 new variables from 29.05 update (`PlayerFinesDay`, `PlayerCopChecksum`, `PlayerBBSHandle`)      
 **25.05.2017** - Added type for variables   
