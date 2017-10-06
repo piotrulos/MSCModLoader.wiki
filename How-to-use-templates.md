@@ -7,7 +7,7 @@ Let's go and create this I named my Mod **TestMod**.
 
 * Go ahead and click `TestMod.cs` (or whatever you named it) on the right.
 
-![TestMod2](http://i.imgur.com/dY9htQy.png)
+![TestMod2](https://i.imgur.com/l20reio.png)
 
 * There are errors but don't worry, this is ok.
 * I think you already used **MSCPatcher** and installed **MSCLoader** on My Summer Car?
@@ -27,7 +27,7 @@ You may also add: `UnityEngine.UI.dll` and `PlayMaker.dll` if you will be using 
 * Reason for point directly to MSC folder is: you will always have up to date version of .dlls 
 * Click **Add** and then ok on Reference manager and BAM you are good to go.
 
-![SUPA DUPA](http://i.imgur.com/xy4ZEuv.png)
+![SUPA DUPA](https://i.imgur.com/1cDfh1j.png)
 
 **NOTE:** When building mod, always make sure you are on **Release** and to prevent included .dlls to copy to output folder, select **copy local** to **false** on them
-![info](http://i.imgur.com/aVX6h5M.png)
+![info](https://i.imgur.com/1CbdZWe.png)
