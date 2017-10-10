@@ -13,4 +13,5 @@ For modders:
 * [[All included item templates]]
 * [[All known playmaker Variables and Events]]
 
-* [http://my-summer-car.ml/docs MSCLoader API] - under construction for 0.3 (incomplete)
+* [http://my-summer-car.ml/docs MSCLoader API] 
+* How to create and use Asset Bundles
