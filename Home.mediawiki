@@ -14,4 +14,4 @@ For modders:
 * [[All known playmaker Variables and Events]]
 
 * [http://my-summer-car.ml/docs MSCLoader API] 
-* How to create and use Asset Bundles
+* [[How to create and use Asset Bundles]]
