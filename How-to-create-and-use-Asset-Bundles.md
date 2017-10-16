@@ -1,0 +1,36 @@
+Asset bundles allow you to import unity prefabs into you mods, this will save you some time for more complex objects.  
+
+This tutorial is only how to create and import asset bundles, if you want some tutorial for unity engine itself, this is not place for you.  
+Best way to start with unity is official documentation ([click here for version 5.0](https://docs.unity3d.com/500/Documentation/Manual/index.html))  
+
+# What do you need?
+* [Unity 5.0.0f4 (32-bit)](https://unity3d.com/get-unity/download/archive) (current unity used in game, kinda old but still can download from archive, go to unity 5.x and scroll all way to bottom)
+* [Prepared project for unity with assetbundle script](http://my-summer-car.ml/ab/MSC%20Asset%20Bundles.zip).
+
+# Let's start
+* Install unity
+* [Open attached project](http://my-summer-car.ml/ab/MSC%20Asset%20Bundles.zip)
+* Create some prefab (with everything you need, complex objects, animations, etc.)  
+* Select created prefab, and on bottom left you should have AssetBundle  
+![prefab](https://i.imgur.com/wuY2YGN.png)
+* Click on first `None` and select `New...`  
+![ab](https://i.imgur.com/faJk9XC.png)
+* Name it for example `something.unity3d` and press enter  
+![ab](https://i.imgur.com/9Akjn0Q.png)
+* Add more things (prefabs,textures,sounds) that you need by just selecting "None" and then name of your bundle `something.unity3d`  
+![ab](https://i.imgur.com/WPfqeZO.png)
+* If you are done, press anywhere right mouse button, or from top menu select `Assets` and click `Build AssetBundles`  
+![ab](https://i.imgur.com/wFaCnjT.png) 
+* Wait to finish, and go to your project root folder (you can go there by `right click>Show in explorer`)  
+![ab](https://i.imgur.com/RDsLMQE.png)
+* Go to folder called `AssetBundles` and grab your file `something.unity3d` this is file you only need (ignore other files)  
+![ab](https://i.imgur.com/iaujli0.png)  
+![ab](https://i.imgur.com/WoJ8bvh.png)
+* Copy this file to your mods Assets folder and import it in code  
+```
+AssetBundle ab = LoadAssets.LoadBundle(this,"something.unity3d");
+GameObject go = ab.LoadAsset("test.prefab") as GameObject; 
+
+ab.Unload(false); //unload when you take all items you need.
+```
+* That's all
