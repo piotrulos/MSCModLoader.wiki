@@ -22,6 +22,7 @@ Date updated: **04.09.2017**
 * **[FsmFloat]** `EngineTorqueRPM`
 * **[FsmFloat]** `Fuel`
 * **[FsmFloat]** `GlobalTime`
+* **[FsmFloat]** `HouseElectricityKWH`
 * **[FsmFloat]** `InitateWait`
 * **[FsmFloat]** `OptionsFFBMultiplier`
 * **[FsmFloat]** `OptionsSteeringRotAngle`
@@ -55,6 +56,8 @@ Date updated: **04.09.2017**
 * **[FsmFloat]** `SoundAmbienceVolume`
 * **[FsmFloat]** `SpeedKMH`
 * **[FsmFloat]** `SpeedValmet`
+* **[FsmFloat]** `TimeRotationHour`
+* **[FsmFloat]** `TimeRotationMinute`
 * **[FsmFloat]** `ToolWrenchSize`
 * **[FsmInt]** `GlobalDay`
 * **[FsmInt]** `OptionsFFBClamp`
@@ -62,6 +65,12 @@ Date updated: **04.09.2017**
 * **[FsmInt]** `OptionsRenderer`
 * **[FsmInt]** `PlayerCigarettes`
 * **[FsmInt]** `PlayerCopChecksum`
+* **[FsmInt]** `PlayerKeyFerndale`
+* **[FsmInt]** `PlayerKeyGifu`
+* **[FsmInt]** `PlayerKeyHayosiko`
+* **[FsmInt]** `PlayerKeyHome`
+* **[FsmInt]** `PlayerKeyRuscko`
+* **[FsmInt]** `PlayerKeySatsuma`
 * **[FsmBool]** `AudioSwear`
 * **[FsmBool]** `GUIassemble`
 * **[FsmBool]** `GUIbuy`
@@ -69,6 +78,7 @@ Date updated: **04.09.2017**
 * **[FsmBool]** `GUIdrive`
 * **[FsmBool]** `GUIpassenger`
 * **[FsmBool]** `GUIuse`
+* **[FsmBool]** `HouseElectricity`
 * **[FsmBool]** `InterfaceMute`
 * **[FsmBool]** `OptionsAutoClutch`
 * **[FsmBool]** `OptionsFFB`
@@ -226,8 +236,10 @@ Date updated: **04.09.2017**
 * `DANCEOFF`
 * `DANCE`
 * `BOOST`
+* `ELEC_CUTOFF`
 
 # Change Log
+**24.10.2017** - Added 10 new variables from 24.10 update and new event (`ELEC_CUTOFF`)  
 **04.09.2017** - Added 5 new variables from 04.09 update (`PlayerStress`, `PlayerStressRate`, `PlayerCigarettes`,`PlayerHandLeft` and `PlayerHandRight`) and new event (`BOOST`)  
 **04.08.2017** - Added 2 new variables from 31.07 update (`PlayerHasRatchet` and `GarbageSpawnPos`)   
 **21.06.2017** - Added new variable from 20.06 update (`InterfaceMute`) and 2 new events (`DANCEOFF`,`DANCE`)       
