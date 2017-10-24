@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known variables and events.
 
-Date updated: **04.09.2017** 
+Date updated: **24.10.2017** 
 
 # Variables
 
