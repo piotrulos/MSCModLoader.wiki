@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known variables and events.
 
-Date updated: **24.10.2017** 
+Date updated: **05.12.2017** 
 
 # Variables
 
@@ -27,6 +27,7 @@ Date updated: **24.10.2017**
 * **[FsmFloat]** `OptionsFFBMultiplier`
 * **[FsmFloat]** `OptionsSteeringRotAngle`
 * **[FsmFloat]** `ParentingInterval`
+* **[FsmFloat]** `PlayerBurns`
 * **[FsmFloat]** `PlayerDirtiness`
 * **[FsmFloat]** `PlayerDrunk`
 * **[FsmFloat]** `PlayerFatigue`
@@ -71,6 +72,7 @@ Date updated: **24.10.2017**
 * **[FsmInt]** `PlayerKeyHome`
 * **[FsmInt]** `PlayerKeyRuscko`
 * **[FsmInt]** `PlayerKeySatsuma`
+* **[FsmInt]** `SongDatabaseCDTracks`
 * **[FsmBool]** `AudioSwear`
 * **[FsmBool]** `GUIassemble`
 * **[FsmBool]** `GUIbuy`
@@ -97,6 +99,7 @@ Date updated: **24.10.2017**
 * **[FsmBool]** `PlayerInMenu`
 * **[FsmBool]** `PlayerMuscleControl`
 * **[FsmBool]** `PlayerPermaDeath`
+* **[FsmBool]** `PlayerSeatbeltsOn`
 * **[FsmBool]** `PlayerSleeps`
 * **[FsmBool]** `PlayerStop`
 * **[FsmBool]** `PlayerVanControl`
@@ -145,6 +148,7 @@ Date updated: **24.10.2017**
 * **[FsmGameObject]** `SavePlayer`
 * **[FsmGameObject]** `SavePlayerCam`
 * **[FsmGameObject]** `SongDatabase`
+* **[FsmGameObject]** `SongDatabaseCD`
 * **[FsmGameObject]** `Steam`
 * **[FsmGameObject]** `TheCar`
 * **[FsmGameObject]** `VehicleDeadBody`
@@ -155,7 +159,6 @@ Date updated: **24.10.2017**
 * **[FsmObject]** `RadioOnFolk`
 * **[FsmMaterial]** `CarLightsOff`
 * **[FsmMaterial]** `CarLightsOn`
-
 
 # Events
 
@@ -239,6 +242,7 @@ Date updated: **24.10.2017**
 * `ELEC_CUTOFF`
 
 # Change Log
+**05.12.2017** - Added 4 new variables from 05.12 update
 **24.10.2017** - Added 10 new variables from 24.10 update and new event (`ELEC_CUTOFF`)  
 **04.09.2017** - Added 5 new variables from 04.09 update (`PlayerStress`, `PlayerStressRate`, `PlayerCigarettes`,`PlayerHandLeft` and `PlayerHandRight`) and new event (`BOOST`)  
 **04.08.2017** - Added 2 new variables from 31.07 update (`PlayerHasRatchet` and `GarbageSpawnPos`)   
