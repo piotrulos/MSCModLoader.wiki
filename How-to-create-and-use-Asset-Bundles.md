@@ -27,7 +27,7 @@ Best way to start with unity is official documentation ([click here for version 
 ![ab](https://i.imgur.com/iaujli0.png)  
 ![ab](https://i.imgur.com/WoJ8bvh.png)
 * Copy this file to your mods Assets folder and import it in code  
-```
+```cs
 AssetBundle ab = LoadAssets.LoadBundle(this,"something.unity3d");
 GameObject go = ab.LoadAsset("test.prefab") as GameObject; 
 
