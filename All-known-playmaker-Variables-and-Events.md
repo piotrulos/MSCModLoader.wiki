@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known variables and events.
 
-Date updated: **05.12.2017** 
+Date updated: **23.03.2018** 
 
 # Variables
 
@@ -27,6 +27,8 @@ Date updated: **05.12.2017**
 * **[FsmFloat]** `OptionsFFBMultiplier`
 * **[FsmFloat]** `OptionsSteeringRotAngle`
 * **[FsmFloat]** `ParentingInterval`
+* **[FsmFloat]** `PlayerAllergy`
+* **[FsmFloat]** `PlayerBerryPickSkill`
 * **[FsmFloat]** `PlayerBurns`
 * **[FsmFloat]** `PlayerDirtiness`
 * **[FsmFloat]** `PlayerDrunk`
@@ -149,6 +151,7 @@ Date updated: **05.12.2017**
 * **[FsmGameObject]** `SavePlayerCam`
 * **[FsmGameObject]** `SongDatabase`
 * **[FsmGameObject]** `SongDatabaseCD`
+* **[FsmGameObject]** `SpectatorsPool`
 * **[FsmGameObject]** `Steam`
 * **[FsmGameObject]** `TheCar`
 * **[FsmGameObject]** `VehicleDeadBody`
@@ -159,6 +162,7 @@ Date updated: **05.12.2017**
 * **[FsmObject]** `RadioOnFolk`
 * **[FsmMaterial]** `CarLightsOff`
 * **[FsmMaterial]** `CarLightsOn`
+
 
 # Events
 
@@ -240,8 +244,10 @@ Date updated: **05.12.2017**
 * `DANCE`
 * `BOOST`
 * `ELEC_CUTOFF`
+* `GHOST`
 
 # Change Log
+**23.02.2018** - Added 3 new variables and one new event from 23.02 update
 **05.12.2017** - Added 4 new variables from 05.12 update
 **24.10.2017** - Added 10 new variables from 24.10 update and new event (`ELEC_CUTOFF`)  
 **04.09.2017** - Added 5 new variables from 04.09 update (`PlayerStress`, `PlayerStressRate`, `PlayerCigarettes`,`PlayerHandLeft` and `PlayerHandRight`) and new event (`BOOST`)  
