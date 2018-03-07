@@ -26,5 +26,8 @@ copy $(TargetPath) "D:\Steam\steamapps\common\My Summer Car\Mods" /y
 ```
 (Of course replace `D:\Steam\steamapps\common\My Summer Car\Mods` with your Mods path.)
 * Now set some breakpoints run MSC and in VS go to `Debug > Attach Unity Debugger`
-* In new window click `Input IP` and type IP `127.0.0.1:56000` (auto-filled IP should also work) and press OK
+* In new window click `Input IP` and type IP `127.0.0.1:56000` (auto-filled IP should also work) and press OK  
 ![IP](https://i.imgur.com/c33sU71.png)
+* Now play the game until you hit your breakpoint  
+![breakpoint](https://i.imgur.com/C1SVvii.png)
+* Now you can view variables and other values in real-time. To unfreeze game click continue in visual studio until you left all breakpoints.
