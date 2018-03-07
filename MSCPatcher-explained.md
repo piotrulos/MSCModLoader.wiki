@@ -30,4 +30,4 @@
 
 ***
 ![](https://i.imgur.com/sufBqGu.png)  
-**Log** - A log from MSCPatcher
+* **Log** - A log from MSCPatcher
