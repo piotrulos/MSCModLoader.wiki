@@ -26,5 +26,5 @@ copy $(TargetPath) "D:\Steam\steamapps\common\My Summer Car\Mods" /y
 ```
 (Of course replace `D:\Steam\steamapps\common\My Summer Car\Mods` with your Mods path.)
 * Now set some breakpoints run MSC and in VS go to `Debug > Attach Unity Debugger`
-* In 
+* In new window click `Input IP` and type IP `127.0.0.1:56000` (auto-filled IP should also work) and press OK
 ![IP](https://i.imgur.com/c33sU71.png)
