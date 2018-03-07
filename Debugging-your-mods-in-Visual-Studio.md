@@ -30,4 +30,4 @@ copy $(TargetPath) "D:\Steam\steamapps\common\My Summer Car\Mods" /y
 ![IP](https://i.imgur.com/c33sU71.png)
 * Now play the game until you hit your breakpoint  
 ![breakpoint](https://i.imgur.com/C1SVvii.png)
-* Now you can view variables and other values in real-time. To unfreeze game click continue in visual studio until you left all breakpoints.
+* Now you can view variables and other values in real-time. To unfreeze game click continue in visual studio until you left all your breakpoints.
