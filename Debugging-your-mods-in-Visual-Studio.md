@@ -13,7 +13,7 @@ To start you need installed **MSCLoader 0.4**, installed visual studio with unit
 * Compile your mod, and copy YourMod.dll and YourMod.pdb to mods folder.
 * Run included `debug.bat` folder in your mods folder.
 * You can automate this process by using "post-build event command line" in visual studio
-** Go to `Project > YourMod Properties...` (last option) then go to `Build Events` and in second window paste this:
+  *  Go to `Project > YourMod Properties...` (last option) then go to `Build Events` and in second window paste this:
 ```
 if "$(ConfigurationName)" == "Debug" (
 copy $(TargetPath) "D:\Steam\steamapps\common\My Summer Car\Mods" /y
@@ -24,4 +24,7 @@ call "D:\Steam\steamapps\common\My Summer Car\Mods\debug.bat"
 copy $(TargetPath) "D:\Steam\steamapps\common\My Summer Car\Mods" /y
 )
 ```
-Of course replace `D:\Steam\steamapps\common\My Summer Car\Mods` with your Mods path.
+(Of course replace `D:\Steam\steamapps\common\My Summer Car\Mods` with your Mods path.)
+* Now set some breakpoints run MSC and in VS go to `Debug > Attach Unity Debugger`
+* In 
+![IP](https://i.imgur.com/c33sU71.png)
