@@ -1,5 +1,8 @@
 **Q: My game was updated and mod loader is not working. Help!**  
 A: Run MSCPatcher again and follow instructions there.  
+
+**Q: Got HUGE FPS drop. Help!**  
+A: You most likely has broken mods that spam errors, update your mods. Also send me your `output_log.txt` from `mysummercar_Data` folder to see what mod is broken   
   
 **Q: Installed mod and it don't work. Help!**  
 A: Make sure you installed it correctly. Then ask mod creator if you have problems with mod.  
