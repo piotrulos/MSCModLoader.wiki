@@ -6,6 +6,7 @@ To start you need installed **MSCLoader 0.4**, installed visual studio with unit
 * Say YES to UAC prompt and in windows console screen press any key if prompted.
 * You should get this message if everything you did right.  
 ![good](https://i.imgur.com/jfP0VXO.png)
+* **Sometimes you need to restart your PC to get next step to work**   
 
 # Debugging with breakpoints
 * Set your project to `Debug` (remember to use `Release` when you ready to publish your mod)  
