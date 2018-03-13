@@ -1,3 +1,6 @@
+**Q: What is default keybinds for console/menu?**  
+A: For console it's standard console key `~`, for settings menu it's `Left CTRL + M`.  
+
 **Q: My game was updated and mod loader is not working. Help!**  
 A: Run MSCPatcher again and follow instructions there.  
 
