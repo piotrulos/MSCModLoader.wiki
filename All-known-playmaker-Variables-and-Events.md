@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known variables and events.
 
-Date updated: **23.03.2018** 
+Date updated: **01.05.2018** 
 
 # Variables
 
@@ -152,17 +152,19 @@ Date updated: **23.03.2018**
 * **[FsmGameObject]** `SongDatabase`
 * **[FsmGameObject]** `SongDatabaseCD`
 * **[FsmGameObject]** `SpectatorsPool`
+* **[FsmGameObject]** `Statistics`
 * **[FsmGameObject]** `Steam`
 * **[FsmGameObject]** `TheCar`
 * **[FsmGameObject]** `VehicleDeadBody`
 * **[FsmGameObject]** `VehicleSpawn`
+* **[FsmGameObject]** `WiringTool`
+* **[FsmObject]** `JointBattery`
 * **[FsmObject]** `MotorJointCar`
 * **[FsmObject]** `MotorJointHoist`
 * **[FsmObject]** `RadioOnAir`
 * **[FsmObject]** `RadioOnFolk`
 * **[FsmMaterial]** `CarLightsOff`
 * **[FsmMaterial]** `CarLightsOn`
-
 
 # Events
 
@@ -245,8 +247,10 @@ Date updated: **23.03.2018**
 * `BOOST`
 * `ELEC_CUTOFF`
 * `GHOST`
+* `RESETWIRING`
 
 # Change Log
+**01.05.2018** - Added 3 new variables and new event from 30.04 update
 **23.02.2018** - Added 3 new variables and one new event from 23.02 update
 **05.12.2017** - Added 4 new variables from 05.12 update
 **24.10.2017** - Added 10 new variables from 24.10 update and new event (`ELEC_CUTOFF`)  
