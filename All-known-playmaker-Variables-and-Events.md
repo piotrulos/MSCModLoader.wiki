@@ -1,6 +1,6 @@
-My Summer Car uses prototyping tool called PlayMaker, here are all known variables and events.
+My Summer Car uses prototyping tool called PlayMaker, here are all known global variables and events.
 
-Date updated: **01.05.2018** 
+Date updated: **18.08.2018** 
 
 # Variables
 
@@ -21,6 +21,7 @@ Date updated: **01.05.2018**
 * **[FsmFloat]** `EngineTorque`
 * **[FsmFloat]** `EngineTorqueRPM`
 * **[FsmFloat]** `Fuel`
+* **[FsmFloat]** `GameVolume`
 * **[FsmFloat]** `GlobalTime`
 * **[FsmFloat]** `HouseElectricityKWH`
 * **[FsmFloat]** `InitateWait`
@@ -33,6 +34,7 @@ Date updated: **01.05.2018**
 * **[FsmFloat]** `PlayerDirtiness`
 * **[FsmFloat]** `PlayerDrunk`
 * **[FsmFloat]** `PlayerFatigue`
+* **[FsmFloat]** `PlayerFatigueRate`
 * **[FsmFloat]** `PlayerFines`
 * **[FsmFloat]** `PlayerFinesDay`
 * **[FsmFloat]** `PlayerHunger`
@@ -82,6 +84,7 @@ Date updated: **01.05.2018**
 * **[FsmBool]** `GUIdrive`
 * **[FsmBool]** `GUIpassenger`
 * **[FsmBool]** `GUIuse`
+* **[FsmBool]** `HouseBurning`
 * **[FsmBool]** `HouseElectricity`
 * **[FsmBool]** `InterfaceMute`
 * **[FsmBool]** `OptionsAutoClutch`
@@ -102,6 +105,7 @@ Date updated: **01.05.2018**
 * **[FsmBool]** `PlayerMuscleControl`
 * **[FsmBool]** `PlayerPermaDeath`
 * **[FsmBool]** `PlayerSeatbeltsOn`
+* **[FsmBool]** `PlayerSeated`
 * **[FsmBool]** `PlayerSleeps`
 * **[FsmBool]** `PlayerStop`
 * **[FsmBool]** `PlayerVanControl`
@@ -248,8 +252,12 @@ Date updated: **01.05.2018**
 * `ELEC_CUTOFF`
 * `GHOST`
 * `RESETWIRING`
+* `PLAYERFIST`
+* `PLAYERFINGER`
+
 
 # Change Log
+**18.08.2018** - Added 4 new variables and 2 new events from 18.08 update
 **01.05.2018** - Added 3 new variables and new event from 30.04 update
 **23.02.2018** - Added 3 new variables and one new event from 23.02 update
 **05.12.2017** - Added 4 new variables from 05.12 update
