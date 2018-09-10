@@ -4,6 +4,7 @@ Select below:
 * [[FAQ: Frequently Asked Questions]]
 
 For players:
+* [[How to download MSCLoader using Launcher]]
 * [[How to install MSCLoader using MSCPatcher]]
 * [[MSCPatcher explained]]
 * [[How to install mods]]
@@ -14,6 +15,7 @@ For modders:
 * [[How to use templates|How to use project template]]
 * [[All included item templates]]
 * [[Debugging your mods in Visual Studio]]
+* [[Enable DevMode to help with debugging]]
 * [[All known playmaker Variables and Events]]
 
 * [http://my-summer-car.ml/docs MSCLoader API] 
