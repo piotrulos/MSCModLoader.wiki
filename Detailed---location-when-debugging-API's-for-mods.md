@@ -1,4 +1,4 @@
-To get more detailed error messages from an api your building your mod with. I'm going to work through the process i found works with the api, 'ModAPI' Do:
+To get more detailed error messages from an api your developing your mod with. I'm going to work through the process i found works with the api, 'ModAPI' Do:
 * First copy both the '*.dll' & '*.pdb' files from you debug folder:
 ![Picture of highlighted dll + pdb file in mod directory](https://i.imgur.com/c1wkjlH.png)
 * Run "Debug.bat"
