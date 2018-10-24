@@ -4,8 +4,8 @@ A: For console it's standard console key `~`, for settings menu it's `Left CTRL 
 **Q: Launcher takes long time to load or there is a "timed out" error!**  
 A: This may be server related problem, can't really do much about it. If you want me to fix it, just donate some money to buy better server.  
 
-**Q: My game was updated and mod loader is not working. Help!**  
-A: Run MSCPatcher again and follow instructions there.  
+**Q: My game was updated and mod loader is not working. Plz Update this! Help!**  
+A: Run MSCPatcher again and follow instructions there. Most updates doesn't break mod loader so you just can patch it again. 
 
 **Q: Got HUGE FPS drop. Help!**  
 A: You most likely has broken mods that spam errors, update your mods. Also send me your `output_log.txt` from `mysummercar_Data` folder to see what mod is broken   
