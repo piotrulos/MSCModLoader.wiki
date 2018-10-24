@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known global variables and events.
 
-Date updated: **18.08.2018** 
+Date updated: **24.10.2018** 
 
 # Variables
 
@@ -127,6 +127,9 @@ Date updated: **18.08.2018**
 * **[FsmString]** `RallyCurrentTime`
 * **[FsmString]** `SaveSlot`
 * **[FsmString]** `Version`
+* **[FsmString]** `WWWChatAddress`
+* **[FsmString]** `WWWChatPassword`
+* **[FsmString]** `WWWChatUsername`
 * **[FsmString]** `WWWdatabaseURL`
 * **[FsmString]** `WWWdb_password`
 * **[FsmString]** `WWWdb_savefile`
@@ -169,6 +172,7 @@ Date updated: **18.08.2018**
 * **[FsmObject]** `RadioOnFolk`
 * **[FsmMaterial]** `CarLightsOff`
 * **[FsmMaterial]** `CarLightsOn`
+
 
 # Events
 
@@ -257,6 +261,7 @@ Date updated: **18.08.2018**
 
 
 # Change Log
+**24.10.2018** - Added 3 new variables from 24.10 update
 **18.08.2018** - Added 4 new variables and 2 new events from 18.08 update
 **01.05.2018** - Added 3 new variables and new event from 30.04 update
 **23.02.2018** - Added 3 new variables and one new event from 23.02 update
