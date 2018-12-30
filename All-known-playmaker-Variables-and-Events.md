@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known global variables and events.
 
-Date updated: **24.10.2018** 
+Date updated: **24.12.2018** 
 
 # Variables
 
@@ -52,6 +52,8 @@ Date updated: **24.10.2018**
 * **[FsmFloat]** `RPMvan`
 * **[FsmFloat]** `RadioChannel1SongTime`
 * **[FsmFloat]** `RadioFolkSongTime`
+* **[FsmFloat]** `RainClipDistance`
+* **[FsmFloat]** `RainIntensity`
 * **[FsmFloat]** `SettingsDrawDistance`
 * **[FsmFloat]** `SettingsFOV`
 * **[FsmFloat]** `SetupEventDelay`
@@ -174,6 +176,7 @@ Date updated: **24.10.2018**
 * **[FsmMaterial]** `CarLightsOn`
 
 
+
 # Events
 
 * `DISABLE_GUI`
@@ -261,6 +264,7 @@ Date updated: **24.10.2018**
 
 
 # Change Log
+**24.12.2018** - Added new variables from 23.12 update
 **24.10.2018** - Added 3 new variables from 24.10 update
 **18.08.2018** - Added 4 new variables and 2 new events from 18.08 update
 **01.05.2018** - Added 3 new variables and new event from 30.04 update
