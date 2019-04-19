@@ -5,7 +5,7 @@
 A: For console it's standard console key `~`, for settings menu it's `Left CTRL + M`.  
 
 **Q: Something doesn't work in experimental game.**   
-A: Experimental builds are not supported and never will be, too much mess to maintain two forks.   
+A: Experimental builds are not supported and never will be, too much mess to maintain two forks. Wait for stable release of this update.      
 
 **Q: Launcher takes long time to load or there is a "timed out" error!**  
 A: This may be server related problem, can't really do much about it. If you want me to fix it, just donate some money to buy better server.  
