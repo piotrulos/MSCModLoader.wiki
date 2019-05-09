@@ -268,16 +268,16 @@ Date updated: **09.05.2019**
 
 
 # Change Log
-**05.09.2019** - Added new 5 variables and event from 9.5.2019 update
-**24.12.2018** - Added new variables from 23.12 update
-**24.10.2018** - Added 3 new variables from 24.10 update
-**18.08.2018** - Added 4 new variables and 2 new events from 18.08 update
-**01.05.2018** - Added 3 new variables and new event from 30.04 update
-**23.02.2018** - Added 3 new variables and one new event from 23.02 update
-**05.12.2017** - Added 4 new variables from 05.12 update
-**24.10.2017** - Added 10 new variables from 24.10 update and new event (`ELEC_CUTOFF`)  
-**04.09.2017** - Added 5 new variables from 04.09 update (`PlayerStress`, `PlayerStressRate`, `PlayerCigarettes`,`PlayerHandLeft` and `PlayerHandRight`) and new event (`BOOST`)  
-**04.08.2017** - Added 2 new variables from 31.07 update (`PlayerHasRatchet` and `GarbageSpawnPos`)   
-**21.06.2017** - Added new variable from 20.06 update (`InterfaceMute`) and 2 new events (`DANCEOFF`,`DANCE`)       
-**30.05.2017** - Added 3 new variables from 29.05 update (`PlayerFinesDay`, `PlayerCopChecksum`, `PlayerBBSHandle`)      
+**05.09.2019** - Added new 5 variables and event from 9.5.2019 update    
+**24.12.2018** - Added new variables from 23.12 update    
+**24.10.2018** - Added 3 new variables from 24.10 update    
+**18.08.2018** - Added 4 new variables and 2 new events from 18.08 update    
+**01.05.2018** - Added 3 new variables and new event from 30.04 update    
+**23.02.2018** - Added 3 new variables and one new event from 23.02 update    
+**05.12.2017** - Added 4 new variables from 05.12 update    
+**24.10.2017** - Added 10 new variables from 24.10 update and new event (`ELEC_CUTOFF`)     
+**04.09.2017** - Added 5 new variables from 04.09 update (`PlayerStress`, `PlayerStressRate`, `PlayerCigarettes`,`PlayerHandLeft` and `PlayerHandRight`) and new event (`BOOST`)    
+**04.08.2017** - Added 2 new variables from 31.07 update (`PlayerHasRatchet` and `GarbageSpawnPos`)    
+**21.06.2017** - Added new variable from 20.06 update (`InterfaceMute`) and 2 new events (`DANCEOFF`,`DANCE`)        
+**30.05.2017** - Added 3 new variables from 29.05 update (`PlayerFinesDay`, `PlayerCopChecksum`, `PlayerBBSHandle`)        
 **25.05.2017** - Added type for variables   
