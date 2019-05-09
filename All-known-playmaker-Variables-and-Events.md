@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known global variables and events.
 
-Date updated: **24.12.2018** 
+Date updated: **09.05.2019** 
 
 # Variables
 
@@ -15,6 +15,7 @@ Date updated: **24.12.2018**
 * **[FsmFloat]** `EngineFriction`
 * **[FsmFloat]** `EngineMinRPM`
 * **[FsmFloat]** `EnginePower`
+* **[FsmFloat]** `EnginePowerMultiplier`
 * **[FsmFloat]** `EnginePowerPerCylinder`
 * **[FsmFloat]** `EngineTemp`
 * **[FsmFloat]** `EngineTorqPerCylinder`
@@ -33,6 +34,7 @@ Date updated: **24.12.2018**
 * **[FsmFloat]** `PlayerBurns`
 * **[FsmFloat]** `PlayerDirtiness`
 * **[FsmFloat]** `PlayerDrunk`
+* **[FsmFloat]** `PlayerDrunkAdjusted`
 * **[FsmFloat]** `PlayerFatigue`
 * **[FsmFloat]** `PlayerFatigueRate`
 * **[FsmFloat]** `PlayerFines`
@@ -47,6 +49,7 @@ Date updated: **24.12.2018**
 * **[FsmFloat]** `PlayerStressRate`
 * **[FsmFloat]** `PlayerThirst`
 * **[FsmFloat]** `PlayerUrine`
+* **[FsmFloat]** `PlayerWeight`
 * **[FsmFloat]** `RPM`
 * **[FsmFloat]** `RPMvalmet`
 * **[FsmFloat]** `RPMvan`
@@ -149,6 +152,7 @@ Date updated: **24.12.2018**
 * **[FsmGameObject]** `BodyFenderLeft`
 * **[FsmGameObject]** `BodyFenderRight`
 * **[FsmGameObject]** `BodyHood`
+* **[FsmGameObject]** `GUIGearObject`
 * **[FsmGameObject]** `HoistHook`
 * **[FsmGameObject]** `ItemInHand`
 * **[FsmGameObject]** `ItemPivot`
@@ -158,6 +162,7 @@ Date updated: **24.12.2018**
 * **[FsmGameObject]** `RoadCamSpawn`
 * **[FsmGameObject]** `SavePlayer`
 * **[FsmGameObject]** `SavePlayerCam`
+* **[FsmGameObject]** `ShoppingBagSpawn`
 * **[FsmGameObject]** `SongDatabase`
 * **[FsmGameObject]** `SongDatabaseCD`
 * **[FsmGameObject]** `SpectatorsPool`
@@ -173,11 +178,9 @@ Date updated: **24.12.2018**
 * **[FsmObject]** `RadioOnAir`
 * **[FsmObject]** `RadioOnFolk`
 * **[FsmMaterial]** `CarLightsOff`
-* **[FsmMaterial]** `CarLightsOn`
+* **[FsmMaterial]** `CarLightsOn`   
 
-
-
-# Events
+# Events   
 
 * `DISABLE_GUI`
 * `SWEAR`
@@ -261,9 +264,11 @@ Date updated: **24.12.2018**
 * `RESETWIRING`
 * `PLAYERFIST`
 * `PLAYERFINGER`
+* `OPENBAG`
 
 
 # Change Log
+**05.09.2019** - Added new 5 variables and event from 9.5.2019 update
 **24.12.2018** - Added new variables from 23.12 update
 **24.10.2018** - Added 3 new variables from 24.10 update
 **18.08.2018** - Added 4 new variables and 2 new events from 18.08 update
