@@ -7,6 +7,9 @@ A: For console it's standard console key `~`, for settings menu it's `Left CTRL 
 **Q: Something doesn't work in experimental game.**   
 A: Experimental builds are not supported and never will be, too much mess to maintain two forks. Wait for stable release of this update.      
 
+**Q: Some mods doesn't work on "non-steam" version.**   
+A: There is no such thing as "non-steam" version, it is up to modder if he want to allow run his mods without steam. Since nobody supports piracy, don't expect any support if you have pirated version of game.   
+
 **Q: Launcher takes long time to load or there is a "timed out" error!**  
 A: This may be server related problem, can't really do much about it. If you want me to fix it, just donate some money to buy better server.  
 
