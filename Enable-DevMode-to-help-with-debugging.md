@@ -1,0 +1,5 @@
+If you are a modder and want to more debug info and debug symbols for MSCLoader you can enable DevMode. It can be done via launcher. First you need to download all files via launcher including checkbox "Download advanced files" if you see that window you are good to go to enable DevMode    
+![obraz](https://user-images.githubusercontent.com/4009096/58192853-fe63da80-7cc1-11e9-8245-1c2cea73f165.png)   
+Press `ctrl + F12` on that screen, read info and click yes if you know what you are doing. It will download DevMode files and run patcher, on patcher click just "Update MSCLoader" and make sure that in settings tab [Debugging is enabled](https://github.com/piotrulos/MSCModLoader/wiki/Debugging-your-mods-in-Visual-Studio). You should have now enabled DevMode.   
+
+**As a reminder this mode is only for Debugging mods and shouldn't be used in normal gameplay.  **
