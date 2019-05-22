@@ -1,6 +1,7 @@
 # How to use templates
-If you installed templates correctly under `File > New > Project` you should see that
-![MSCLoader Mod](http://i.imgur.com/4B02trg.png)
+If you installed templates correctly in new project dialog you should see that, when searching for msc:    
+![image](https://user-images.githubusercontent.com/4009096/58191787-98765380-7cbf-11e9-9aff-2f5b30d322a1.png)   
+
 Let's go and create this I named my Mod **TestMod**.
 
 ![testmod](http://i.imgur.com/IX9qBgp.png)
