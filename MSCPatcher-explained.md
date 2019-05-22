@@ -25,9 +25,5 @@
 * **Debug stuff** - Stuff for debugging mods (read more)
 
 ***
-![](https://i.imgur.com/CHlMrro.png)  
-* Here you can install 64-bit version for any MSC version. (available only when you have 64-bit version of windows)
-
-***
 ![](https://i.imgur.com/sufBqGu.png)  
 * **Log** - A log from MSCPatcher
