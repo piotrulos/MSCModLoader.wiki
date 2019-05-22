@@ -1,4 +1,3 @@
-# How to download MSCLoader using Launcher 
 * Download MSCLoader_Launcher.exe from [here](https://github.com/piotrulos/MSCModLoader/releases)
 * Save it into any folder you want (**DO NOT** put it in game files)
 * Run MSCLoader_Launcher.exe and you will see info that it will download needed files click yes if you are sure that your are in empty folder.
