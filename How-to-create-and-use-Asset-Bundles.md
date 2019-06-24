@@ -30,7 +30,7 @@ Best way to start with unity is official documentation ([click here for version 
 ```cs
 AssetBundle ab = LoadAssets.LoadBundle(this,"something.unity3d");
 GameObject go = ab.LoadAsset("test.prefab") as GameObject; 
-
+//REMEMBER to instantiate your object next.
 ab.Unload(false); //unload when you take all items you need.
 ```
 * That's all
