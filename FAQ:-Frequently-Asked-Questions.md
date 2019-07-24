@@ -1,5 +1,3 @@
-**How (not) to ask a question/report bug**   
-[Click here](https://www.youtube.com/watch?v=53zkBvL4ZB4)   
 
 **Q: What is default keybinds for console/menu?**  
 A: For console it's standard console key `~`, for settings menu it's `Left CTRL + M`, it can be changed in mod settings.
