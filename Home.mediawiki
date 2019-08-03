@@ -16,6 +16,7 @@ For modders:
 * [[All included item templates]]
 * [[Debugging your mods in Visual Studio]]
 * [[Enable DevMode to help with debugging]]
+* [[Update notifications and metadata]]
 * [[All known playmaker Variables and Events]]
 
 * [http://my-summer-car.ml/docs MSCLoader API] 
