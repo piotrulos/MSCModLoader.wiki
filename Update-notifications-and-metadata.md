@@ -11,7 +11,8 @@ Your metadata file is created and ready to upload.
 * After you logged in you can upload file you created in first step  
 Go to `Steam\steamapps\common\My Summer Car\Mods\Config\Mod Metadata\` to find your modID to upload
 * If your file is successfuly uploaded you can now go to "My Mods" in top menu and you should see something like that   
-![](https://user-images.githubusercontent.com/4009096/62412430-a7a04880-b602-11e9-96c9-5d36033711a2.png)
+![](https://user-images.githubusercontent.com/4009096/62412430-a7a04880-b602-11e9-96c9-5d36033711a2.png)   
+This means that mod info is uploaded but not yet public.
 * You can now click your mod and fill any info you need, all fields are optional so just left field blank if you don't want it.
 * After saving changes your mod info will be public.
 * Repeat this steps for any new mod you release   
