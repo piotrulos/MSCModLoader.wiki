@@ -14,7 +14,10 @@ Go to `Steam\steamapps\common\My Summer Car\Mods\Config\Mod Metadata\` to find y
 ![](https://user-images.githubusercontent.com/4009096/62412430-a7a04880-b602-11e9-96c9-5d36033711a2.png)
 * You can now click your mod and fill any info you need, all fields are optional so just left field blank if you don't want it.
 * After saving changes your mod info will be public.
-* Repeat this steps for any new mod you release
+* Repeat this steps for any new mod you release   
+![](https://user-images.githubusercontent.com/4009096/62422913-653a4280-b6ba-11e9-9bf5-3ce7f6463ecd.png)
+
+
 ## How to update metadata for your mod
 If you just want to update description, icon, link etc. you can just login back, select your mod and change info you need.   
 If you made a new version of your mod, and want to make notification do this steps **after** you release your mod update.   
