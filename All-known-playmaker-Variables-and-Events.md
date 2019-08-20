@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known global variables and events.
 
-Date updated: **09.05.2019** 
+Date updated: **20.08.2019** 
 
 # Variables
 
@@ -116,6 +116,7 @@ Date updated: **09.05.2019**
 * **[FsmBool]** `PlayerVanControl`
 * **[FsmBool]** `PlayerWanted`
 * **[FsmBool]** `RallyDay`
+* **[FsmBool]** `RallyTV`
 * **[FsmBool]** `SongImported`
 * **[FsmString]** `GUIgear`
 * **[FsmString]** `GUIinteraction`
@@ -268,6 +269,7 @@ Date updated: **09.05.2019**
 
 
 # Change Log
+**20.08.2019** - Added new variable `RallyTV` from 20.08 update 
 **05.09.2019** - Added new 5 variables and event from 9.5.2019 update    
 **24.12.2018** - Added new variables from 23.12 update    
 **24.10.2018** - Added 3 new variables from 24.10 update    
