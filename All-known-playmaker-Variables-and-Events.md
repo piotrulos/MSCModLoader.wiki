@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known global variables and events.
 
-Date updated: **20.08.2019** 
+Date updated: **15.11.2019** 
 
 # Variables
 
@@ -106,6 +106,7 @@ Date updated: **20.08.2019**
 * **[FsmBool]** `PlayerHandLeft`
 * **[FsmBool]** `PlayerHandRight`
 * **[FsmBool]** `PlayerHasRatchet`
+* **[FsmBool]** `PlayerHelmet`
 * **[FsmBool]** `PlayerInMenu`
 * **[FsmBool]** `PlayerMuscleControl`
 * **[FsmBool]** `PlayerPermaDeath`
@@ -140,9 +141,11 @@ Date updated: **20.08.2019**
 * **[FsmString]** `WWWdb_password`
 * **[FsmString]** `WWWdb_savefile`
 * **[FsmString]** `WWWdb_username`
+* **[FsmVector3]** `CarVelocity`
 * **[FsmVector3]** `GarbageSpawnPos`
 * **[FsmVector3]** `PlayerCrashEnergy`
 * **[FsmVector3]** `PlayerDir`
+* **[FsmVector3]** `PlayerVelocity`
 * **[FsmGameObject]** `AssemblyPart`
 * **[FsmGameObject]** `AssemblyPoint`
 * **[FsmGameObject]** `BodyBootlid`
@@ -269,6 +272,7 @@ Date updated: **20.08.2019**
 
 
 # Change Log
+**15.11.2019** - Added 3 new variables `PlayerHelmet`, `CarVelocity` and `PlayerVelocity` from 15.11 update
 **20.08.2019** - Added new variable `RallyTV` from 20.08 update 
 **05.09.2019** - Added new 5 variables and event from 9.5.2019 update    
 **24.12.2018** - Added new variables from 23.12 update    
