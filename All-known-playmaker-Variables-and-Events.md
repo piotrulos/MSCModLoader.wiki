@@ -272,8 +272,8 @@ Date updated: **15.11.2019**
 
 
 # Change Log
-**15.11.2019** - Added 3 new variables `PlayerHelmet`, `CarVelocity` and `PlayerVelocity` from 15.11 update
-**20.08.2019** - Added new variable `RallyTV` from 20.08 update 
+**15.11.2019** - Added 3 new variables `PlayerHelmet`, `CarVelocity` and `PlayerVelocity` from 15.11 update     
+**20.08.2019** - Added new variable `RallyTV` from 20.08 update    
 **05.09.2019** - Added new 5 variables and event from 9.5.2019 update    
 **24.12.2018** - Added new variables from 23.12 update    
 **24.10.2018** - Added 3 new variables from 24.10 update    
