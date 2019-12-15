@@ -3,7 +3,7 @@ This feature doesn't need any code changes, so everyone will benefit this featur
 This feature brings back also update notifications if you release new version of mod.   
 
 ## How to create metadata for your mod
-Make sure you running MSCLoader 1.1, open console in main menu by pressing `~` key by default, and type this command:   
+Make sure you running MSCLoader 1.1 or later, open console in main menu by pressing `~` key by default, and type this command:   
 * `manifest create YourModID` (replace YourModID with correct modID)   
 ![](https://user-images.githubusercontent.com/4009096/62412316-fcdb5a80-b600-11e9-944c-235e13a64d1a.png)    
 Your metadata file is created and ready to upload.
