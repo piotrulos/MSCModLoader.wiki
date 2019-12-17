@@ -28,7 +28,7 @@ A: Make sure you installed it correctly. Then ask mod creator if you have proble
 A: Make sure you unpacked all included files, make sure you have .Net Framework 4 installed.  
   
 **Q: It doesn't work on linux/mac. Help!**  
-A: It is designed to work under Windows. I don't have time to write specific version for 1% steam users, almost half of the code will need rewrite for linux/mac. Nobody pays me for that. If you have tons of free time, go ahead it's open source.  
+A: It is designed to work under Windows. I don't have time to write specific version for 0.1% of users, also game doesn't have official linux/mac binaries. Almost half of the code will need to be rewritten for linux/mac. Nobody pays me for that. If you have tons of free time, go ahead it's open source.  
   
 **Q: Not working. Stupid!**  
 A: Change your lightbulb it helped me.  
