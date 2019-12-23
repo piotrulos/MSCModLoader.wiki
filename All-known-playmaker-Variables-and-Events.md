@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known global variables and events.
 
-Date updated: **15.11.2019** 
+Date updated: **23.12.2019** 
 
 # Variables
 
@@ -228,7 +228,6 @@ Date updated: **15.11.2019**
 * `BOLTS_ON`
 * `BOLTS_OFF`
 * `BRAKE`
-* `REVERSE`
 * `CHASE`
 * `FULLSTOP`
 * `HYD_DOWN`
@@ -269,7 +268,7 @@ Date updated: **15.11.2019**
 * `PLAYERFIST`
 * `PLAYERFINGER`
 * `OPENBAG`
-
+* `REVERSE`
 
 # Change Log
 **15.11.2019** - Added 3 new variables `PlayerHelmet`, `CarVelocity` and `PlayerVelocity` from 15.11 update     
