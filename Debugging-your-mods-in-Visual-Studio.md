@@ -17,13 +17,14 @@ To start you need installed **MSCLoader 0.4** or later, installed visual studio 
   *  Go to `Project > YourMod Properties...` (last option) then go to `Build Events` and in second window paste this:
 ```
 if "$(ConfigurationName)" == "Debug" (
-copy $(TargetPath) "D:\Steam\steamapps\common\My Summer Car\Mods" /y
+copy "$(TargetPath)" "D:\Steam\steamapps\common\My Summer Car\Mods" /y
 copy "$(TargetDir)$(TargetName).pdb" "D:\Steam\steamapps\common\My Summer Car\Mods" /y
 cd "D:\Steam\steamapps\common\My Summer Car\Mods"
 call "D:\Steam\steamapps\common\My Summer Car\Mods\debug.bat"
 ) ELSE (
-copy $(TargetPath) "D:\Steam\steamapps\common\My Summer Car\Mods" /y
+copy "$(TargetPath)" "D:\Steam\steamapps\common\My Summer Car\Mods" /y
 )
+
 ```
 (Of course replace `D:\Steam\steamapps\common\My Summer Car\Mods` with your Mods path.)
 * You can automate this process further by using "Start browser with URL"
