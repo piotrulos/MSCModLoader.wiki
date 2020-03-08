@@ -35,7 +35,7 @@ steam://rungameid/516750
 * This will run the game after building and coping files to Mods directory.
 * Now set some breakpoints run MSC and in VS go to `Debug > Attach Unity Debugger`
 * In new window click `Input IP` and type IP `127.0.0.1:56000` (auto-filled IP should also work) and press OK  
-![IP](https://i.imgur.com/c33sU71.png)
+![IP](https://user-images.githubusercontent.com/4009096/76169439-6cf22600-6178-11ea-99a2-ee1102434ded.png)
 * Now play the game until you hit your breakpoint  
-![breakpoint](https://i.imgur.com/C1SVvii.png)
+![breakpoint](https://user-images.githubusercontent.com/4009096/76169475-d4a87100-6178-11ea-827b-2e9bae4bd608.png)
 * Now you can view variables and other values in real-time. To unfreeze game click continue in visual studio until you left all your breakpoints.
