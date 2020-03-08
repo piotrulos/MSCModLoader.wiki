@@ -15,7 +15,7 @@ To start you need installed **MSCLoader 0.4** or later, installed visual studio 
 * Run included `debug.bat` folder in your mods folder.
 * You can automate this process by using "post-build event command line" in visual studio
   *  Go to `Project > YourMod Properties...` (last option) then go to `Build Events` and in second window paste this:
-```
+```batch
 if "$(ConfigurationName)" == "Debug" (
 copy "$(TargetPath)" "D:\Steam\steamapps\common\My Summer Car\Mods" /y
 copy "$(TargetDir)$(TargetName).pdb" "D:\Steam\steamapps\common\My Summer Car\Mods" /y
