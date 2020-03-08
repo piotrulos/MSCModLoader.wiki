@@ -10,7 +10,7 @@ To start you need installed **MSCLoader 0.4** or later, installed visual studio 
 
 # Debugging with breakpoints
 * Set your project to `Debug` (remember to use `Release` when you ready to publish your mod)  
-![Debug](https://i.imgur.com/3jyarS3.png)
+![Debug](https://user-images.githubusercontent.com/4009096/76169484-fbff3e00-6178-11ea-8305-7788b61b06b5.png)
 * Compile your mod, and copy YourMod.dll and YourMod.pdb to mods folder.
 * Run included `debug.bat` folder in your mods folder.
 * You can automate this process by using "post-build event command line" in visual studio
