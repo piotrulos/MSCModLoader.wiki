@@ -3,6 +3,9 @@
 **Q: What is default keybinds for console/menu?**  
 A: For console it's standard console key `~`, for settings menu it's `Left CTRL + M`, it can be changed in mod settings.
 
+**Q: MSCPatcher crashes, doesn't work, shows error Help!**  
+A: **Make sure you unpacked all included files**, make sure you have .Net Framework 4 installed.  
+
 **Q: Something doesn't work in experimental game.**   
 A: Experimental builds are not supported and never will be, too much mess to maintain two forks. Wait for stable release of this update.      
 
@@ -23,10 +26,7 @@ A: You can't, because of above question, I'm tired of getting spammed about FPS 
     
 **Q: Installed mod and it don't work. Help!**  
 A: Make sure you installed it correctly. Then ask mod creator if you have problems with mod.  
-  
-**Q: MSCPatcher crashes, doesn't work. Help!**  
-A: Make sure you unpacked all included files, make sure you have .Net Framework 4 installed.  
-  
+ 
 **Q: It doesn't work on linux/mac. Help!**  
 A: It is designed to work under Windows. I don't have time to write specific version for 0.1% of users, also game doesn't have official linux/mac binaries. Almost half of the code will need to be rewritten for linux/mac. Nobody pays me for that. If you have tons of free time, go ahead it's open source.  
   
