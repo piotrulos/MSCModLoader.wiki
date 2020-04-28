@@ -3,7 +3,7 @@
 **Q: What is default keybinds for console/menu?**  
 A: For console it's standard console key `~`, for settings menu it's `Left CTRL + M`, it can be changed in mod settings.
 
-**Q: MSCPatcher crashes, doesn't work, shows error Help!**  
+**Q: MSCPatcher crashes, can't find file, shows error Help!**  
 A: **Make sure you unpacked all included files**, make sure you have .Net Framework 4 installed.  
 
 **Q: Something doesn't work in experimental game.**   
