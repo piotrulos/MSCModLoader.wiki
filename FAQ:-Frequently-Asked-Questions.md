@@ -4,7 +4,7 @@
 A: For console it's standard console key `~`, for settings menu it's `Left CTRL + M`, it can be changed in mod settings.
 
 **Q: MSCPatcher crashes, can't find file, shows error Help!**  
-A: **Make sure you unpacked all included files**, make sure you have .Net Framework 4 installed.  
+A: **Make sure you unpacked all included files**.  
 
 **Q: Something doesn't work in experimental game.**   
 A: Experimental builds are not supported and never will be, too much mess to maintain two forks. Wait for stable release of this update.      
