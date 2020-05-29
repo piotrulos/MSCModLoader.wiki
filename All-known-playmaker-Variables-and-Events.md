@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known global variables and events.
 
-Date updated: **23.12.2019** 
+Date updated: **29.05.2020** 
 
 # Variables
 
@@ -26,6 +26,7 @@ Date updated: **23.12.2019**
 * **[FsmFloat]** `GlobalTime`
 * **[FsmFloat]** `HouseElectricityKWH`
 * **[FsmFloat]** `InitateWait`
+* **[FsmFloat]** `OptionsClutchSensitivity`
 * **[FsmFloat]** `OptionsFFBMultiplier`
 * **[FsmFloat]** `OptionsSteeringRotAngle`
 * **[FsmFloat]** `ParentingInterval`
@@ -99,6 +100,7 @@ Date updated: **23.12.2019**
 * **[FsmBool]** `OptionsPartNames`
 * **[FsmBool]** `OptionsPermaDeath`
 * **[FsmBool]** `OptionsShifter`
+* **[FsmBool]** `OptionsShifterButton`
 * **[FsmBool]** `OptionsSteeringAid`
 * **[FsmBool]** `PlayerCarControl`
 * **[FsmBool]** `PlayerComputer`
@@ -117,6 +119,7 @@ Date updated: **23.12.2019**
 * **[FsmBool]** `PlayerVanControl`
 * **[FsmBool]** `PlayerWanted`
 * **[FsmBool]** `RallyDay`
+* **[FsmBool]** `RallyPlayerOnStage`
 * **[FsmBool]** `RallyTV`
 * **[FsmBool]** `SongImported`
 * **[FsmString]** `GUIgear`
@@ -182,7 +185,8 @@ Date updated: **23.12.2019**
 * **[FsmObject]** `RadioOnAir`
 * **[FsmObject]** `RadioOnFolk`
 * **[FsmMaterial]** `CarLightsOff`
-* **[FsmMaterial]** `CarLightsOn`   
+* **[FsmMaterial]** `CarLightsOn`
+          
 
 # Events   
 
@@ -269,8 +273,10 @@ Date updated: **23.12.2019**
 * `PLAYERFINGER`
 * `OPENBAG`
 * `REVERSE`
+* `GREETINGS`
 
 # Change Log
+**29.05.2020** - Added 3 new variables and `GREETINGS` event from 29.05 update
 **15.11.2019** - Added 3 new variables `PlayerHelmet`, `CarVelocity` and `PlayerVelocity` from 15.11 update     
 **20.08.2019** - Added new variable `RallyTV` from 20.08 update    
 **05.09.2019** - Added new 5 variables and event from 9.5.2019 update    
