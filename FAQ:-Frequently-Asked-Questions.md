@@ -6,6 +6,9 @@ A: For console it's standard console key `~`, for settings menu it's `Left CTRL 
 **Q: MSCPatcher crashes, can't find file, shows error Help!**  
 A: **Make sure you unpacked all included files**.  
 
+**Q: MSCPatcher show file is denied error. Help!**  
+A: Don't use system protected folders like "Program files" but if you do, right click mscpatcher.exe and select as admin.  
+
 **Q: Something doesn't work in experimental game.**   
 A: Experimental builds are not supported and never will be, too much mess to maintain two forks. Wait for stable release of this update.      
 
