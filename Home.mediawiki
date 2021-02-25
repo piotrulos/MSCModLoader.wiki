@@ -8,6 +8,7 @@ For players:
 * [[How to install MSCLoader using MSCPatcher]]
 * [[MSCPatcher explained]]
 * [[How to install mods]]
+* [https://github.com/piotrulos/MSCModLoader/issues/123 Unofficial tutorial for linux]
 
 For modders:
 * [[Install Visual Studio for MSCLoader]]
