@@ -31,7 +31,7 @@ A: You can't, because of above question, I'm tired of getting spammed about FPS 
 A: Make sure you installed it correctly. Then ask mod creator if you have problems with mod.  
  
 **Q: It doesn't work on linux/mac. Help!**  
-A: It is designed to work under Windows. I don't have time to write specific version for 0.1% of users, also game doesn't have official linux/mac binaries. Almost half of the code will need to be rewritten for linux/mac. Nobody pays me for that. If you have tons of free time, go ahead it's open source.  
+A: It is designed to work under Windows. I don't have time to write specific version for 0.1% of users, also game doesn't have official linux/mac binaries. But there is great unofficial tutorial [here](https://github.com/piotrulos/MSCModLoader/issues/123) how to use it under linux through steam proton.
   
 **Q: Not working. Stupid!**  
 A: Change your lightbulb it helped me.  
