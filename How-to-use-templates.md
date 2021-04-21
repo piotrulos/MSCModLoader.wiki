@@ -19,9 +19,11 @@ I used default name **MyMod1**. Click **Create**
 * Go to `\Steam\steamapps\common\My Summer Car\mysummercar_Data\Managed` and select two needed .dlls
 
 **These are:** `MSCLoader.dll` and `UnityEngine.dll`    
+
 ![obraz](https://user-images.githubusercontent.com/4009096/115609265-9ec83c80-a2e7-11eb-9b82-c538205ce8b6.png)
 
 * Click **OK**   
+
 ![obraz](https://user-images.githubusercontent.com/4009096/115609468-d9ca7000-a2e7-11eb-9068-4f162953bed0.png)
 
 
