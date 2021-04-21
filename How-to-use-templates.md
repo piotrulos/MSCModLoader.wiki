@@ -19,11 +19,10 @@ I used default name **MyMod1**. Click **Create**
 * Go to `\Steam\steamapps\common\My Summer Car\mysummercar_Data\Managed` and select two needed .dlls
 
 **These are:** `MSCLoader.dll` and `UnityEngine.dll`    
+![obraz](https://user-images.githubusercontent.com/4009096/115609265-9ec83c80-a2e7-11eb-9b82-c538205ce8b6.png)
+
+* Click **OK**
 
 
-You may also add: `UnityEngine.UI.dll` and `PlayMaker.dll` if you will be using them.
-
-* Reason for point directly to MSC folder is: you will always have up to date version of .dlls 
-* Click **Add** and then ok on Reference manager and BAM you are good to go.
 
 **NOTE:** When building mod, always make sure you are on **Release** 
