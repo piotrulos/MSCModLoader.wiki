@@ -4,7 +4,6 @@ Select below:
 * [[FAQ: Frequently Asked Questions]]
 
 For players:
-* [[How to download MSCLoader using Launcher]]
 * [[How to install MSCLoader using MSCPatcher]]
 * [[MSCPatcher explained]]
 * [[How to install mods]]
