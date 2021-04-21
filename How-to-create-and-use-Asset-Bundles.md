@@ -4,7 +4,7 @@ This tutorial is only how to create and import asset bundles, if you want some t
 Best way to start with unity is official documentation ([click here for version 5.0](https://docs.unity3d.com/500/Documentation/Manual/index.html))  
 
 # What do you need?
-* [Unity 5.0.0f4 (32-bit)](https://unity3d.com/get-unity/download/archive) (current unity used in game, kinda old but still can download from archive, go to unity 5.x and scroll all way to bottom)
+* [Unity 5.0.0f4 (32-bit) or (64-bit)](https://unity3d.com/get-unity/download/archive) (current unity used in game, kinda old but still can download from archive, go to unity 5.x and scroll all way to bottom)
 * [Prepared project for unity with assetbundle script](http://my-summer-car.ml/ab/MSC%20Asset%20Bundles.zip).
 
 # Let's start
