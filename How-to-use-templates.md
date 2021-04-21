@@ -30,4 +30,6 @@ I used default name **MyMod1**. Click **Create**
 
 ![obraz](https://user-images.githubusercontent.com/4009096/115609616-0bdbd200-a2e8-11eb-9006-d75ab47f95c3.png)
 
-**NOTE:** When building mod, always make sure you are on **Release** 
+**NOTE:** When building mod, always make sure you are on **Release** instead of **Debug**   
+
+![obraz](https://user-images.githubusercontent.com/4009096/115609825-51000400-a2e8-11eb-974e-a92ef7a7b7aa.png)
