@@ -26,10 +26,12 @@ Date updated: **29.05.2020**
 * **[FsmFloat]** `GlobalTime`
 * **[FsmFloat]** `HouseElectricityKWH`
 * **[FsmFloat]** `InitateWait`
+* **[FsmFloat]** `MotorMass`
 * **[FsmFloat]** `OptionsClutchSensitivity`
 * **[FsmFloat]** `OptionsFFBMultiplier`
 * **[FsmFloat]** `OptionsSteeringRotAngle`
 * **[FsmFloat]** `ParentingInterval`
+* **[FsmFloat]** `PartsAssemblyTolerance`
 * **[FsmFloat]** `PlayerAllergy`
 * **[FsmFloat]** `PlayerBerryPickSkill`
 * **[FsmFloat]** `PlayerBurns`
@@ -135,6 +137,7 @@ Date updated: **29.05.2020**
 * **[FsmString]** `PlayerName`
 * **[FsmString]** `RallyBestTime`
 * **[FsmString]** `RallyCurrentTime`
+* **[FsmString]** `SaveCarparts`
 * **[FsmString]** `SaveSlot`
 * **[FsmString]** `Version`
 * **[FsmString]** `WWWChatAddress`
@@ -149,6 +152,7 @@ Date updated: **29.05.2020**
 * **[FsmVector3]** `PlayerCrashEnergy`
 * **[FsmVector3]** `PlayerDir`
 * **[FsmVector3]** `PlayerVelocity`
+* **[FsmGameObject]** `AssemblyDatabase`
 * **[FsmGameObject]** `AssemblyPart`
 * **[FsmGameObject]** `AssemblyPoint`
 * **[FsmGameObject]** `BodyBootlid`
@@ -159,6 +163,8 @@ Date updated: **29.05.2020**
 * **[FsmGameObject]** `BodyFenderLeft`
 * **[FsmGameObject]** `BodyFenderRight`
 * **[FsmGameObject]** `BodyHood`
+* **[FsmGameObject]** `CarRadio`
+* **[FsmGameObject]** `CarTireDB`
 * **[FsmGameObject]** `GUIGearObject`
 * **[FsmGameObject]** `HoistHook`
 * **[FsmGameObject]** `ItemInHand`
@@ -186,6 +192,7 @@ Date updated: **29.05.2020**
 * **[FsmObject]** `RadioOnFolk`
 * **[FsmMaterial]** `CarLightsOff`
 * **[FsmMaterial]** `CarLightsOn`
+
           
 
 # Events   
@@ -276,6 +283,7 @@ Date updated: **29.05.2020**
 * `GREETINGS`
 
 # Change Log
+**01.04.2021** - Added 5 new variables from 01.04 update
 **29.05.2020** - Added 3 new variables and `GREETINGS` event from 29.05 update
 **15.11.2019** - Added 3 new variables `PlayerHelmet`, `CarVelocity` and `PlayerVelocity` from 15.11 update     
 **20.08.2019** - Added new variable `RallyTV` from 20.08 update    
