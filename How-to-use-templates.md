@@ -9,7 +9,9 @@ Click **next**...
 
 I used default name **MyMod1**. Click **Create**
 
-* Go ahead and click `TestMod.cs` (or whatever you named it) on the right.
+![obraz](https://user-images.githubusercontent.com/4009096/115608600-c79c0200-a2e6-11eb-96b5-0b66be51a30d.png)
+
+* On the "Solution explorer", right click **References** and select **Add Reference...**
 
 * There are errors but don't worry, this is ok.
 * I think you already used **MSCPatcher** and installed **MSCLoader** on My Summer Car?
