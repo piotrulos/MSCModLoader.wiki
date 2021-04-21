@@ -9,7 +9,7 @@ Click **next**...
 
 I used default name **MyMod1**. Click **Create**
 
-On the "Solution explorer" (on the right of your screen), right click **References** and select **Add Reference...**:   
+* On the "Solution explorer" (on the right of your screen), right click **References** and select **Add Reference...**:   
 
 ![obraz](https://user-images.githubusercontent.com/4009096/115608600-c79c0200-a2e6-11eb-96b5-0b66be51a30d.png)
 
