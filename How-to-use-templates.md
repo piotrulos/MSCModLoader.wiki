@@ -13,15 +13,13 @@ I used default name **MyMod1**. Click **Create**
 
 ![obraz](https://user-images.githubusercontent.com/4009096/115608600-c79c0200-a2e6-11eb-96b5-0b66be51a30d.png)
 
-* There are errors but don't worry, this is ok.
-* I think you already used **MSCPatcher** and installed **MSCLoader** on My Summer Car?
-* If yes go ahead, on the right menu (Solution Explorer), **Right Click** on references and click **Add Reference...**
-* In the new window click **Browse...** on the bottom
+* Click **Browse...**
 
-
+![obraz](https://user-images.githubusercontent.com/4009096/115608974-3f6a2c80-a2e7-11eb-8efd-4f1cfcaa7aea.png)
 * Go to `\Steam\steamapps\common\My Summer Car\mysummercar_Data\Managed` and select two needed .dlls
 
-**These are:** `MSCLoader.dll` and `UnityEngine.dll`
+**These are:** `MSCLoader.dll` and `UnityEngine.dll`    
+
 
 You may also add: `UnityEngine.UI.dll` and `PlayMaker.dll` if you will be using them.
 
