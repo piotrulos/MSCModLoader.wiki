@@ -1,9 +1,13 @@
 # How to use templates
-If you installed templates correctly in new project dialog you should see that, when searching for msc:    
+If you installed templates correctly in new project dialog you should see that, when searching for msc:      
+
 ![image](https://user-images.githubusercontent.com/4009096/58191787-98765380-7cbf-11e9-9aff-2f5b30d322a1.png)   
 
-Let's go and create this I named my Mod **TestMod**.
+Click **next**...    
 
+![obraz](https://user-images.githubusercontent.com/4009096/115608093-17c69480-a2e6-11eb-82df-35864bfd88e4.png)
+
+I used default name **MyMod1**. Click **Create**
 
 * Go ahead and click `TestMod.cs` (or whatever you named it) on the right.
 
