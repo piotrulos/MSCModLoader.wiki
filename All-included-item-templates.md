@@ -8,4 +8,4 @@ For now there are only 3 templates:
 * **Mod Class** - is a main MSCLoader class, you should have only one.
 * **MonoBehaviour Class** - is a standard Unity class, you can use as many as you want.
 
-![Added command](https://i.imgur.com/TjTSOC5.png)
+![obraz](https://user-images.githubusercontent.com/4009096/115609914-7260f000-a2e8-11eb-8e73-f27ed1fdd7f4.png)
