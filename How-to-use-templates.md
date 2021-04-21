@@ -26,5 +26,8 @@ I used default name **MyMod1**. Click **Create**
 
 ![obraz](https://user-images.githubusercontent.com/4009096/115609468-d9ca7000-a2e7-11eb-9068-4f162953bed0.png)
 
+* Now Double-click **MyMod1.cs** in soulution explorer and this is your place to add your code.
+
+![obraz](https://user-images.githubusercontent.com/4009096/115609616-0bdbd200-a2e8-11eb-9006-d75ab47f95c3.png)
 
 **NOTE:** When building mod, always make sure you are on **Release** 
