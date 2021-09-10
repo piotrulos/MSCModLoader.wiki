@@ -12,3 +12,38 @@ Check out [piotrulos wiki page for debugging mods](https://github.com/piotrulos/
             * From your mods folder MOVE the api, '*.dll' and the api’s unity debug file '*.mdb' to "Mods/References":
 ![dd](https://i.imgur.com/3E8alwN.png)
 * You should be able to debug your mod with Visual Studios and debug the api by setting break points, break conditions, view values, etc.
+
+UPDATE:
+Here's an visual studio build event script to automate this process:
+
+--------------------------------------------------------------------
+if "$(ConfigurationName)" == "Debug" (
+copy "$(TargetPath)" "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods" /y
+copy "$(TargetDir)$(TargetName).pdb" "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods" /y
+cd "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods"
+call "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\debug.bat"
+copy "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\$(TargetName).dll.mdb" "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\References" /y
+copy "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\$(TargetName).dll" "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\References" /y
+del "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\$(TargetName).pdb" /q
+del "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\$(TargetName).dll.mdb" /q
+del "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\$(TargetName).dll" /q
+) ELSE (
+copy "$(TargetPath)" "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\References" /y
+)
+--------------------------------------------------------------------
+
+Obviously replace mod folder locations with your own.
+Copy and paste the script into your post build event section.
+
+if debug configuration:
+> copies api.dll to mods folder
+> copes api.pdb to mods folder
+> calls debug.bat (creates api.dll.mdb file)
+> copies api.dll to mods/references folder
+> copies api.dll.mdb to mods/references folder
+> deletes api.dll from mods folder.
+> deletes api.pdb from mods folder.
+> deletes api.dll.mdb from mods folder.
+
+if release configuration:
+> copies api.dll to mods/references folder
