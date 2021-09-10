@@ -17,19 +17,32 @@ UPDATE:
 Here's an visual studio build event script to automate this process:
 
 --------------------------------------------------------------------
-if "$(ConfigurationName)" == "Debug" (
-copy "$(TargetPath)" "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods" /y
-copy "$(TargetDir)$(TargetName).pdb" "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods" /y
-cd "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods"
-call "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\debug.bat"
-copy "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\$(TargetName).dll.mdb" "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\References" /y
-copy "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\$(TargetName).dll" "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\References" /y
-del "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\$(TargetName).pdb" /q
-del "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\$(TargetName).dll.mdb" /q
-del "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\$(TargetName).dll" /q
-) ELSE (
-copy "$(TargetPath)" "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\References" /y
-)
+`if "$(ConfigurationName)" == "Debug" (`
+
+`copy "$(TargetPath)" "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods" /y`
+
+`copy "$(TargetDir)$(TargetName).pdb" "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods" /y`
+
+`cd "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods"`
+
+`call "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\debug.bat"`
+
+`copy "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\$(TargetName).dll.mdb" "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\References" /y`
+
+`copy "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\$(TargetName).dll" "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\References" /y`
+
+`del "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\$(TargetName).pdb" /q`
+
+`del "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\$(TargetName).dll.mdb" /q`
+
+`del "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\$(TargetName).dll" /q`
+
+`) ELSE (`
+
+`copy "$(TargetPath)" "D:\Games\SteamApps\steamapps\common\My Summer Car\Mods\References" /y`
+
+`)`
+
 --------------------------------------------------------------------
 
 Obviously replace mod folder locations with your own.
@@ -46,4 +59,4 @@ if debug configuration:
 > deletes api.dll.mdb from mods folder.
 
 if release configuration:
-> copies api.dll to mods/references folder
+> copies api.dll to mods/references folder> 1. * 
