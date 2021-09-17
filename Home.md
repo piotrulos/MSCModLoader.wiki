@@ -1,23 +1,20 @@
-Welcome to the MSC Mod Loader documentation!
-Select below:
-
+Welcome to the MSCLoader wiki!   
 * [[FAQ: Frequently Asked Questions]]
 
-For players:
+# For players
 * [[How to install MSCLoader using MSCPatcher]]
 * [[MSCPatcher explained]]
 * [[How to install mods]]
-* [https://github.com/piotrulos/MSCModLoader/issues/123 Unofficial tutorial for linux]
+* [Unofficial tutorial for linux (wine/proton)](https://github.com/piotrulos/MSCModLoader/discussions/135)
 
-For modders:
+# For modders
 * [[Install Visual Studio for MSCLoader]]
 * [[Install template for Visual Studio]]
-* [[How to use templates|How to use project template]]
+* [[How to use templates]]
 * [[All included item templates]]
 * [[Debugging your mods in Visual Studio]]
 * [[Enable DevMode to help with debugging]]
 * [[Update notifications and metadata]]
 * [[All known playmaker Variables and Events]]
-
-* [http://my-summer-car.ml/docs MSCLoader API] 
+* [MSCLoader API](http://my-summer-car.ml/docs)
 * [[How to create and use Asset Bundles]]
