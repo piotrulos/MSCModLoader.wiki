@@ -15,6 +15,6 @@ Welcome to the MSCLoader wiki!
 * [[Debugging your mods in Visual Studio]]
 * [[Enable DevMode to help with debugging]]
 * [[Update notifications and metadata]]
-* [[All known playmaker Variables and Events]]
+* [[All Playmaker Global Variables and Events]]
 * [MSCLoader API](http://my-summer-car.ml/docs)
 * [[How to create and use Asset Bundles]]
