@@ -1,0 +1,1 @@
+Moved to [[All Playmaker Global Variables and Events]]
