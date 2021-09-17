@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called PlayMaker, here are all known global variables and events.
 
-Date updated: **01.04.2021** 
+Date updated: **17.09.2021** 
 
 # Variables
 
@@ -48,6 +48,7 @@ Date updated: **01.04.2021**
 * **[FsmFloat]** `PlayerMovementSpeed`
 * **[FsmFloat]** `PlayerNetIncome`
 * **[FsmFloat]** `PlayerRaycastDistance`
+* **[FsmFloat]** `PlayerRoadLane`
 * **[FsmFloat]** `PlayerStress`
 * **[FsmFloat]** `PlayerStressRate`
 * **[FsmFloat]** `PlayerThirst`
@@ -283,6 +284,7 @@ Date updated: **01.04.2021**
 * `GREETINGS`
 
 # Change Log
+**17.09.2021** - Added `PlayerRoadLane` variable
 **01.04.2021** - Added 5 new variables from 01.04 update   
 **29.05.2020** - Added 3 new variables and `GREETINGS` event from 29.05 update
 **15.11.2019** - Added 3 new variables `PlayerHelmet`, `CarVelocity` and `PlayerVelocity` from 15.11 update     
