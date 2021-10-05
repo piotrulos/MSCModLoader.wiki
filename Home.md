@@ -11,7 +11,6 @@ Welcome to the MSCLoader wiki!
 * [[Install Visual Studio for MSCLoader]]
 * [[Install template for Visual Studio]]
 * [[How to use templates]]
-* [[All included item templates]]
 * [[Debugging your mods in Visual Studio]]
 * [[Enable DevMode to help with debugging]]
 * [[Update notifications and metadata]]
