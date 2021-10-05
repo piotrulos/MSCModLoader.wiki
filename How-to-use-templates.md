@@ -28,3 +28,6 @@ Now Double-click **MyMod1.cs** in soulution explorer and this is your place to a
 **NOTE:** When building mod, always make sure you are on **Release** instead of **Debug**   
 
 ![obraz](https://user-images.githubusercontent.com/4009096/115609825-51000400-a2e8-11eb-974e-a92ef7a7b7aa.png)
+
+# See Also
+* [[All included item templates]]
