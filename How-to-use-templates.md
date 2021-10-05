@@ -15,14 +15,15 @@ You should see a menu like this
 ![obraz](https://user-images.githubusercontent.com/4009096/136068714-7413c355-ec91-450d-83b6-a93970d808f9.png)
 
 Click **Browse...** to setup your location to mysummcercar managed path, usually it's something like this `D:\Steam\steamapps\common\My Summer Car\mysummercar_Data\Managed`    
+
 Also fill info about your mod (name, author, version)    
 To learn more about functions and order of execution check here:    
 [[Order of execution in mod class]]    
 [[Mod class functions explained]]
 
-* Now Double-click **MyMod1.cs** in soulution explorer and this is your place to add your code.
+Now Double-click **MyMod1.cs** in soulution explorer and this is your place to add your code.
 
-![obraz](https://user-images.githubusercontent.com/4009096/115609616-0bdbd200-a2e8-11eb-9006-d75ab47f95c3.png)
+![obraz](https://user-images.githubusercontent.com/4009096/136070302-6bad0c1f-0df4-4617-b2d2-01d5eb6d3353.png)
 
 **NOTE:** When building mod, always make sure you are on **Release** instead of **Debug**   
 
