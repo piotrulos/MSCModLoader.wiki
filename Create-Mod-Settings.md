@@ -48,7 +48,7 @@ public override void ModSettings()
 }
 ```
 **Result**   
-Float slider with range from 0 to 3 with default value as 0, and text values from `sliderValues` array
+Float slider with range from 0 to 3 with default value as 0, and text values from `sliderValues` array    
 0 = "Something"   
 1 = "Something2"   
 2 = "Something3"   
