@@ -16,7 +16,7 @@ Welcome to the MSCLoader wiki!
 * [[Update notifications and metadata]]
 * [[All Playmaker Global Variables and Events]]
 * [MSCLoader API](http://my-summer-car.ml/docs)
+* [[How to create and use Asset Bundles]]
 
 ## MSCLoader 1.2+ changes
 * [[Simplified settings initialization examples]]
-* [[How to create and use Asset Bundles]]
