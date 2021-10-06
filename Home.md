@@ -18,5 +18,5 @@ Welcome to the MSCLoader wiki!
 * [MSCLoader API](http://my-summer-car.ml/docs)
 * [[How to create and use Asset Bundles]]
 
-## MSCLoader 1.2+ changes
-* [[Simplified settings initialization examples]]
+## MSCLoader 1.2+ examples
+* [[Create Mod Settings]]
