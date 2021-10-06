@@ -53,4 +53,31 @@ Float slider with range from 0 to 3 with default value as 0, and text values fro
 1 = "Something2"   
 2 = "Something3"   
 3 = "Something4"  
-![obraz](https://user-images.githubusercontent.com/4009096/136265416-5610beae-8c9e-42ac-83b3-2ba27580150c.png)
+![obraz](https://user-images.githubusercontent.com/4009096/136265416-5610beae-8c9e-42ac-83b3-2ba27580150c.png)  '
+## SettingsTextBox
+Use to add editable textbox to settings
+
+```csharp
+AddTextBox(Mod mod, string settingID, string name, string value, string placeholderText)
+AddTextBox(Mod mod, string settingID, string name, string value, string placeholderText, InputField.ContentType contentType)
+```
+**Note:** this overloads may require you to add `UnityEngine.UI.dll` reference   
+**mod** - your mod instance (usually `this`)    
+**settingID** - unique setting ID    
+**name** - Name of the textbox (visible in settings)   
+**value** - Default text value (type `string.Empty` if no default value needed)   
+**placeholderText** - placeholder text shown inside textbox when value is empty (like `"enter text here..."`)  
+**contentType** -  Unity `InputField.ContentType`   
+### UsageExamples 
+```csharp
+SettingsTextBox my_textBox;
+
+public override void ModSettings()
+{
+    Settings.AddHeader(this, "This is TextBox test");
+    my_textBox = Settings.AddTextBox(this, "my_textBox", "This is my TextBox", string.Empty, "Enter text here...");
+}
+```
+**Result**  
+TextBox without default value with placeholder "Enter text here..."   
+![obraz](https://user-images.githubusercontent.com/4009096/136268268-cfc64938-75c6-4398-bb72-d8af535a927b.png)
