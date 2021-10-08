@@ -1,5 +1,5 @@
 # Mod Settings
-Mod settings need to be created in main Mod class by overriding ModSettings()
+Mod settings need to be created in main Mod class by overriding `ModSettings()`
 ```csharp
 public class MyMod1 : Mod
 {
@@ -16,7 +16,7 @@ public class MyMod1 : Mod
 }
 ```
 
-If you want to update some things controlled by settings when settings valued are loaded from save, you need to also override ModSettingsLoaded()
+If you want to update some things controlled by settings when settings valued are loaded from save, you need to also override `ModSettingsLoaded()`
 
 ```csharp
 public class MyMod1 : Mod
