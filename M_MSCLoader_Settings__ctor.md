@@ -10,16 +10,16 @@ Constructor for Settings
 **C#**<br />
 ``` C#
 public Settings(
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> id,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> name,
-	<a href="https://docs.microsoft.com/dotnet/api/system.action" target="_self">Action</a> doAction
+	string id,
+	string name,
+	Action doAction
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>id</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Unique settings ID for your mod</dd><dt>name</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Name of the setting</dd><dt>doAction</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.action" target="_self">System.Action</a><br />Function to execute for this setting</dd></dl>
+&nbsp;<dl><dt>id</dt><dd>Type: System.String<br />Unique settings ID for your mod</dd><dt>name</dt><dd>Type: System.String<br />Name of the setting</dd><dt>doAction</dt><dd>Type: System.Action<br />Function to execute for this setting</dd></dl>
 
 ## See Also
 

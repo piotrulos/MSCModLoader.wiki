@@ -10,14 +10,14 @@ Same as ModConsole.Print(obj);
 **C#**<br />
 ``` C#
 public static void Log(
-	<a href="https://docs.microsoft.com/dotnet/api/system.object" target="_self">Object</a> obj
+	Object obj
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModConsole.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>obj</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_self">System.Object</a><br />object to print to console.</dd></dl>
+&nbsp;<dl><dt>obj</dt><dd>Type: System.Object<br />object to print to console.</dd></dl>
 
 ## See Also
 

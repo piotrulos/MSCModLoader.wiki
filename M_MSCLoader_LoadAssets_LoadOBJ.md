@@ -11,20 +11,20 @@ Load (*.obj) file from mod assets folder and return as GameObject
 
 **C#**<br />
 ``` C#
-[<a href="https://docs.microsoft.com/dotnet/api/system.obsoleteattribute" target="_self">ObsoleteAttribute</a>("LoadOBJ is deprecated, please use AssetBundles instead.", 
+[ObsoleteAttribute("LoadOBJ is deprecated, please use AssetBundles instead.", 
 	true)]
 public static GameObject LoadOBJ(
 	<a href="T_MSCLoader_Mod">Mod</a> mod,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> fileName,
-	<a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">bool</a> collider = true,
-	<a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">bool</a> rigidbody = false
+	string fileName,
+	bool collider = true,
+	bool rigidbody = false
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/LoadAssets.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Mod instance.</dd><dt>fileName</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />File name to load from assets folder (for example "beer.obj")</dd><dt>collider (Optional)</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">System.Boolean</a><br />Apply mesh collider to object</dd><dt>rigidbody (Optional)</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">System.Boolean</a><br />Apply rigidbody to object to affect gravity (don't do it without collider)</dd></dl>
+&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Mod instance.</dd><dt>fileName</dt><dd>Type: System.String<br />File name to load from assets folder (for example "beer.obj")</dd><dt>collider (Optional)</dt><dd>Type: System.Boolean<br />Apply mesh collider to object</dd><dt>rigidbody (Optional)</dt><dd>Type: System.Boolean<br />Apply rigidbody to object to affect gravity (don't do it without collider)</dd></dl>
 
 #### Return Value
 Type: GameObject<br />Returns unity GameObject

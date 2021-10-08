@@ -9,7 +9,7 @@ Return all settings for mod.
 
 **C#**<br />
 ``` C#
-public static <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.list-1" target="_self">List</a><<a href="T_MSCLoader_Settings">Settings</a>> Get(
+public static List<<a href="T_MSCLoader_Settings">Settings</a>> Get(
 	<a href="T_MSCLoader_Mod">Mod</a> mod
 )
 ```
@@ -20,7 +20,7 @@ public static <a href="https://docs.microsoft.com/dotnet/api/system.collections.
 &nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />The mod to get the settings for.</dd></dl>
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.list-1" target="_self">List</a>(<a href="T_MSCLoader_Settings">Settings</a>)<br />List of Settings for the mod.
+Type: List(<a href="T_MSCLoader_Settings">Settings</a>)<br />List of Settings for the mod.
 
 ## See Also
 

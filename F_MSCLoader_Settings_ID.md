@@ -9,13 +9,13 @@ The ID of the settings (Should only be used once in your mod).
 
 **C#**<br />
 ``` C#
-public <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> ID
+public string ID
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Field Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">String</a>
+Type: String
 
 ## See Also
 

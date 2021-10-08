@@ -9,7 +9,7 @@ Mod assets folder, use this if you want load custom content.
 
 **C#**<br />
 ``` C#
-public static <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> GetModAssetsFolder(
+public static string GetModAssetsFolder(
 	<a href="T_MSCLoader_Mod">Mod</a> mod
 )
 ```
@@ -20,7 +20,7 @@ public static <a href="https://docs.microsoft.com/dotnet/api/system.string" targ
 &nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod Class.</dd></dl>
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">String</a><br />Path to your mod assets folder
+Type: String<br />Path to your mod assets folder
 
 ## See Also
 

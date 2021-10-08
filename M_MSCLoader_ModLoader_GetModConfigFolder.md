@@ -11,9 +11,9 @@
 
 **C#**<br />
 ``` C#
-[<a href="https://docs.microsoft.com/dotnet/api/system.obsoleteattribute" target="_self">ObsoleteAttribute</a>("Rename to GetModSettingsFolder(), config is old unused name", 
+[ObsoleteAttribute("Rename to GetModSettingsFolder(), config is old unused name", 
 	true)]
-public static <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> GetModConfigFolder(
+public static string GetModConfigFolder(
 	<a href="T_MSCLoader_Mod">Mod</a> mod
 )
 ```
@@ -24,7 +24,7 @@ public static <a href="https://docs.microsoft.com/dotnet/api/system.string" targ
 &nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod Class.</dd></dl>
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">String</a><br />Path to your mod config folder
+Type: String<br />Path to your mod config folder
 
 ## See Also
 

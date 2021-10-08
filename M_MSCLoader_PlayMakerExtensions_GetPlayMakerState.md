@@ -11,14 +11,14 @@ Get PlayMaker state from this object by Name
 ``` C#
 public static FsmState GetPlayMakerState(
 	this GameObject obj,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> stateName
+	string stateName
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/PlayMakerExtensions.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>obj</dt><dd>Type: GameObject<br />this game object</dd><dt>stateName</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Name of the PlayMaker state</dd></dl>
+&nbsp;<dl><dt>obj</dt><dd>Type: GameObject<br />this game object</dd><dt>stateName</dt><dd>Type: System.String<br />Name of the PlayMaker state</dd></dl>
 
 #### Return Value
 Type: FsmState<br />FsmState

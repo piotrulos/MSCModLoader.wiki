@@ -9,13 +9,13 @@ Song info readed from metadata (if available)
 
 **C#**<br />
 ``` C#
-public <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> songInfo
+public string songInfo
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModAudioStream.cs" title="View the source code">View Source</a><br />
 
 #### Field Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">String</a>
+Type: String
 
 ## See Also
 

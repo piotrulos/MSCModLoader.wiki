@@ -9,13 +9,13 @@ Mod Icon from Resources or Embedded Resources.
 
 **C#**<br />
 ``` C#
-public virtual <a href="https://docs.microsoft.com/dotnet/api/system.byte" target="_self">byte</a>[] Icon { get; set; }
+public virtual byte[] Icon { get; set; }
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Mod.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.byte" target="_self">Byte</a>[]
+Type: Byte[]
 
 ## See Also
 

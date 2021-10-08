@@ -10,15 +10,15 @@ Play loaded audio file from specifed time.
 **C#**<br />
 ``` C#
 public void Play(
-	<a href="https://docs.microsoft.com/dotnet/api/system.single" target="_self">float</a> time,
-	<a href="https://docs.microsoft.com/dotnet/api/system.single" target="_self">float</a> delay = 1f
+	float time,
+	float delay = 1f
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModAudio.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>time</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.single" target="_self">System.Single</a><br />time to start</dd><dt>delay (Optional)</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.single" target="_self">System.Single</a><br />optional delay</dd></dl>
+&nbsp;<dl><dt>time</dt><dd>Type: System.Single<br />time to start</dd><dt>delay (Optional)</dt><dd>Type: System.Single<br />optional delay</dd></dl>
 
 ## See Also
 

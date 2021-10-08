@@ -10,14 +10,14 @@ Loads assetbundle from Resources
 **C#**<br />
 ``` C#
 public static AssetBundle LoadBundle(
-	<a href="https://docs.microsoft.com/dotnet/api/system.byte" target="_self">byte</a>[] assetBundleFromResources
+	byte[] assetBundleFromResources
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/LoadAssets.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>assetBundleFromResources</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.byte" target="_self">System.Byte</a>[]<br />Resource path</dd></dl>
+&nbsp;<dl><dt>assetBundleFromResources</dt><dd>Type: System.Byte[]<br />Resource path</dd></dl>
 
 #### Return Value
 Type: AssetBundle<br />Unity AssetBundle

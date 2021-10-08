@@ -11,7 +11,7 @@ Get a variable of specified type and name.
 ``` C#
 public static T GetVariable<T>(
 	this PlayMakerFSM pm,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> ID
+	string ID
 )
 where T : new()
 
@@ -20,7 +20,7 @@ where T : new()
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/PlayMakerExtensions.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>pm</dt><dd>Type: PlayMakerFSM<br />PlayMakerFSM</dd><dt>ID</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Name of the variable to find.</dd></dl>
+&nbsp;<dl><dt>pm</dt><dd>Type: PlayMakerFSM<br />PlayMakerFSM</dd><dt>ID</dt><dd>Type: System.String<br />Name of the variable to find.</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd>Type of variable to get.</dd></dl>

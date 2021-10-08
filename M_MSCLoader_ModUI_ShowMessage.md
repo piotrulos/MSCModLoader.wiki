@@ -10,14 +10,14 @@ Show Message Box with simple message
 **C#**<br />
 ``` C#
 public static void ShowMessage(
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> message
+	string message
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModUI.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>message</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Message content</dd></dl>
+&nbsp;<dl><dt>message</dt><dd>Type: System.String<br />Message content</dd></dl>
 
 ## See Also
 

@@ -11,15 +11,15 @@ Hook to playmaker state
 ``` C#
 public static void FsmInject(
 	GameObject gameObject,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> stateName,
-	<a href="https://docs.microsoft.com/dotnet/api/system.action" target="_self">Action</a> hook
+	string stateName,
+	Action hook
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/FsmHook.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>gameObject</dt><dd>Type: GameObject<br />GameObject where to hook</dd><dt>stateName</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Name of the state</dd><dt>hook</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.action" target="_self">System.Action</a><br />Your function to hook</dd></dl>
+&nbsp;<dl><dt>gameObject</dt><dd>Type: GameObject<br />GameObject where to hook</dd><dt>stateName</dt><dd>Type: System.String<br />Name of the state</dd><dt>hook</dt><dd>Type: System.Action<br />Your function to hook</dd></dl>
 
 ## See Also
 

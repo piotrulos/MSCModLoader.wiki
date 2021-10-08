@@ -9,13 +9,13 @@ Default Value for setting.
 
 **C#**<br />
 ``` C#
-public <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_self">Object</a> Value { get; set; }
+public Object Value { get; set; }
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_self">Object</a>
+Type: Object
 
 ## See Also
 

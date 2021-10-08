@@ -9,13 +9,13 @@ Check if the keybind was just released. (Same behaviour as GetKeyUp)
 
 **C#**<br />
 ``` C#
-public <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">bool</a> GetKeybindUp()
+public bool GetKeybindUp()
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Keybind.cs" title="View the source code">View Source</a><br />
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">Boolean</a><br />true, Check if the keybind was just released.
+Type: Boolean<br />true, Check if the keybind was just released.
 
 ## See Also
 

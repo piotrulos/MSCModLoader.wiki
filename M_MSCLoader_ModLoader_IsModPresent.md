@@ -9,18 +9,18 @@ Check if other ModID is present and enabled
 
 **C#**<br />
 ``` C#
-public static <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">bool</a> IsModPresent(
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> ModID
+public static bool IsModPresent(
+	string ModID
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModLoader.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>ModID</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Mod ID of other mod to check (Case sensitive)</dd></dl>
+&nbsp;<dl><dt>ModID</dt><dd>Type: System.String<br />Mod ID of other mod to check (Case sensitive)</dd></dl>
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">Boolean</a><br />true if mod ID is present
+Type: Boolean<br />true if mod ID is present
 
 ## See Also
 

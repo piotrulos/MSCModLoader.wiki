@@ -9,13 +9,13 @@ The help message that will be displayed for the command when the user types "hel
 
 **C#**<br />
 ``` C#
-public abstract <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> Help { get; }
+public abstract string Help { get; }
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ConsoleCommand.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">String</a>
+Type: String
 
 ## See Also
 

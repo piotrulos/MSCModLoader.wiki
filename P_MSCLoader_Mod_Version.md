@@ -9,13 +9,13 @@ The current version of the mod. (prefered standard version format: 2, 3 or 4 dig
 
 **C#**<br />
 ``` C#
-public abstract <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> Version { get; }
+public abstract string Version { get; }
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Mod.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">String</a>
+Type: String
 
 ## See Also
 

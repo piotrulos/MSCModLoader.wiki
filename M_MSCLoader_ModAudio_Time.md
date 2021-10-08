@@ -9,13 +9,13 @@ Get current time position of audio file
 
 **C#**<br />
 ``` C#
-public <a href="https://docs.microsoft.com/dotnet/api/system.timespan" target="_self">TimeSpan</a> Time()
+public TimeSpan Time()
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModAudio.cs" title="View the source code">View Source</a><br />
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.timespan" target="_self">TimeSpan</a><br />Time in TimeSpan format
+Type: TimeSpan<br />Time in TimeSpan format
 
 ## See Also
 

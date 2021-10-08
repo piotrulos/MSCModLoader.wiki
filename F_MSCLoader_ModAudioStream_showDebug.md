@@ -9,13 +9,13 @@ Show debug info
 
 **C#**<br />
 ``` C#
-public <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">bool</a> showDebug
+public bool showDebug
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModAudioStream.cs" title="View the source code">View Source</a><br />
 
 #### Field Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">Boolean</a>
+Type: Boolean
 
 ## See Also
 

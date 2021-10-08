@@ -9,13 +9,13 @@ A list of all loaded mods.
 
 **C#**<br />
 ``` C#
-public static <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.list-1" target="_self">List</a><<a href="T_MSCLoader_Mod">Mod</a>> LoadedMods { get; }
+public static List<<a href="T_MSCLoader_Mod">Mod</a>> LoadedMods { get; }
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModLoader.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.list-1" target="_self">List</a>(<a href="T_MSCLoader_Mod">Mod</a>)
+Type: List(<a href="T_MSCLoader_Mod">Mod</a>)
 
 ## See Also
 

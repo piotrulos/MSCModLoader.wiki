@@ -11,14 +11,14 @@ Gets a GlobalTransition of the PlayMakerFSM
 ``` C#
 public static FsmTransition GetGlobalTransition(
 	this PlayMakerFSM pm,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> eventName
+	string eventName
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/PlayMakerExtensions.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>pm</dt><dd>Type: PlayMakerFSM<br />PlayMakerFSM</dd><dt>eventName</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Name of the event</dd></dl>
+&nbsp;<dl><dt>pm</dt><dd>Type: PlayMakerFSM<br />PlayMakerFSM</dd><dt>eventName</dt><dd>Type: System.String<br />Name of the event</dd></dl>
 
 #### Return Value
 Type: FsmTransition<br />FsmTransition

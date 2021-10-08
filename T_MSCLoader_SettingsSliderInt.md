@@ -5,7 +5,7 @@ Integer version of Settings Slider
 
 
 ## Inheritance Hierarchy
-<a href="https://docs.microsoft.com/dotnet/api/system.object" target="_self">System.Object</a><br />&nbsp;&nbsp;MSCLoader.SettingsSliderInt<br />
+System.Object<br />&nbsp;&nbsp;MSCLoader.SettingsSliderInt<br />
 **Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.0.239
 
 ## Syntax

@@ -10,16 +10,16 @@ Show simple question message, and do something when user click yes.
 **C#**<br />
 ``` C#
 public static void ShowYesNoMessage(
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> message,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> title,
-	<a href="https://docs.microsoft.com/dotnet/api/system.action" target="_self">Action</a> ifYes
+	string message,
+	string title,
+	Action ifYes
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModUI.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>message</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Message content</dd><dt>title</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Title of message</dd><dt>ifYes</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.action" target="_self">System.Action</a><br />What to do when user click yes</dd></dl>
+&nbsp;<dl><dt>message</dt><dd>Type: System.String<br />Message content</dd><dt>title</dt><dd>Type: System.String<br />Title of message</dd><dt>ifYes</dt><dd>Type: System.Action<br />What to do when user click yes</dd></dl>
 
 ## See Also
 

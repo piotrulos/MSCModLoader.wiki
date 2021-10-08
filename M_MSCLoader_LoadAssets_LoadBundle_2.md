@@ -10,14 +10,14 @@ Loads assetbundle from Embedded Resources
 **C#**<br />
 ``` C#
 public static AssetBundle LoadBundle(
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> assetBundleEmbeddedResources
+	string assetBundleEmbeddedResources
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/LoadAssets.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>assetBundleEmbeddedResources</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Resource path namespace.folder.file.extension</dd></dl>
+&nbsp;<dl><dt>assetBundleEmbeddedResources</dt><dd>Type: System.String<br />Resource path namespace.folder.file.extension</dd></dl>
 
 #### Return Value
 Type: AssetBundle<br />Unity AssetBundle

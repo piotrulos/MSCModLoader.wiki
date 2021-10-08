@@ -11,14 +11,14 @@ Add just a text
 ``` C#
 public static void AddText(
 	<a href="T_MSCLoader_Mod">Mod</a> mod,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> text
+	string text
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>text</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Just a text (supports unity rich text)</dd></dl>
+&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>text</dt><dd>Type: System.String<br />Just a text (supports unity rich text)</dd></dl>
 
 ## See Also
 

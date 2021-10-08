@@ -9,13 +9,13 @@ Helpful additional variables.
 
 **C#**<br />
 ``` C#
-public <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_self">Object</a>[] Vals { get; set; }
+public Object[] Vals { get; set; }
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Keybind.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_self">Object</a>[]
+Type: Object[]
 
 ## See Also
 

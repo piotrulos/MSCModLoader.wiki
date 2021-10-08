@@ -9,13 +9,13 @@ Enable SecondPassOnLoad() that will execute after all mods have been loaded.
 
 **C#**<br />
 ``` C#
-public virtual <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">bool</a> SecondPass { get; }
+public virtual bool SecondPass { get; }
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Mod.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">Boolean</a>
+Type: Boolean
 
 ## See Also
 

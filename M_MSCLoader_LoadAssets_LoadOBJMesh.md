@@ -11,18 +11,18 @@ Load (*.obj) file from mod assets folder and return as Mesh
 
 **C#**<br />
 ``` C#
-[<a href="https://docs.microsoft.com/dotnet/api/system.obsoleteattribute" target="_self">ObsoleteAttribute</a>("LoadOBJMesh is deprecated, please use AssetBundles instead.", 
+[ObsoleteAttribute("LoadOBJMesh is deprecated, please use AssetBundles instead.", 
 	true)]
 public static Mesh LoadOBJMesh(
 	<a href="T_MSCLoader_Mod">Mod</a> mod,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> fileName
+	string fileName
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/LoadAssets.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Mod instance.</dd><dt>fileName</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />File name to load from assets folder (for example "beer.obj")</dd></dl>
+&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Mod instance.</dd><dt>fileName</dt><dd>Type: System.String<br />File name to load from assets folder (for example "beer.obj")</dd></dl>
 
 #### Return Value
 Type: Mesh<br />Returns unity Mesh

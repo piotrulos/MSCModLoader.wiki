@@ -9,13 +9,13 @@ Check if the keybind was just pressed once. (Same behaviour as GetKeyDown)
 
 **C#**<br />
 ``` C#
-public <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">bool</a> GetKeybindDown()
+public bool GetKeybindDown()
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Keybind.cs" title="View the source code">View Source</a><br />
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">Boolean</a><br />true, Check if the keybind was just pressed.
+Type: Boolean<br />true, Check if the keybind was just pressed.
 
 ## See Also
 

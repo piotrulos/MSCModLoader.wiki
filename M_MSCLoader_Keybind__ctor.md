@@ -10,8 +10,8 @@ Constructor for Keybind without modifier
 **C#**<br />
 ``` C#
 public Keybind(
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> id,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> name,
+	string id,
+	string name,
 	KeyCode key
 )
 ```
@@ -19,7 +19,7 @@ public Keybind(
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Keybind.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>id</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />The ID of the Keybind.</dd><dt>name</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />The name of the Keybind.</dd><dt>key</dt><dd>Type: KeyCode<br />The KeyCode the user will press.</dd></dl>
+&nbsp;<dl><dt>id</dt><dd>Type: System.String<br />The ID of the Keybind.</dd><dt>name</dt><dd>Type: System.String<br />The name of the Keybind.</dd><dt>key</dt><dd>Type: KeyCode<br />The KeyCode the user will press.</dd></dl>
 
 ## See Also
 

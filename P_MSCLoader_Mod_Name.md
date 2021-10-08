@@ -9,13 +9,13 @@ The name of mod that will be displayed in settings. (if not set, will be same as
 
 **C#**<br />
 ``` C#
-public virtual <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> Name { get; }
+public virtual string Name { get; }
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Mod.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">String</a>
+Type: String
 
 ## See Also
 

@@ -11,14 +11,14 @@ Adds an empty FsmState to the PlayMakerFSM
 ``` C#
 public static FsmState AddState(
 	this PlayMakerFSM pm,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> stateName
+	string stateName
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/PlayMakerExtensions.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>pm</dt><dd>Type: PlayMakerFSM<br />PlayMakerFSM</dd><dt>stateName</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Name of the state</dd></dl>
+&nbsp;<dl><dt>pm</dt><dd>Type: PlayMakerFSM<br />PlayMakerFSM</dd><dt>stateName</dt><dd>Type: System.String<br />Name of the state</dd></dl>
 
 #### Return Value
 Type: FsmState<br />FsmState

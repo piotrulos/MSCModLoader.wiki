@@ -12,14 +12,14 @@ Add TextBox where user can type any text
 public static void AddTextBox(
 	<a href="T_MSCLoader_Mod">Mod</a> mod,
 	<a href="T_MSCLoader_Settings">Settings</a> setting,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> placeholderText
+	string placeholderText
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>setting</dt><dd>Type: <a href="T_MSCLoader_Settings">MSCLoader.Settings</a><br />Your settings variable</dd><dt>placeholderText</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Placeholder text (like "Enter text...")</dd></dl>
+&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>setting</dt><dd>Type: <a href="T_MSCLoader_Settings">MSCLoader.Settings</a><br />Your settings variable</dd><dt>placeholderText</dt><dd>Type: System.String<br />Placeholder text (like "Enter text...")</dd></dl>
 
 ## See Also
 

@@ -9,13 +9,13 @@ The current version of the ModLoader.
 
 **C#**<br />
 ``` C#
-public static readonly <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> MSCLoader_Ver
+public static readonly string MSCLoader_Ver
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModLoader.cs" title="View the source code">View Source</a><br />
 
 #### Field Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">String</a>
+Type: String
 
 ## See Also
 

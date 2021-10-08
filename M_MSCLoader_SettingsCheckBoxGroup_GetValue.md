@@ -9,12 +9,12 @@ Get checkbox value
 
 **C#**<br />
 ``` C#
-public <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">bool</a> GetValue()
+public bool GetValue()
 ```
 
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">Boolean</a><br />true/false
+Type: Boolean<br />true/false
 
 ## See Also
 

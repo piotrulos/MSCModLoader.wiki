@@ -10,15 +10,15 @@ Get Mod class of modID
 **C#**<br />
 ``` C#
 public static <a href="T_MSCLoader_Mod">Mod</a> GetMod(
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> modID,
-	<a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">bool</a> ignoreEnabled = false
+	string modID,
+	bool ignoreEnabled = false
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModLoader.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>modID</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Mod ID of other mod to check (Case sensitive)</dd><dt>ignoreEnabled (Optional)</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">System.Boolean</a><br />Include disabled mods</dd></dl>
+&nbsp;<dl><dt>modID</dt><dd>Type: System.String<br />Mod ID of other mod to check (Case sensitive)</dd><dt>ignoreEnabled (Optional)</dt><dd>Type: System.Boolean<br />Include disabled mods</dd></dl>
 
 #### Return Value
 Type: <a href="T_MSCLoader_Mod">Mod</a><br />Mod class

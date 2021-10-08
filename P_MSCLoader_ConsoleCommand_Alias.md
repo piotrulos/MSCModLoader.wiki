@@ -9,13 +9,13 @@ Alternate command name that does the same thing. Cannot contain spaces!
 
 **C#**<br />
 ``` C#
-public virtual <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> Alias { get; }
+public virtual string Alias { get; }
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ConsoleCommand.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">String</a>
+Type: String
 
 ## See Also
 

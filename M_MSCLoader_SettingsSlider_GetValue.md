@@ -9,12 +9,12 @@ Get slider value
 
 **C#**<br />
 ``` C#
-public <a href="https://docs.microsoft.com/dotnet/api/system.single" target="_self">float</a> GetValue()
+public float GetValue()
 ```
 
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.single" target="_self">Single</a><br />slider value in float
+Type: Single<br />slider value in float
 
 ## See Also
 

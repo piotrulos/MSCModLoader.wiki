@@ -9,13 +9,13 @@ Check if keybind is being hold down. (Same behaviour as GetKey)
 
 **C#**<br />
 ``` C#
-public <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">bool</a> GetKeybind()
+public bool GetKeybind()
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Keybind.cs" title="View the source code">View Source</a><br />
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">Boolean</a><br />true, if the keybind is being hold down.
+Type: Boolean<br />true, if the keybind is being hold down.
 
 ## See Also
 

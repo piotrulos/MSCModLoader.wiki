@@ -9,18 +9,18 @@ Parse *.m3u and *.m3u8 playlist files and return List of paths
 
 **C#**<br />
 ``` C#
-public static <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.list-1" target="_self">List</a><<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a>> m3uPlaylist(
-	<a href="https://docs.microsoft.com/dotnet/api/system.io.stream" target="_self">Stream</a> stream
+public static List<string> m3uPlaylist(
+	Stream stream
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/AudioLibrary/Playlists.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>stream</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.io.stream" target="_self">System.IO.Stream</a><br />File stream</dd></dl>
+&nbsp;<dl><dt>stream</dt><dd>Type: System.IO.Stream<br />File stream</dd></dl>
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.list-1" target="_self">List</a>(<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">String</a>)<br />List of paths to files/urls
+Type: List(String)<br />List of paths to files/urls
 
 ## See Also
 

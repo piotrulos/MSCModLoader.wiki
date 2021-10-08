@@ -9,13 +9,13 @@ Check if steam release is from experimental branch
 
 **C#**<br />
 ``` C#
-public static <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">bool</a> CheckIfExperimental()
+public static bool CheckIfExperimental()
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModLoader.cs" title="View the source code">View Source</a><br />
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">Boolean</a><br />Experimental detected.
+Type: Boolean<br />Experimental detected.
 
 ## See Also
 

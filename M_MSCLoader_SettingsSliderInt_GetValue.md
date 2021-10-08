@@ -9,12 +9,12 @@ Get slider value
 
 **C#**<br />
 ``` C#
-public <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_self">int</a> GetValue()
+public int GetValue()
 ```
 
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_self">Int32</a><br />slider value in int
+Type: Int32<br />slider value in int
 
 ## See Also
 

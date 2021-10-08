@@ -9,13 +9,13 @@ Get value of setting.
 
 **C#**<br />
 ``` C#
-public <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_self">Object</a> GetValue()
+public Object GetValue()
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_self">Object</a><br />Raw value of setting
+Type: Object<br />Raw value of setting
 
 ## See Also
 

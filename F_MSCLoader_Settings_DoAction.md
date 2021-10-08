@@ -9,13 +9,13 @@ Action to execute for specifed setting.
 
 **C#**<br />
 ``` C#
-public <a href="https://docs.microsoft.com/dotnet/api/system.action" target="_self">Action</a> DoAction
+public Action DoAction
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Field Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.action" target="_self">Action</a>
+Type: Action
 
 ## See Also
 

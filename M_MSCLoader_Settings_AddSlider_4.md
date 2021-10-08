@@ -11,20 +11,20 @@ Add Integer Slider to settings menu
 ``` C#
 public static <a href="T_MSCLoader_SettingsSliderInt">SettingsSliderInt</a> AddSlider(
 	<a href="T_MSCLoader_Mod">Mod</a> mod,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> settingID,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> name,
-	<a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_self">int</a> minValue,
-	<a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_self">int</a> maxValue,
-	<a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_self">int</a> value = 0,
-	<a href="https://docs.microsoft.com/dotnet/api/system.action" target="_self">Action</a> onValueChanged = null,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a>[] textValues = null
+	string settingID,
+	string name,
+	int minValue,
+	int maxValue,
+	int value = 0,
+	Action onValueChanged = null,
+	string[] textValues = null
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>settingID</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Unique settings ID for your mod</dd><dt>name</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Name of the setting</dd><dt>minValue</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_self">System.Int32</a><br />minimum int value</dd><dt>maxValue</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_self">System.Int32</a><br />maximum int value</dd><dt>value (Optional)</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_self">System.Int32</a><br />Default Value for this setting</dd><dt>onValueChanged (Optional)</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.action" target="_self">System.Action</a><br />Function to execute when slider value change</dd><dt>textValues (Optional)</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a>[]<br />Optional text values array (array index = slider value)</dd></dl>
+&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>settingID</dt><dd>Type: System.String<br />Unique settings ID for your mod</dd><dt>name</dt><dd>Type: System.String<br />Name of the setting</dd><dt>minValue</dt><dd>Type: System.Int32<br />minimum int value</dd><dt>maxValue</dt><dd>Type: System.Int32<br />maximum int value</dd><dt>value (Optional)</dt><dd>Type: System.Int32<br />Default Value for this setting</dd><dt>onValueChanged (Optional)</dt><dd>Type: System.Action<br />Function to execute when slider value change</dd><dt>textValues (Optional)</dt><dd>Type: System.String[]<br />Optional text values array (array index = slider value)</dd></dl>
 
 #### Return Value
 Type: <a href="T_MSCLoader_SettingsSliderInt">SettingsSliderInt</a><br />SettingsSliderInt

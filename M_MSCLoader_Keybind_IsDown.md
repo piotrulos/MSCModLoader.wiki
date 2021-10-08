@@ -11,15 +11,15 @@
 
 **C#**<br />
 ``` C#
-[<a href="https://docs.microsoft.com/dotnet/api/system.obsoleteattribute" target="_self">ObsoleteAttribute</a>("IsDown() is deprecated, just rename it to GetKeybindDown()", 
+[ObsoleteAttribute("IsDown() is deprecated, just rename it to GetKeybindDown()", 
 	true)]
-public <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">bool</a> IsDown()
+public bool IsDown()
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Keybind.cs" title="View the source code">View Source</a><br />
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">Boolean</a><br />true, if the Keybind is being pressed.
+Type: Boolean<br />true, if the Keybind is being pressed.
 
 ## See Also
 

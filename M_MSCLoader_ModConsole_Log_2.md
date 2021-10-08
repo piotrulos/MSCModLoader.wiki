@@ -10,14 +10,14 @@ Same as ModConsole.Print(string);
 **C#**<br />
 ``` C#
 public static void Log(
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> text
+	string text
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModConsole.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>text</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Text to print to console.</dd></dl>
+&nbsp;<dl><dt>text</dt><dd>Type: System.String<br />Text to print to console.</dd></dl>
 
 ## See Also
 

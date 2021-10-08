@@ -11,7 +11,7 @@ Add custom reset to default button
 ``` C#
 public static void AddResetButton(
 	<a href="T_MSCLoader_Mod">Mod</a> mod,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> name,
+	string name,
 	<a href="T_MSCLoader_Settings">Settings</a>[] sets
 )
 ```
@@ -19,7 +19,7 @@ public static void AddResetButton(
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>name</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Button name</dd><dt>sets</dt><dd>Type: <a href="T_MSCLoader_Settings">MSCLoader.Settings</a>[]<br />array of settings to reset</dd></dl>
+&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>name</dt><dd>Type: System.String<br />Button name</dd><dt>sets</dt><dd>Type: <a href="T_MSCLoader_Settings">MSCLoader.Settings</a>[]<br />array of settings to reset</dd></dl>
 
 ## See Also
 

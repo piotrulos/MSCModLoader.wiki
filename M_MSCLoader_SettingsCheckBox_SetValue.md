@@ -10,13 +10,13 @@ Set checkbox value
 **C#**<br />
 ``` C#
 public void SetValue(
-	<a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">bool</a> value
+	bool value
 )
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>value</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_self">System.Boolean</a><br />true/false</dd></dl>
+&nbsp;<dl><dt>value</dt><dd>Type: System.Boolean<br />true/false</dd></dl>
 
 ## See Also
 

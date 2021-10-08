@@ -10,13 +10,13 @@ Set value for textbox
 **C#**<br />
 ``` C#
 public void SetValue(
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> value
+	string value
 )
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>value</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />value</dd></dl>
+&nbsp;<dl><dt>value</dt><dd>Type: System.String<br />value</dd></dl>
 
 ## See Also
 

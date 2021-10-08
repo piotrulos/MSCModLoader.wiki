@@ -9,12 +9,12 @@ Get TextBox value
 
 **C#**<br />
 ``` C#
-public <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> GetValue()
+public string GetValue()
 ```
 
 
 #### Return Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">String</a><br />TextBox string value
+Type: String<br />TextBox string value
 
 ## See Also
 

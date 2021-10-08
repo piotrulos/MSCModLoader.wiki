@@ -9,13 +9,13 @@ The name of the ConsoleCommand (What the user will have to type in console to tr
 
 **C#**<br />
 ``` C#
-public abstract <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> Name { get; }
+public abstract string Name { get; }
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ConsoleCommand.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">String</a>
+Type: String
 
 ## See Also
 

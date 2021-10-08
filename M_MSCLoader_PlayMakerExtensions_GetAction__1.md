@@ -11,7 +11,7 @@ Gets a FsmStateAction from the FsmState
 ``` C#
 public static T GetAction<T>(
 	this FsmState fs,
-	<a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_self">int</a> index
+	int index
 )
 where T : class, new()
 
@@ -20,7 +20,7 @@ where T : class, new()
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/PlayMakerExtensions.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>fs</dt><dd>Type: FsmState<br />FsmState</dd><dt>index</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_self">System.Int32</a><br />index in state array</dd></dl>
+&nbsp;<dl><dt>fs</dt><dd>Type: FsmState<br />FsmState</dd><dt>index</dt><dd>Type: System.Int32<br />index in state array</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:MSCLoader.PlayMakerExtensions.GetAction``1(HutongGames.PlayMaker.FsmState,System.Int32)"\]</dd></dl>

@@ -11,14 +11,14 @@ Gets a FsmState from the PlayMakerFSM
 ``` C#
 public static FsmState GetState(
 	this PlayMakerFSM pm,
-	<a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_self">int</a> index
+	int index
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/PlayMakerExtensions.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>pm</dt><dd>Type: PlayMakerFSM<br />PlayMakerFSM</dd><dt>index</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_self">System.Int32</a><br />State index in array</dd></dl>
+&nbsp;<dl><dt>pm</dt><dd>Type: PlayMakerFSM<br />PlayMakerFSM</dd><dt>index</dt><dd>Type: System.Int32<br />State index in array</dd></dl>
 
 #### Return Value
 Type: FsmState<br />FsmState

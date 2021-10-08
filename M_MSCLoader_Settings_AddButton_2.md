@@ -16,14 +16,14 @@ public static void AddButton(
 	Color highlightedColor,
 	Color pressedColor,
 	Color buttonTextColor,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> description = null
+	string description = null
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>setting</dt><dd>Type: <a href="T_MSCLoader_Settings">MSCLoader.Settings</a><br />Your settings variable</dd><dt>normalColor</dt><dd>Type: Color<br />Button color</dd><dt>highlightedColor</dt><dd>Type: Color<br />Button color when highlighted</dd><dt>pressedColor</dt><dd>Type: Color<br />Button color when pressed</dd><dt>buttonTextColor</dt><dd>Type: Color<br />Text color on Button</dd><dt>description (Optional)</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Short optional description for this button</dd></dl>
+&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>setting</dt><dd>Type: <a href="T_MSCLoader_Settings">MSCLoader.Settings</a><br />Your settings variable</dd><dt>normalColor</dt><dd>Type: Color<br />Button color</dd><dt>highlightedColor</dt><dd>Type: Color<br />Button color when highlighted</dd><dt>pressedColor</dt><dd>Type: Color<br />Button color when pressed</dd><dt>buttonTextColor</dt><dd>Type: Color<br />Text color on Button</dd><dt>description (Optional)</dt><dd>Type: System.String<br />Short optional description for this button</dd></dl>
 
 ## See Also
 

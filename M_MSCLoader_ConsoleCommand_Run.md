@@ -10,14 +10,14 @@ The function that will get called when the command is ran.
 **C#**<br />
 ``` C#
 public abstract void Run(
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a>[] args
+	string[] args
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ConsoleCommand.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>args</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a>[]<br />The arguments the user passed after the command.</dd></dl>
+&nbsp;<dl><dt>args</dt><dd>Type: System.String[]<br />The arguments the user passed after the command.</dd></dl>
 
 ## See Also
 

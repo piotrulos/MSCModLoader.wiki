@@ -11,14 +11,14 @@ Get PlayMaker from this object by Name
 ``` C#
 public static PlayMakerFSM GetPlayMaker(
 	this Transform t,
-	<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">string</a> playMakerName
+	string playMakerName
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/PlayMakerExtensions.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>t</dt><dd>Type: Transform<br />this transform</dd><dt>playMakerName</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_self">System.String</a><br />Name of the PlayMaker</dd></dl>
+&nbsp;<dl><dt>t</dt><dd>Type: Transform<br />this transform</dd><dt>playMakerName</dt><dd>Type: System.String<br />Name of the PlayMaker</dd></dl>
 
 #### Return Value
 Type: PlayMakerFSM<br />PlayMakerFSM
