@@ -1,3 +1,4 @@
+# MSCLoader wiki
 * [[FAQ Frequently Asked Questions]]
 
 # For players
