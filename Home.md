@@ -15,8 +15,11 @@ Welcome to the MSCLoader wiki!
 * [[Enable DevMode to help with debugging]]
 * [[Update notifications and metadata]]
 * [[All Playmaker Global Variables and Events]]
-* [MSCLoader API](http://my-summer-car.ml/docs)
 * [[How to create and use Asset Bundles]]
+
+## MSCLoader API
+Raw MSCLoader API structure
+* [[MSCLoader API]]
 
 ## MSCLoader 1.2+ examples
 * [[Create Mod Settings]]
