@@ -1,5 +1,5 @@
 Welcome to the MSCLoader wiki!   
-* [[FAQ: Frequently Asked Questions]]
+* [[FAQ Frequently Asked Questions]]
 
 # For players
 * [[How to install MSCLoader using MSCPatcher]]
