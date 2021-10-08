@@ -1,5 +1,41 @@
 # Mod Settings
-There are new settings variables `SettingsSliderInt`, `SettingsSlider`,`SettingsTextBox`, `SettingsCheckBox`, `SettingsCheckBoxGroup`.
+Mod settings need to be created in main Mod class by overriding ModSettings()
+```csharp
+public class MyMod1 : Mod
+{
+    public override string ID => "MyMod1"; 
+    public override string Name => "Testing";
+    public override string Author => "piotrulos";
+    public override string Version => "1.0";
+    public override string Description => "";
+
+    public override void ModSettings()
+    {
+        // All settings should be created here
+    } 
+}
+```
+
+If you want to update some things controlled by settings when settings valued are loaded from save, you need to also override ModSettingsLoaded()
+
+```csharp
+public class MyMod1 : Mod
+{
+    public override string ID => "MyMod1"; 
+    public override string Name => "Testing";
+    public override string Author => "piotrulos";
+    public override string Version => "1.0";
+    public override string Description => "";
+
+    public override void ModSettingsLoaded()
+    {
+        // Call some functions here to update stuff when settings values are loaded
+    } 
+}
+```
+
+## Mod Settings
+In 1.2 there are new settings variables `SettingsSliderInt`, `SettingsSlider`,`SettingsTextBox`, `SettingsCheckBox`, `SettingsCheckBoxGroup`.
 (AddButton, AddHeader, AddText, doesn't require variable)
 
 ## SettingsSlider and SettingsSliderInt
@@ -14,16 +50,17 @@ AddSlider(Mod mod, string settingID, string name, int minValue, int maxValue, in
 **minValue** - minimum value (slider range)  
 **maxValue** - maximum value (slider range)  
 **value** - default value of slider (default is 0)  
-**onValueChanged** - Do something when value changed (set to `null` if not needed)  
-**textValues** - Array of text values (set to `null` if not needed)  
+(Optional) **onValueChanged** - Do something when value changed (set to `null` if not needed)  
+(Optional) **textValues** - Array of text values (set to `null` if not needed)  
 ### * `SettingsSlider` - Accepts float values.    
+
 ```csharp
 AddSlider(Mod mod, string settingID, string name, float minValue, float maxValue, float value = 0f, Action onValueChanged = null, int decimalPoints = 2)
 ```
 similar values to SettingsSliderInt except:   
-**decimalPoints** - how many decimal points have float value (default 2) 
+(Optional) **decimalPoints** - how many decimal points have float value (default 2) 
   
-### UsageExamples 
+### Usage Examples 
 ```csharp
 SettingsSlider my_slider;
             
@@ -67,8 +104,9 @@ AddTextBox(Mod mod, string settingID, string name, string value, string placehol
 **name** - Name of the textbox (visible in settings)   
 **value** - Default text value (type `string.Empty` if no default value needed)   
 **placeholderText** - placeholder text shown inside textbox when value is empty (like `"enter text here..."`)  
-**contentType** -  Unity `InputField.ContentType`   
-### UsageExamples 
+(Optional) **contentType** -  Unity `InputField.ContentType`   
+
+### Usage Examples 
 ```csharp
 SettingsTextBox my_textBox;
 
@@ -80,4 +118,87 @@ public override void ModSettings()
 ```
 **Result**  
 TextBox without default value with placeholder "Enter text here..."   
-![obraz](https://user-images.githubusercontent.com/4009096/136268268-cfc64938-75c6-4398-bb72-d8af535a927b.png)
+![obraz](https://user-images.githubusercontent.com/4009096/136268268-cfc64938-75c6-4398-bb72-d8af535a927b.png)  
+
+## SettingsCheckBox
+Used to add checkBox to mod settings  
+```csharp
+AddCheckBox(Mod mod, string settingID, string name, bool value = false, Action onValueChanged = null)
+```   
+**mod** - your mod instance (usually `this`)    
+**settingID** - unique setting ID    
+**name** - Name of the checkbox (visible in settings)   
+**value** - Default value (`true` or `false`)   
+(Optional) **onValueChanged** - Do something when value changed (set to `null` if not needed)  
+
+### Usage Examples
+```csharp
+SettingsCheckBox my_checkBox;
+
+public override void ModSettings()
+{
+    Settings.AddHeader(this, "This is CheckBox test");
+    my_checkBox = Settings.AddCheckBox(this, "my_checkBox", "This is my CheckBox", false);
+}
+```   
+**Result**   
+CheckBox named This is my CheckBox with default value `false`  
+![obraz](https://user-images.githubusercontent.com/4009096/136611740-558fc7ac-7837-4eff-9fac-54defe468dfe.png)
+
+# Other Settings types
+
+## AddHeader
+Adds a collapsable Header  
+```csharp
+AddHeader(Mod mod, string HeaderTitle)
+AddHeader(Mod mod, string HeaderTitle, UnityEngine.Color backgroundColor)
+AddHeader(Mod mod, string HeaderTitle, UnityEngine.Color backgroundColor, UnityEngine.Color textColor)
+```  
+
+**mod** - your mod instance (usually `this`)   
+**HeaderTitle** - Title of your header   
+(Optional) **backgroundColor** - Background color of header (Default `new Color32(95, 34, 18, 255)`)   
+(Optional) **textColor** - Text Color of header (Default `new Color32(236, 229, 2, 255)`)   
+
+## AddText
+Add just a text (It supports unity rich text tags)
+```csharp
+AddText(Mod mod, string text)
+```
+**mod** - your mod instance (usually `this`)   
+**text** - text (supports unity rich text tags)  
+
+### Usage Examples
+```csharp
+public override void ModSettings()
+{
+    Settings.AddHeader(this, "This is Text test");
+    Settings.AddText(this, "This is text, can be any lenght, and supports unity <color=aqua>Rich text tags</color>");
+}
+```   
+
+## AddButton 
+```csharp
+AddButton(Mod mod, string settingID, string name, Action onClick)
+AddButton(Mod mod, string settingID, string name, Action onClick, UnityEngine.Color btnColor, UnityEngine.Color buttonTextColor)
+```
+**mod** - your mod instance (usually `this`)   
+**settingID** - unique setting ID  
+**name** - Name of the Button  
+**onClick** - Function to execute when button is clicked   
+(Optional) **btnColor** - Background button color (Default `new Color32(85, 38, 0, 255)`)   
+(Optional) **buttonTextColor** - Text Color (Default `Color.white`)  
+
+### Usage Examples
+```csharp
+public override void ModSettings()
+{
+    Settings.AddHeader(this, "This is Button test");
+    Settings.AddButton(this, "my_button", "This is My Button", DoSomethingCool);
+}
+
+private void DoSomethingCool()
+{
+    ModUI.ShowMessage("You clicked this button", "It works!");
+}
+```
