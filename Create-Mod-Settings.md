@@ -147,6 +147,33 @@ CheckBox named This is my CheckBox with default value `false`
 
 # Other Settings types
 
+## AddButton 
+```csharp
+AddButton(Mod mod, string settingID, string name, Action onClick)
+AddButton(Mod mod, string settingID, string name, Action onClick, UnityEngine.Color btnColor, UnityEngine.Color buttonTextColor)
+```
+**mod** - your mod instance (usually `this`)   
+**settingID** - unique setting ID  
+**name** - Name of the Button  
+**onClick** - Function to execute when button is clicked   
+(Optional) **btnColor** - Background button color (Default `new Color32(85, 38, 0, 255)`)   
+(Optional) **buttonTextColor** - Text Color (Default `Color.white`)  
+
+### Usage Examples
+```csharp
+public override void ModSettings()
+{
+    Settings.AddHeader(this, "This is Button test");
+    Settings.AddButton(this, "my_button", "This is My Button", DoSomethingCool);
+}
+
+private void DoSomethingCool()
+{
+    ModUI.ShowMessage("You clicked this button", "It works!");
+}
+```
+
+
 ## AddHeader
 Adds a collapsable Header  
 ```csharp
@@ -176,29 +203,3 @@ public override void ModSettings()
     Settings.AddText(this, "This is text, can be any lenght, and supports unity <color=aqua>Rich text tags</color>");
 }
 ```   
-
-## AddButton 
-```csharp
-AddButton(Mod mod, string settingID, string name, Action onClick)
-AddButton(Mod mod, string settingID, string name, Action onClick, UnityEngine.Color btnColor, UnityEngine.Color buttonTextColor)
-```
-**mod** - your mod instance (usually `this`)   
-**settingID** - unique setting ID  
-**name** - Name of the Button  
-**onClick** - Function to execute when button is clicked   
-(Optional) **btnColor** - Background button color (Default `new Color32(85, 38, 0, 255)`)   
-(Optional) **buttonTextColor** - Text Color (Default `Color.white`)  
-
-### Usage Examples
-```csharp
-public override void ModSettings()
-{
-    Settings.AddHeader(this, "This is Button test");
-    Settings.AddButton(this, "my_button", "This is My Button", DoSomethingCool);
-}
-
-private void DoSomethingCool()
-{
-    ModUI.ShowMessage("You clicked this button", "It works!");
-}
-```
