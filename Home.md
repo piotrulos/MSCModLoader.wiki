@@ -13,7 +13,7 @@ Welcome to the MSCLoader wiki!
 * [[How to use templates]]
 * [[Debugging your mods in Visual Studio]]
 * [[Enable DevMode to help with debugging]]
-* [[Update notifications and metadata]]
+* [[Uploading and creating Self update feature for your mod or reference]]
 * [[All Playmaker Global Variables and Events]]
 * [[How to create and use Asset Bundles]]
 
