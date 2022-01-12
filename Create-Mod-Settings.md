@@ -204,7 +204,7 @@ public override void ModSettings()
 }
 ```   
 **Result**   
-RGB/RGBA color picker 
+RGB/RGBA color picker     
 ![obraz](https://user-images.githubusercontent.com/4009096/149220952-e4c0a9d2-66a1-46ff-9011-48f4f5ead09f.png)
 
 # Other Settings types
