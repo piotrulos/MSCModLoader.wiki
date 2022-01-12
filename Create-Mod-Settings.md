@@ -145,6 +145,35 @@ public override void ModSettings()
 CheckBox named This is my CheckBox with default value `false`  
 ![obraz](https://user-images.githubusercontent.com/4009096/136611740-558fc7ac-7837-4eff-9fac-54defe468dfe.png)
 
+## SettingsDropDownList
+Used to add DropDown List to mod settings  
+```csharp
+AddDropDownList(Mod mod, string settingID, string name, string[] arrayOfItems, int defaultSelected = 0, Action OnSelectionChanged = null)
+```   
+**mod** - your mod instance (usually `this`)    
+**settingID** - unique setting ID    
+**name** - Name of the checkbox (visible in settings)   
+**arrayOfItems** - Array of names that will be displayed in DropDownList   
+(Optional) **defaultSelected** - Selected Index by default (0 if not set)    
+(Optional) **OnSelectionChanged** - Do something when value changed (set to `null` if not needed)    
+
+### Usage Examples
+```csharp
+SettingsDropDownList dropDownList;
+
+public override void ModSettings()
+{
+    Settings.AddHeader(this, "This is DropDownList Test");
+    string[] ItemNames = new string[] { "Item 1", "Item 2", "Item 3", "Item 4", "Item 5", "Item 6", "Item 7", "Item 8", "Item 9", "Item 10" };
+    dropDownList = Settings.AddDropDownList(this, "myList", "This is my DropDownList", ItemNames);
+}
+```   
+**Result**   
+DropDownList with default selected item as 0.  
+![obraz](https://user-images.githubusercontent.com/4009096/149219870-57ce245f-1dd9-40ac-ae6c-c3437e8b24c7.png)   
+![obraz](https://user-images.githubusercontent.com/4009096/149219890-c0263662-95a1-4948-aa97-c6c4395ea4c2.png)
+
+
 # Other Settings types
 
 ## AddButton 
