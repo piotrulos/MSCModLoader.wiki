@@ -173,6 +173,39 @@ DropDownList with default selected item as 0.
 ![obraz](https://user-images.githubusercontent.com/4009096/149219870-57ce245f-1dd9-40ac-ae6c-c3437e8b24c7.png)   
 ![obraz](https://user-images.githubusercontent.com/4009096/149219890-c0263662-95a1-4948-aa97-c6c4395ea4c2.png)
 
+## SettingsColorPicker
+Used to add Color Picker (RGB or RGBA) to mod settings  
+```csharp
+AddColorPickerRGB(Mod mod, string settingID, string name, Action OnColorChanged = null)
+AddColorPickerRGBA(Mod mod, string settingID, string name, Action OnColorChanged = null)
+AddColorPickerRGB(Mod mod, string settingID, string name, Color32 defaultColor, Action OnColorChanged = null)
+AddColorPickerRGBA(Mod mod, string settingID, string name, Color32 defaultColor, Action OnColorChanged = null)
+```   
+**mod** - your mod instance (usually `this`)    
+**settingID** - unique setting ID    
+**name** - Name of the color picker (visible in settings)   
+(Optional) **defaultColor** - Default color (0,0,0,255 [black] if not set)   
+(Optional) **OnColorChanged ** - Do something when color changed (set to `null` if not needed)     
+
+
+### Usage Examples
+This example shows both Color pickers (with alpha and without)
+```csharp
+SettingsColorPicker colorPicker, colorPickerA;
+
+public override void ModSettings()
+{
+    Settings.AddHeader(this, "This is Color Picker Test RGB");
+    colorPicker = Settings.AddColorPickerRGB(this, "colorPicker", "This is my color picker", () => ModConsole.Print($"Selected color: {colorPicker.GetValue()}"));
+           
+    Settings.AddHeader(this, "This is Color Picker Test RGBA");
+    colorPickerA = Settings.AddColorPickerRGBA(this, "colorPicker2", "This is my color picker", () => ModConsole.Print($"Selected color: {colorPickerA.GetValue()}"));
+
+}
+```   
+**Result**   
+RGB/RGBA color picker 
+![obraz](https://user-images.githubusercontent.com/4009096/149220952-e4c0a9d2-66a1-46ff-9011-48f4f5ead09f.png)
 
 # Other Settings types
 
