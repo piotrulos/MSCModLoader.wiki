@@ -6,7 +6,7 @@ This is main Mod Loader class.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;Object<br />&nbsp;&nbsp;&nbsp;&nbsp;Component<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Behaviour<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MonoBehaviour<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MSCLoader.ModLoader<br />
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.0.239
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.5.259
 
 ## Syntax
 
@@ -32,9 +32,8 @@ Check if steam is present</td></tr><tr><td>![Public method](media/pubmethod.gif 
 Get Current Game Scene</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_ModLoader_GetMod">GetMod</a></td><td>
 Get Mod class of modID</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_ModLoader_GetModAssetsFolder">GetModAssetsFolder</a></td><td>
 Mod assets folder, use this if you want load custom content.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_ModLoader_GetModConfigFolder">GetModConfigFolder</a></td><td> **Obsolete. **
-[Obsolete] Change to GetModSettingsFolder()</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_ModLoader_GetModSettingsFolder">GetModSettingsFolder(Mod)</a></td><td>
-Mod settings folder, use this if you want save something.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_ModLoader_GetModSettingsFolder_1">GetModSettingsFolder(Mod, Boolean)</a></td><td> **Obsolete. **
-[compatibility only]</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_ModLoader_IsModPresent">IsModPresent</a></td><td>
+[Obsolete] Change to GetModSettingsFolder()</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_ModLoader_GetModSettingsFolder">GetModSettingsFolder</a></td><td>
+Mod settings folder, use this if you want save something.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_ModLoader_IsModPresent">IsModPresent</a></td><td>
 Check if other ModID is present and enabled</td></tr></table>&nbsp;
 <a href="#modloader-class">Back to Top</a>
 

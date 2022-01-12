@@ -6,7 +6,7 @@ Add easily rebindable keybinds.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;MSCLoader.Keybind<br />
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.0.239
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.5.259
 
 ## Syntax
 
@@ -36,9 +36,8 @@ Helpful additional variables.</td></tr></table>&nbsp;
 <a href="#keybind-class">Back to Top</a>
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Keybind_Add">Add(Mod, Keybind)</a></td><td>
-Add a keybind.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Keybind_Add_1">Add(Mod, String, String, KeyCode)</a></td><td>
-Add a keybind.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Keybind_Add_2">Add(Mod, String, String, KeyCode, KeyCode)</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Keybind_Add">Add(Mod, String, String, KeyCode)</a></td><td>
+Add a keybind.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Keybind_Add_1">Add(Mod, String, String, KeyCode, KeyCode)</a></td><td>
 Add a keybind.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Keybind_AddHeader">AddHeader(Mod, String)</a></td><td>
 Add Header, blue title bar that can be used to separate settings.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Keybind_AddHeader_1">AddHeader(Mod, String, Color)</a></td><td>
 Add Header, blue title bar that can be used to separate settings.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Keybind_AddHeader_2">AddHeader(Mod, String, Color, Color)</a></td><td>

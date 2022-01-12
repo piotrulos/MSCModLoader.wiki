@@ -1,9 +1,9 @@
-# ModLoader.GetModSettingsFolder Method (Mod)
+# ModLoader.GetModSettingsFolder Method 
  
 
 Mod settings folder, use this if you want save something.
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.0.239
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.5.259
 
 ## Syntax
 
@@ -26,4 +26,4 @@ Type: String<br />Path to your mod settings folder
 
 
 #### Reference
-<a href="T_MSCLoader_ModLoader">ModLoader Class</a><br /><a href="Overload_MSCLoader_ModLoader_GetModSettingsFolder">GetModSettingsFolder Overload</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_ModLoader">ModLoader Class</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />

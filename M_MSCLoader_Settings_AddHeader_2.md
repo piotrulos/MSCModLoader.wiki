@@ -1,9 +1,9 @@
-# Settings.AddHeader Method (Mod, String, Color, Color)
+# Settings.AddHeader Method (Mod, String, Color)
  
 
-Add Header, blue title bar that can be used to separate settings.
+Add Header, header groups settings together
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.0.239
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.5.259
 
 ## Syntax
 
@@ -12,15 +12,14 @@ Add Header, blue title bar that can be used to separate settings.
 public static void AddHeader(
 	<a href="T_MSCLoader_Mod">Mod</a> mod,
 	string HeaderTitle,
-	Color backgroundColor,
-	Color textColor
+	Color backgroundColor
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>HeaderTitle</dt><dd>Type: System.String<br />Title of your header</dd><dt>backgroundColor</dt><dd>Type: Color<br />Background color of header</dd><dt>textColor</dt><dd>Type: Color<br />Text Color of header</dd></dl>
+&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>HeaderTitle</dt><dd>Type: System.String<br />Title of your header</dd><dt>backgroundColor</dt><dd>Type: Color<br />Background color of header</dd></dl>
 
 ## See Also
 

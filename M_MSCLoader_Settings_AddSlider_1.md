@@ -1,27 +1,33 @@
-# Settings.AddSlider Method (Mod, Settings, Int32, Int32, String[])
+# Settings.AddSlider Method (Mod, String, String, Single, Single, Single, Action, Int32)
  
 
-Add Slider, slider can execute action when its value is changed.
+Add Slider to settings menu
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.0.239
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.5.259
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-public static void AddSlider(
+public static <a href="T_MSCLoader_SettingsSlider">SettingsSlider</a> AddSlider(
 	<a href="T_MSCLoader_Mod">Mod</a> mod,
-	<a href="T_MSCLoader_Settings">Settings</a> setting,
-	int minValue,
-	int maxValue,
-	string[] textValues
+	string settingID,
+	string name,
+	float minValue,
+	float maxValue,
+	float value = 0f,
+	Action onValueChanged = null,
+	int decimalPoints = 2
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>setting</dt><dd>Type: <a href="T_MSCLoader_Settings">MSCLoader.Settings</a><br />Your settings variable</dd><dt>minValue</dt><dd>Type: System.Int32<br />Min value of slider</dd><dt>maxValue</dt><dd>Type: System.Int32<br />Max value of slider</dd><dt>textValues</dt><dd>Type: System.String[]<br />Array of text values (array index equals to slider value)</dd></dl>
+&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>settingID</dt><dd>Type: System.String<br />Unique settings ID for your mod</dd><dt>name</dt><dd>Type: System.String<br />Name of the setting</dd><dt>minValue</dt><dd>Type: System.Single<br />minimum float value</dd><dt>maxValue</dt><dd>Type: System.Single<br />maximum float value</dd><dt>value (Optional)</dt><dd>Type: System.Single<br />Default Value for this setting</dd><dt>onValueChanged (Optional)</dt><dd>Type: System.Action<br />Function to execute when slider value chang</dd><dt>decimalPoints (Optional)</dt><dd>Type: System.Int32<br />Round value to number of decimal points</dd></dl>
+
+#### Return Value
+Type: <a href="T_MSCLoader_SettingsSlider">SettingsSlider</a><br />\[Missing <returns> documentation for "M:MSCLoader.Settings.AddSlider(MSCLoader.Mod,System.String,System.String,System.Single,System.Single,System.Single,System.Action,System.Int32)"\]
 
 ## See Also
 

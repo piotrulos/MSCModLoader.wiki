@@ -24,7 +24,11 @@ PlayMaker extensions for Unity API</td></tr><tr><td>![Public class](media/pubcla
 Save and Load Class for gameobject and custom class</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_Settings">Settings</a></td><td>
 Add simple settings for mods.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_SettingsCheckBox">SettingsCheckBox</a></td><td>
 Settings checkbox</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_SettingsCheckBoxGroup">SettingsCheckBoxGroup</a></td><td>
-CheckBox group (aka radio button)</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_SettingsSlider">SettingsSlider</a></td><td>
+CheckBox group (aka radio button)</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_SettingsColorPicker">SettingsColorPicker</a></td><td>
+Settings Color Picker</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_SettingsDropDownList">SettingsDropDownList</a></td><td>
+Settings DropDown List</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_SettingsDynamicHeader">SettingsDynamicHeader</a></td><td>
+Settings Dynamic Header</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_SettingsDynamicText">SettingsDynamicText</a></td><td>
+Settings Dynamic Text</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_SettingsSlider">SettingsSlider</a></td><td>
 Settings Slider</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_SettingsSliderInt">SettingsSliderInt</a></td><td>
 Integer version of Settings Slider</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_SettingsTextBox">SettingsTextBox</a></td><td>
 Settings TextBox</td></tr></table>

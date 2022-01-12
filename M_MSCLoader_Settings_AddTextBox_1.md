@@ -1,26 +1,31 @@
-# Settings.AddTextBox Method (Mod, Settings, String, Color)
+# Settings.AddTextBox Method (Mod, String, String, String, String, InputField.ContentType)
  
 
 Add TextBox where user can type any text
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.0.239
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.5.259
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-public static void AddTextBox(
+public static <a href="T_MSCLoader_SettingsTextBox">SettingsTextBox</a> AddTextBox(
 	<a href="T_MSCLoader_Mod">Mod</a> mod,
-	<a href="T_MSCLoader_Settings">Settings</a> setting,
+	string settingID,
+	string name,
+	string value,
 	string placeholderText,
-	Color titleTextColor
+	ContentType contentType
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>setting</dt><dd>Type: <a href="T_MSCLoader_Settings">MSCLoader.Settings</a><br />Your settings variable</dd><dt>placeholderText</dt><dd>Type: System.String<br />Placeholder text (like "Enter text...")</dd><dt>titleTextColor</dt><dd>Type: Color<br />Text color of title</dd></dl>
+&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>settingID</dt><dd>Type: System.String<br />Your unique settings ID</dd><dt>name</dt><dd>Type: System.String<br />Name of text box</dd><dt>value</dt><dd>Type: System.String<br />Default TextBox value</dd><dt>placeholderText</dt><dd>Type: System.String<br />Placeholder text (like "Enter text...")</dd><dt>contentType</dt><dd>Type: ContentType<br />InputField content type</dd></dl>
+
+#### Return Value
+Type: <a href="T_MSCLoader_SettingsTextBox">SettingsTextBox</a><br />\[Missing <returns> documentation for "M:MSCLoader.Settings.AddTextBox(MSCLoader.Mod,System.String,System.String,System.String,System.String,UnityEngine.UI.InputField.ContentType)"\]
 
 ## See Also
 

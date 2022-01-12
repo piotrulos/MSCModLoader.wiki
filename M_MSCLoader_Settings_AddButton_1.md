@@ -1,9 +1,9 @@
-# Settings.AddButton Method (Mod, Settings, Color, Color, Color, String)
+# Settings.AddButton Method (Mod, String, String, Action, Color, Color)
  
 
 Add button that can execute function.
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.0.239
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.5.259
 
 ## Syntax
 
@@ -11,18 +11,18 @@ Add button that can execute function.
 ``` C#
 public static void AddButton(
 	<a href="T_MSCLoader_Mod">Mod</a> mod,
-	<a href="T_MSCLoader_Settings">Settings</a> setting,
-	Color normalColor,
-	Color highlightedColor,
-	Color pressedColor,
-	string description = null
+	string settingID,
+	string name,
+	Action onClick,
+	Color btnColor,
+	Color buttonTextColor
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod instance</dd><dt>setting</dt><dd>Type: <a href="T_MSCLoader_Settings">MSCLoader.Settings</a><br />Your settings variable</dd><dt>normalColor</dt><dd>Type: Color<br />Button color</dd><dt>highlightedColor</dt><dd>Type: Color<br />Button color when highlighted</dd><dt>pressedColor</dt><dd>Type: Color<br />Button color when pressed</dd><dt>description (Optional)</dt><dd>Type: System.String<br />Short optional description for this button</dd></dl>
+&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />your mod</dd><dt>settingID</dt><dd>Type: System.String<br />unique settings ID</dd><dt>name</dt><dd>Type: System.String<br />Text on the button</dd><dt>onClick</dt><dd>Type: System.Action<br />What to do when button is clicked</dd><dt>btnColor</dt><dd>Type: Color<br />Button background color</dd><dt>buttonTextColor</dt><dd>Type: Color<br />Button text color</dd></dl>
 
 ## See Also
 
