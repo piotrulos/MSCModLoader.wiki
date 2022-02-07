@@ -1,5 +1,5 @@
 # Install visual studio 2019 for MSCLoader
-Here is how to install basic components for Visual Studio 2017 if you only want create mods for My Summer Car
+Here is how to install basic components for Visual Studio if you only want create mods for My Summer Car
 
 1. Download Visual Studio community [here](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community) it's free.
 1. Open installer and wait for window when you can select components
