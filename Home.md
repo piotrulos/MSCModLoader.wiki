@@ -25,3 +25,4 @@ Raw MSCLoader API structure
 * [[Mod class structure]]
 * [[Create Mod Settings]]
 * [[LoadAssets methods]]
+* [[Unified SaveLoad methods]]
