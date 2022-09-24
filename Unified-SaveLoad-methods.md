@@ -49,3 +49,5 @@ To Load it:
 byte[] myByteArray = ReadValueAsArray<byte>(this, "mySaveFile");
 ```
 
+## Serialize save file to custom .json file
+`SerializeSaveFile` and `DeserializeSaveFile` methods, serializes file to custom .json file
