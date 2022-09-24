@@ -22,7 +22,7 @@ int readInt = SaveLoad.ReadValue<int>(this, "testInt");
 Vector3 readVector = SaveLoad.ReadValue<Vector3>(this, "testVector");
 List<string> readList = SaveLoad.ReadValueAsList<string>(this, "testList");
 ```
-**valueID** - valueID needs to be uniqueID for your mod, you can read value stored under that ID using `ReadValue` methods
+**valueID** - valueID needs to be uniqueID for your mod, you can read value stored under that ID using `ReadValue` methods       
 
 ## Serialize class
 There is new method to serialize custom class int unified save file.
@@ -34,6 +34,18 @@ To deserialize your class just do in OnLoad
 ```cs
 MyClass myClass = SaveLoad.DeserializeClass<MyClass>(this, "mySerializedClass");
 ```
-In `SerializeClass` there is optional parameter to "encrypt" your data. If you decide to do it you need to also set optional parameter to `true` in `DeserializeClass`
+In `SerializeClass` there is optional parameter to "encrypt" your data.    
+If you decide to do it you need to also set optional parameter to `true` in `DeserializeClass`     
 
-### 
+### Saving your custom save file to unified save file
+If you already have custom save method, you can also save that file into unified save file.   
+If your current save file is in binary format it's recommended to save it as `byte[]` array    
+Examples:   
+```cs
+SaveLoad.WriteValue(this, "mySaveFile", myByteArray);
+```
+To Load it:   
+```cs
+byte[] myByteArray = ReadValueAsArray<byte>(this, "mySaveFile");
+```
+
