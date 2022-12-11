@@ -4,7 +4,7 @@ There are 3 ways of loading asset bundle
 * From Embedded Resources. 
 * From Resources (.resx properties) inside .dll   
 
-**It is not recommended to bundle assets that are big**, like **above 40 MB** in total. Embedded assets (or Resources) can take double time to load and double the memory usage.
+**It is NOT recommended to bundle assets that are big**, like **above 40 MB** in total. Embedded assets (or Resources) can take double time to load and double the memory usage.
 
 **Overloads**   
 ```csharp
