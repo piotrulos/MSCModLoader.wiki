@@ -4,7 +4,7 @@ This tutorial is only how to create and import asset bundles, if you want some t
 Best way to start with unity is official documentation ([click here for version 5.0](https://docs.unity3d.com/500/Documentation/Manual/index.html))  
 
 # What do you need?
-* [Unity 5.0.0f4 (32-bit) or (64-bit)](https://unity3d.com/get-unity/download/archive) (current unity used in game, kinda old but still can download from archive, go to unity 5.x and scroll all way to bottom)    
+* [Unity 5.0.0f4 (32-bit) or (64-bit)](https://unity3d.com/get-unity/download/archive) (current unity used in game, kinda old but still can download from archive, go to unity 5.x and scroll all way to bottom) [Direct Link](https://unity.com/releases/editor/whats-new/5.0.0)      
 * [Prepared project for unity with assetbundle script](https://github.com/piotrulos/MSCModLoader/files/7288793/MSC.Asset.Bundles.zip)    
 
 # Let's start
