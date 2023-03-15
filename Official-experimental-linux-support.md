@@ -26,7 +26,7 @@ You can now try to launch MSC normally from steam to test if it works, if you se
 * Open `MSCLoader linux.zip`
 * Drag and Drop everything from `My Summer Car` folder into folder to where your game is installed (most cases `~/.local/share/Steam/steamapps/common/My Summer Car/`)
 * Chmod `run.sh` to be executable
-* Change compatibility mode on steam to "My Summer Car + MSCLoader (Native)"     
+* Change compatibility mode on steam to `My Summer Car + MSCLoader (Native)`         
 ![Steam](https://user-images.githubusercontent.com/4009096/225416873-d0c2e0a4-6c4d-489f-90f3-e26267034aa0.png)   
 * Now when launching MSC on steam it should launch with MSCLoader.
 
