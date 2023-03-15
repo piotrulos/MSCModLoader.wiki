@@ -1,6 +1,6 @@
 Here is a guide how to install **experimental** native linux support for My Summer Car and MSCLoader.      
 
-First you need to download MSCLoader_linux_experimental.zip, this zip file contains 2 zip files inside `MSC_Linux.zip` and `MSCLoader linux.zip`      
+First you need to download `MSCLoader_linux_experimental.zip` from [Releases](https://github.com/piotrulos/MSCModLoader/releases), this zip file contains 2 zip files inside `MSC_Linux.zip` and `MSCLoader linux.zip`      
 
 # Convert My Summer Car to native linux with steam support
 * Close steam (fully)
