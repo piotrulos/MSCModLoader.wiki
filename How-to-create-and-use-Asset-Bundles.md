@@ -9,7 +9,7 @@ Best way to start with unity is official documentation ([click here for version 
 
 # Let's start
 * Install unity
-* [Open attached project](http://my-summer-car.ml/ab/MSC%20Asset%20Bundles.zip)
+* Open prepared project you downloaded in previous step.
 * Create some prefab (with everything you need, complex objects, animations, etc.)  
 * Select created prefab, and on bottom left you should have AssetBundle  
 ![prefab](https://i.imgur.com/wuY2YGN.png)
