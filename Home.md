@@ -5,6 +5,7 @@ Welcome to the MSCLoader wiki!
 * [[How to install MSCLoader using MSCPatcher]]
 * [[MSCPatcher explained]]
 * [[How to install mods]]
+* [[Official experimental linux support]]
 * [Unofficial tutorial for linux (wine/proton)](https://github.com/piotrulos/MSCModLoader/discussions/135)
 
 # For modders
