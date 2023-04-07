@@ -28,8 +28,6 @@ Example above setups `OnLoad` with custon name `Mod_OnLoad()`
 
 [See all possible Setup options here](T_MSCLoader_Mod_Setup#members)    
 
-Fuctions that are still overrides: `ModSettings()`, `ModSettingsLoaded()`, `OnModEnabled()` and `OnModDisabled()`
-
 # MSCLoader before 1.2 update
 
 Before 1.2 update all fuctions was overrides
