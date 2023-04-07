@@ -1,9 +1,9 @@
-# ModLoader.IsModPresent Method 
+# ModLoader.IsModPresent Method (String)
  
 
 Check if other ModID is present and enabled
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.5.259
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.11.286
 
 ## Syntax
 
@@ -26,4 +26,4 @@ Type: Boolean<br />true if mod ID is present
 
 
 #### Reference
-<a href="T_MSCLoader_ModLoader">ModLoader Class</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_ModLoader">ModLoader Class</a><br /><a href="Overload_MSCLoader_ModLoader_IsModPresent">IsModPresent Overload</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />

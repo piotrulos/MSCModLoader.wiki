@@ -18,7 +18,8 @@ MSCLoader console related functions.</td></tr><tr><td>![Public class](media/pubc
 This is main Mod Loader class.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_ModUI">ModUI</a></td><td>
 UI elements like creating Message Boxes</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_ModUIDrag">ModUIDrag</a></td><td>
 Make Unity.UI element draggable, attachable to UI gameobject</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_MSCExtensions">MSCExtensions</a></td><td>
-My Summer Car specific extensions</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_Playlists">Playlists</a></td><td>
+My Summer Car specific extensions</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_MsgBoxBtn">MsgBoxBtn</a></td><td>
+MsgBoxBtn class</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_Playlists">Playlists</a></td><td>
 Parse playlists files</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_PlayMakerExtensions">PlayMakerExtensions</a></td><td>
 PlayMaker extensions for Unity API</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_SaveLoad">SaveLoad</a></td><td>
 Save and Load Class for gameobject and custom class</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_MSCLoader_Settings">Settings</a></td><td>

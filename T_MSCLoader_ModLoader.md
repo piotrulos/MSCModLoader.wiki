@@ -6,7 +6,7 @@ This is main Mod Loader class.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;Object<br />&nbsp;&nbsp;&nbsp;&nbsp;Component<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Behaviour<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MonoBehaviour<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MSCLoader.ModLoader<br />
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.5.259
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.11.286
 
 ## Syntax
 
@@ -33,13 +33,13 @@ Get Current Game Scene</td></tr><tr><td>![Public method](media/pubmethod.gif "Pu
 Get Mod class of modID</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_ModLoader_GetModAssetsFolder">GetModAssetsFolder</a></td><td>
 Mod assets folder, use this if you want load custom content.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_ModLoader_GetModConfigFolder">GetModConfigFolder</a></td><td> **Obsolete. **
 [Obsolete] Change to GetModSettingsFolder()</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_ModLoader_GetModSettingsFolder">GetModSettingsFolder</a></td><td>
-Mod settings folder, use this if you want save something.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_ModLoader_IsModPresent">IsModPresent</a></td><td>
-Check if other ModID is present and enabled</td></tr></table>&nbsp;
+Mod settings folder, use this if you want save something.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_ModLoader_IsModPresent">IsModPresent(String)</a></td><td>
+Check if other ModID is present and enabled</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_ModLoader_IsModPresent_1">IsModPresent(String, Boolean)</a></td><td>
+Check if other ModID is present</td></tr></table>&nbsp;
 <a href="#modloader-class">Back to Top</a>
 
 ## Fields
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_MSCLoader_ModLoader_devMode">devMode</a></td><td>
-Is DevMode active</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_MSCLoader_ModLoader_experimental">experimental</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_MSCLoader_ModLoader_experimental">experimental</a></td><td>
 Is this version of ModLoader experimental (this is NOT game experimental branch)</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_MSCLoader_ModLoader_MSCLoader_Ver">MSCLoader_Ver</a></td><td>
 The current version of the ModLoader.</td></tr></table>&nbsp;
 <a href="#modloader-class">Back to Top</a>

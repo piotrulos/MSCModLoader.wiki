@@ -6,7 +6,7 @@ The base mod class, all mods should have this class.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;MSCLoader.Mod<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_MSCLoader_ModConsole">MSCLoader.ModConsole</a><br />
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.5.259
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.11.286
 
 ## Syntax
 
@@ -20,7 +20,8 @@ The Mod type exposes the following members.
 
 
 ## Constructors
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod__ctor">Mod</a></td><td></td></tr></table>&nbsp;
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod__ctor">Mod</a></td><td>
+pro BS</td></tr></table>&nbsp;
 <a href="#mod-class">Back to Top</a>
 
 ## Properties
@@ -41,13 +42,13 @@ The current version of the mod. (prefered standard version format: 2, 3 or 4 dig
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_FixedUpdate">FixedUpdate</a></td><td>
 Called once every fixed frame (standard unity FixedUpdate()).</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_ModSettings">ModSettings</a></td><td>
 All settings should be created here.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_ModSettingsLoaded">ModSettingsLoaded</a></td><td>
-Called after saved settings is loaded from file.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_ModSetup">ModSetup</a></td><td>
+Called after saved settings habe been loaded from file.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_ModSetup">ModSetup</a></td><td>
 Setup your mod.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_MSCLoader_Mod_OnGUI">OnGUI</a></td><td>
 Standard unity OnGUI().</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_OnLoad">OnLoad</a></td><td>
 Called once, after GAME scene is fully loaded.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_OnMenuLoad">OnMenuLoad</a></td><td>
 Called once in main menu (only when LoadInMenu is true).</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_OnModDisabled">OnModDisabled</a></td><td>
-Called once when mod has been disabled</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_OnModEnabled">OnModEnabled</a></td><td>
-Called once when mod has been enabled</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_OnNewGame">OnNewGame</a></td><td>
+Called once when mod has been disabled in settings</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_OnModEnabled">OnModEnabled</a></td><td>
+Called once when mod has been enabled in settings</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_OnNewGame">OnNewGame</a></td><td>
 Called once after starting "New Game" You can reset/delete your saves here</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_OnSave">OnSave</a></td><td>
 Called once, when save and quit.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_PreLoad">PreLoad</a></td><td>
 Called once as soon as GAME scene is loaded.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_SecondPassOnLoad">SecondPassOnLoad</a></td><td>

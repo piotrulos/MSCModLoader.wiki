@@ -3,7 +3,7 @@
 
 Get Mod class of modID
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.5.259
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.11.286
 
 ## Syntax
 
@@ -18,7 +18,7 @@ public static <a href="T_MSCLoader_Mod">Mod</a> GetMod(
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModLoader.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>modID</dt><dd>Type: System.String<br />Mod ID of other mod to check (Case sensitive)</dd><dt>ignoreEnabled (Optional)</dt><dd>Type: System.Boolean<br />Include disabled mods</dd></dl>
+&nbsp;<dl><dt>modID</dt><dd>Type: System.String<br />Mod ID of other mod to check (Case sensitive)</dd><dt>ignoreEnabled (Optional)</dt><dd>Type: System.Boolean<br />Include disabled mods [yes it's DUMB proloader variable name]</dd></dl>
 
 #### Return Value
 Type: <a href="T_MSCLoader_Mod">Mod</a><br />Mod class

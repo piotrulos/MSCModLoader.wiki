@@ -6,7 +6,7 @@ Add simple settings for mods.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;MSCLoader.Settings<br />
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.5.259
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.11.286
 
 ## Syntax
 
@@ -33,8 +33,8 @@ Default Value for setting.</td></tr></table>&nbsp;
 <a href="#settings-class">Back to Top</a>
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddButton">AddButton(Mod, String, String, Action)</a></td><td>
-Add button that can execute function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddButton_1">AddButton(Mod, String, String, Action, Color, Color)</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddButton">AddButton(Mod, String, Action)</a></td><td>
+Add button that can execute function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddButton_1">AddButton(Mod, String, Action, Color, Color)</a></td><td>
 Add button that can execute function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddCheckBox">AddCheckBox</a></td><td>
 Add checkbox to settings menu Can execute action when its value is changed.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddCheckBoxGroup">AddCheckBoxGroup</a></td><td>
 Add checkbox group (radio buttons) to settings menu Can execute action when its value is changed.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddColorPickerRGB">AddColorPickerRGB(Mod, String, String, Action)</a></td><td>
@@ -51,7 +51,8 @@ Add Header, header groups settings together</td></tr><tr><td>![Public method](me
 Add Header, header groups settings together</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddHeader_4">AddHeader(Mod, String, Color, Color)</a></td><td>
 Add Header, header groups settings together</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddHeader_5">AddHeader(Mod, String, Color, Color, Boolean)</a></td><td>
 Add Header, header groups settings together</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddResetButton">AddResetButton</a></td><td>
-Add custom reset to default button</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddSlider">AddSlider(Mod, String, String, Int32, Int32, Int32, Action, String[])</a></td><td>
+Add custom reset to default button</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddSaveResetButton">AddSaveResetButton</a></td><td>
+Add Reset button to reset your mod's save file (only works when using unified save system)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddSlider">AddSlider(Mod, String, String, Int32, Int32, Int32, Action, String[])</a></td><td>
 Add Integer Slider to settings menu</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddSlider_1">AddSlider(Mod, String, String, Single, Single, Single, Action, Int32)</a></td><td>
 Add Slider to settings menu</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddText">AddText</a></td><td>
 Add just a text</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddTextBox">AddTextBox(Mod, String, String, String, String)</a></td><td>
