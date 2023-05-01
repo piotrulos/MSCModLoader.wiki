@@ -3,7 +3,7 @@ In MSCLoader 1.2.8+ there is a new method to store your saved stuff, based on fe
 
 Best part is you don't need to trash your current save system, instead of saving your current save to file, you can save and load it as `byte[]` array into this new save method.    
 
-## Simple example of saving and loading signle values or Lists
+## Simple example of saving and loading single values or Lists
 
 ```cs
 bool testBool = false;
