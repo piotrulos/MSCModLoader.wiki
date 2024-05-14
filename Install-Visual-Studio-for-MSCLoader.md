@@ -1,4 +1,4 @@
-# Visual Studio 2022 note
+# Visual Studio 2022 unity tools
 Seems like VS2022 unity tools no longer comes with "unity 3.5" target pack. You can still use .net framework 3.5 target pack. But if you want maximum compatibility you need to install manually old version of unity tools [https://marketplace.visualstudio.com/items?itemName=SebastienLebreton.VisualStudio2015ToolsforUnity]( https://marketplace.visualstudio.com/items?itemName=SebastienLebreton.VisualStudio2015ToolsforUnity)
 
 # Install Visual Studio for MSCLoader
