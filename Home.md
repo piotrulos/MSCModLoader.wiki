@@ -19,11 +19,16 @@ Welcome to the MSCLoader wiki!
 * [[How to create and use Asset Bundles]]
 
 ## MSCLoader API
-Raw MSCLoader API structure
+Raw MSCLoader API structure (as of version 1.2.11)
 * [[MSCLoader API]]
 
-## MSCLoader 1.2+ examples
+## MSCLoader 1.2.x examples
+Examples and documentantion for features added in versions 1.2.x     
 * [[Mod class structure]]
 * [[Create Mod Settings]]
 * [[LoadAssets methods]]
 * [[Unified SaveLoad methods]]
+
+## MSCLoader 1.3.x examples
+Examples and documentantion for features added in versions 1.3.x   
+* (TBD)  
