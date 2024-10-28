@@ -1,5 +1,7 @@
 Here is a guide how to install **experimental** native linux support for My Summer Car and MSCLoader.      
 
+**KEEP IN MIND THIS IS EXPERIMENTAL**
+
 First you need to download `MSCLoader_linux_experimental.zip` from [Releases](https://github.com/piotrulos/MSCModLoader/releases), this zip file contains 2 zip files inside `MSC_Linux.zip` and `MSCLoader linux.zip`    
 
 Discussion/questions/issues should be discussed in [#164](https://github.com/piotrulos/MSCModLoader/discussions/164)    
