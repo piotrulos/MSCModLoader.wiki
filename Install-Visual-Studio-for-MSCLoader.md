@@ -6,7 +6,7 @@ If above link doesn't work here is copy on [archive.org](https://archive.org/dow
 # Install Visual Studio for MSCLoader
 Here is how to install basic components for Visual Studio if you only want create mods for My Summer Car
 
-1. Download Visual Studio community [here](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community) it's free.
+1. Download Visual Studio community [here](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community) it's free. (check also the above note for VS2022)
 1. Open installer and wait for window when you can select components
 1. Under **Mobile & Gaming** select **Game development with Unity**, You don't need full Unity editor uncheck that option on the right (screenshoot below)
 ![install 1](http://i.imgur.com/J8k5Kgb.png)
