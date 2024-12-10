@@ -22,13 +22,13 @@ Welcome to the MSCLoader wiki!
 Raw MSCLoader API structure (as of version 1.2.11)
 * [[MSCLoader API]]
 
-## MSCLoader 1.2.x examples
-Examples and documentantion for features added in versions 1.2.x     
+## MSCLoader API examples
+Examples and documentantion for MSCLoader API    
 * [[Mod class structure]]
 * [[Create Mod Settings]]
 * [[LoadAssets methods]]
 * [[Unified SaveLoad methods]]
 
-## MSCLoader 1.3.x examples
+### New Features (added in 1.3)
 Examples and documentantion for features added in versions 1.3.x   
 * (TBD)  
