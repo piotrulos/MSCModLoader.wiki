@@ -32,3 +32,6 @@ Examples and documentantion for MSCLoader API
 ### New API Features (as of version 1.3)
 Examples and documentantion for features added in versions 1.3.x   
 * (TBD)  
+
+## MSC Core Library
+(TBD)
