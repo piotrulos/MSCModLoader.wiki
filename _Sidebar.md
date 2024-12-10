@@ -18,7 +18,7 @@
 * [[All Playmaker Global Variables and Events]]
 * [[How to create and use Asset Bundles]]
 
-## MSCLoader API
+# MSCLoader API
 * [[MSCLoader API]]
 
 ## MSCLoader API examples
