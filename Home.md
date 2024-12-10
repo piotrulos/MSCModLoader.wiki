@@ -29,6 +29,6 @@ Examples and documentantion for MSCLoader API
 * [[LoadAssets methods]]
 * [[Unified SaveLoad methods]]
 
-### New Features (added in 1.3)
+### New Features (as of version 1.3)
 Examples and documentantion for features added in versions 1.3.x   
 * (TBD)  
