@@ -18,7 +18,7 @@ Welcome to the MSCLoader wiki!
 * [[All Playmaker Global Variables and Events]]
 * [[How to create and use Asset Bundles]]
 
-## MSCLoader API
+# MSCLoader API
 Raw MSCLoader API structure (as of version 1.2.11)
 * [[MSCLoader API]]
 
