@@ -21,7 +21,7 @@
 ## MSCLoader API
 * [[MSCLoader API]]
 
-## MSCLoader 1.2+ examples
+## MSCLoader API examples
 * [[Mod class structure]]
 * [[Create Mod Settings]]
 * [[LoadAssets methods]]
