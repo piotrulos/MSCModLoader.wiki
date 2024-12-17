@@ -30,7 +30,7 @@ Example above setups `OnLoad` with custon name `Mod_OnLoad()`
 
 # MSCLoader before 1.2 update
 
-Before 1.2 update all fuctions was overrides
+Before 1.2 update all fuctions was overrides (do not use in versions 1.2+)
 ```csharp
 public class MyMod1 : Mod
 {
