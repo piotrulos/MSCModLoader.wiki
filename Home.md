@@ -33,6 +33,6 @@ Examples and documentantion for MSCLoader API
 Examples and documentantion for features added in versions 1.3.x   
 * [[Toggle visibility for settings elements]]
 * [[Popup settings window]]
-
+* [[Unified Raycast]]
 ## MSC Core Library
 (TBD)
