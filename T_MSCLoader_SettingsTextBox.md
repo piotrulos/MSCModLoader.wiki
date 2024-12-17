@@ -5,14 +5,14 @@ Settings TextBox
 
 
 ## Inheritance Hierarchy
-System.Object<br />&nbsp;&nbsp;MSCLoader.SettingsTextBox<br />
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.11.286
+System.Object<br />&nbsp;&nbsp;<a href="T_MSCLoader_ModSetting">MSCLoader.ModSetting</a><br />&nbsp;&nbsp;&nbsp;&nbsp;MSCLoader.SettingsTextBox<br />
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-public class SettingsTextBox
+public class SettingsTextBox : <a href="T_MSCLoader_ModSetting">ModSetting</a>
 ```
 
 The SettingsTextBox type exposes the following members.
@@ -22,11 +22,6 @@ The SettingsTextBox type exposes the following members.
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_SettingsTextBox_GetValue">GetValue</a></td><td>
 Get TextBox value</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_SettingsTextBox_SetValue">SetValue</a></td><td>
 Set value for textbox</td></tr></table>&nbsp;
-<a href="#settingstextbox-class">Back to Top</a>
-
-## Fields
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_MSCLoader_SettingsTextBox_Instance">Instance</a></td><td>
-Settings Instance (used for custom reset button)</td></tr></table>&nbsp;
 <a href="#settingstextbox-class">Back to Top</a>
 
 ## See Also

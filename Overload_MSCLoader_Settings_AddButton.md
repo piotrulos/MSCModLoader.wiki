@@ -3,8 +3,12 @@
 
 
 ## Overload List
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddButton">AddButton(Mod, String, Action)</a></td><td>
-Add button that can execute function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddButton_1">AddButton(Mod, String, Action, Color, Color)</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddButton_1">AddButton(String, Action, Boolean)</a></td><td>
+Add button that can execute function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddButton">AddButton(String, Action, SettingsButton.ButtonIcon, Boolean)</a></td><td>
+Add button that can execute function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddButton_5">AddButton(String, Action, Texture2D, Boolean)</a></td><td>
+Add button that can execute function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddButton_3">AddButton(String, Action, Color, Color, Boolean)</a></td><td>
+Add button that can execute function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddButton_2">AddButton(String, Action, Color, Color, SettingsButton.ButtonIcon, Boolean)</a></td><td>
+Add button that can execute function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_Settings_AddButton_4">AddButton(String, Action, Color, Color, Texture2D, Boolean)</a></td><td>
 Add button that can execute function.</td></tr></table>&nbsp;
 <a href="#settings.addbutton-method">Back to Top</a>
 

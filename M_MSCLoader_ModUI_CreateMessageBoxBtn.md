@@ -3,7 +3,7 @@
 
 Create Message Box Button for ShowCustomMessage(...);
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.11.286
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
 ## Syntax
 
@@ -19,7 +19,7 @@ public static <a href="T_MSCLoader_MsgBoxBtn">MsgBoxBtn</a> CreateMessageBoxBtn(
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModUI.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>ButtonText</dt><dd>Type: System.String<br />Text on the Button</dd><dt>ifClicked (Optional)</dt><dd>Type: System.Action<br />Action if button was clicked (leave null for just closing meesage box)</dd><dt>noClosing (Optional)</dt><dd>Type: System.Boolean<br />Don't close MessageBox when action is triggered</dd></dl>
+&nbsp;<dl><dt>ButtonText</dt><dd>Type: System.String<br />Text on the Button</dd><dt>ifClicked (Optional)</dt><dd>Type: System.Action<br />Action if button was clicked (leave null for just closing message box)</dd><dt>noClosing (Optional)</dt><dd>Type: System.Boolean<br />Don't close MessageBox when action is triggered</dd></dl>
 
 #### Return Value
 Type: <a href="T_MSCLoader_MsgBoxBtn">MsgBoxBtn</a><br />MsgBoxBtn

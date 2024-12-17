@@ -6,7 +6,7 @@ My Summer Car specific extensions
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;MSCLoader.MSCExtensions<br />
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.11.286
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
 ## Syntax
 

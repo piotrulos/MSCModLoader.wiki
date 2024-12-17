@@ -5,13 +5,14 @@
 
 Load position and rotation of single gameobject from file Call this AFTER you load your gameobject
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.11.286
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-[ObsoleteAttribute("Consider switching to SaveLoad.ReadValue or deserializing custom class.")]
+[ObsoleteAttribute("Consider switching to SaveLoad.ReadValue or deserializing custom class.", 
+	true)]
 public static void LoadGameObject(
 	<a href="T_MSCLoader_Mod">Mod</a> mod,
 	string fileName

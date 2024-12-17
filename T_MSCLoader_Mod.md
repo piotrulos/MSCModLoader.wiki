@@ -6,7 +6,7 @@ The base mod class, all mods should have this class.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;MSCLoader.Mod<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_MSCLoader_ModConsole">MSCLoader.ModConsole</a><br />
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.11.286
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
 ## Syntax
 
@@ -32,9 +32,7 @@ Mod Icon from Resources or Embedded Resources.</td></tr><tr><td>![Public propert
 The ID for your mod (This should be unique).</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_MSCLoader_Mod_isDisabled">isDisabled</a></td><td>
 true if mod is disabled</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_MSCLoader_Mod_LoadInMenu">LoadInMenu</a></td><td>
 Load this mod in Main Menu.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_MSCLoader_Mod_Name">Name</a></td><td>
-The name of mod that will be displayed in settings. (if not set, will be same as ID)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_MSCLoader_Mod_SecondPass">SecondPass</a></td><td>
-Enable SecondPassOnLoad() that will execute after all mods have been loaded.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_MSCLoader_Mod_UseAssetsFolder">UseAssetsFolder</a></td><td>
-Set this to true if you want load custom files from Assets folder (This will create a subfolder for your mod)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_MSCLoader_Mod_Version">Version</a></td><td>
+The name of mod that will be displayed in settings. (if not set, will be same as ID)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_MSCLoader_Mod_Version">Version</a></td><td>
 The current version of the mod. (prefered standard version format: 2, 3 or 4 digits)</td></tr></table>&nbsp;
 <a href="#mod-class">Back to Top</a>
 
@@ -42,7 +40,7 @@ The current version of the mod. (prefered standard version format: 2, 3 or 4 dig
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_FixedUpdate">FixedUpdate</a></td><td>
 Called once every fixed frame (standard unity FixedUpdate()).</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_ModSettings">ModSettings</a></td><td>
 All settings should be created here.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_ModSettingsLoaded">ModSettingsLoaded</a></td><td>
-Called after saved settings habe been loaded from file.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_ModSetup">ModSetup</a></td><td>
+Called after saved settings have been loaded from file.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_ModSetup">ModSetup</a></td><td>
 Setup your mod.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_MSCLoader_Mod_OnGUI">OnGUI</a></td><td>
 Standard unity OnGUI().</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_OnLoad">OnLoad</a></td><td>
 Called once, after GAME scene is fully loaded.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_Mod_OnMenuLoad">OnMenuLoad</a></td><td>

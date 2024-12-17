@@ -1,14 +1,17 @@
 # ModLoader.GetMod Method 
  
 
+**Note: This API is now obsolete.**
+
 Get Mod class of modID
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.11.286
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
 ## Syntax
 
 **C#**<br />
 ``` C#
+[ObsoleteAttribute("Proloader BS", true)]
 public static <a href="T_MSCLoader_Mod">Mod</a> GetMod(
 	string modID,
 	bool ignoreEnabled = false

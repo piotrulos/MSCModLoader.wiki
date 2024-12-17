@@ -1,25 +1,29 @@
-# Settings.AddButton Method (Mod, String, Action)
+# Settings.AddButton Method (String, Action, SettingsButton.ButtonIcon, Boolean)
  
 
 Add button that can execute function.
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.11.286
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-public static void AddButton(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+public static <a href="T_MSCLoader_SettingsButton">SettingsButton</a> AddButton(
 	string name,
-	Action onClick
+	Action onClick,
+	<a href="T_MSCLoader_SettingsButton_ButtonIcon">SettingsButton.ButtonIcon</a> predefinedIcon,
+	bool visibleByDefault = true
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />your mod</dd><dt>name</dt><dd>Type: System.String<br />Text on the button</dd><dt>onClick</dt><dd>Type: System.Action<br />What to do when button is clicked</dd></dl>
+&nbsp;<dl><dt>name</dt><dd>Type: System.String<br />Text on the button</dd><dt>onClick</dt><dd>Type: System.Action<br />What to do when button is clicked</dd><dt>predefinedIcon</dt><dd>Type: <a href="T_MSCLoader_SettingsButton_ButtonIcon">MSCLoader.SettingsButton.ButtonIcon</a><br />Optional icon (predefined from list, icons that mscloader menu uses)</dd><dt>visibleByDefault (Optional)</dt><dd>Type: System.Boolean<br />Visible by default (default=true)</dd></dl>
+
+#### Return Value
+Type: <a href="T_MSCLoader_SettingsButton">SettingsButton</a><br />SettingsButton
 
 ## See Also
 

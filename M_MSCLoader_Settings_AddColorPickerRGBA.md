@@ -1,26 +1,26 @@
-# Settings.AddColorPickerRGBA Method (Mod, String, String, Action)
+# Settings.AddColorPickerRGBA Method (String, String, Action, Boolean)
  
 
 Add Color Picker with RGBA sliders
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.11.286
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public static <a href="T_MSCLoader_SettingsColorPicker">SettingsColorPicker</a> AddColorPickerRGBA(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
 	string settingID,
 	string name,
-	Action OnColorChanged = null
+	Action OnColorChanged = null,
+	bool visibleByDefault = true
 )
 ```
 
 <a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Your mod ID</dd><dt>settingID</dt><dd>Type: System.String<br />unique settings ID</dd><dt>name</dt><dd>Type: System.String<br />Title of color picker</dd><dt>OnColorChanged (Optional)</dt><dd>Type: System.Action<br />Action on color changed</dd></dl>
+&nbsp;<dl><dt>settingID</dt><dd>Type: System.String<br />unique settings ID</dd><dt>name</dt><dd>Type: System.String<br />Title of color picker</dd><dt>OnColorChanged (Optional)</dt><dd>Type: System.Action<br />Action on color changed</dd><dt>visibleByDefault (Optional)</dt><dd>Type: System.Boolean<br />Visible by default (default=true)</dd></dl>
 
 #### Return Value
 Type: <a href="T_MSCLoader_SettingsColorPicker">SettingsColorPicker</a><br />SettingsColorPicker

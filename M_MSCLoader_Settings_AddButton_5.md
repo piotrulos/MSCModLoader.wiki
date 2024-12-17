@@ -1,0 +1,32 @@
+# Settings.AddButton Method (String, Action, Texture2D, Boolean)
+ 
+
+Add button that can execute function.
+
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static <a href="T_MSCLoader_SettingsButton">SettingsButton</a> AddButton(
+	string name,
+	Action onClick,
+	Texture2D customIcon,
+	bool visibleByDefault = true
+)
+```
+
+<a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
+
+#### Parameters
+&nbsp;<dl><dt>name</dt><dd>Type: System.String<br />Text on the button</dd><dt>onClick</dt><dd>Type: System.Action<br />What to do when button is clicked</dd><dt>customIcon</dt><dd>Type: Texture2D<br />Custom icon (Texture2D, should be POT minimum 16x16, no bigger than 64x64)</dd><dt>visibleByDefault (Optional)</dt><dd>Type: System.Boolean<br />Visible by default (default=true)</dd></dl>
+
+#### Return Value
+Type: <a href="T_MSCLoader_SettingsButton">SettingsButton</a><br />SettingsButton
+
+## See Also
+
+
+#### Reference
+<a href="T_MSCLoader_Settings">Settings Class</a><br /><a href="Overload_MSCLoader_Settings_AddButton">AddButton Overload</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />

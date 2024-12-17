@@ -6,7 +6,7 @@ Audio library (Play online mp3 streams)
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;Object<br />&nbsp;&nbsp;&nbsp;&nbsp;Component<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Behaviour<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MonoBehaviour<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MSCLoader.ModAudioStream<br />
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.11.286
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
 ## Syntax
 
@@ -29,7 +29,7 @@ Stops the stream</td></tr></table>&nbsp;
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_MSCLoader_ModAudioStream_audioSource">audioSource</a></td><td>
 Your AudioSource goes here</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_MSCLoader_ModAudioStream_showDebug">showDebug</a></td><td>
 Show debug info</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_MSCLoader_ModAudioStream_songInfo">songInfo</a></td><td>
-Song info readed from metadata (if available)</td></tr></table>&nbsp;
+Song info from metadata (if available)</td></tr></table>&nbsp;
 <a href="#modaudiostream-class">Back to Top</a>
 
 ## See Also

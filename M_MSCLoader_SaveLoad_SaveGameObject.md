@@ -5,13 +5,14 @@
 
 Save position and rotation of single gameobject to file (DO NOT loop this for multiple gameobjects) Call this in <a href="M_MSCLoader_Mod_OnSave">OnSave()</a> function
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.2.11.286
+**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-[ObsoleteAttribute("Consider switching to SaveLoad.WriteValue or serializing custom class.")]
+[ObsoleteAttribute("Consider switching to SaveLoad.WriteValue or serializing custom class.", 
+	true)]
 public static void SaveGameObject(
 	<a href="T_MSCLoader_Mod">Mod</a> mod,
 	GameObject g,
