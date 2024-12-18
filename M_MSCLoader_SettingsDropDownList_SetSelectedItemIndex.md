@@ -1,13 +1,15 @@
-# SettingsDropDownList.SetSelectedItemIndex Method 
- 
+# SetSelectedItemIndex Method
+
 
 Set DropDownList selected Item Index
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 public void SetSelectedItemIndex(
 	int value
@@ -15,11 +17,13 @@ public void SetSelectedItemIndex(
 ```
 
 
+
 #### Parameters
-&nbsp;<dl><dt>value</dt><dd>Type: System.Int32<br />index</dd></dl>
+<dl><dt>  Int32</dt><dd>index</dd></dl>
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_SettingsDropDownList">SettingsDropDownList Class</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_SettingsDropDownList">SettingsDropDownList Class</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

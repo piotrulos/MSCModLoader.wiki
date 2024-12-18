@@ -1,13 +1,15 @@
-# SettingsHeader.Collapse Method (Boolean)
- 
+# Collapse(Boolean) Method
+
 
 Collapse this header without animation
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 public void Collapse(
 	bool skipAnimation
@@ -15,11 +17,14 @@ public void Collapse(
 ```
 
 
+
 #### Parameters
-&nbsp;<dl><dt>skipAnimation</dt><dd>Type: System.Boolean<br />true = skip collapsing animation</dd></dl>
+<dl><dt>  Boolean</dt><dd>true = skip collapsing animation</dd></dl>
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_SettingsHeader">SettingsHeader Class</a><br /><a href="Overload_MSCLoader_SettingsHeader_Collapse">Collapse Overload</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_SettingsHeader">SettingsHeader Class</a>  
+<a href="Overload_MSCLoader_SettingsHeader_Collapse">Collapse Overload</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

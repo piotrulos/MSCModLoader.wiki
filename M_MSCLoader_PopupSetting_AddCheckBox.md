@@ -1,27 +1,37 @@
-# PopupSetting.AddCheckBox Method 
- 
+# AddCheckBox Method
+
 
 Add checkbox to popup menu (bool value returns on confirm)
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
-public void AddCheckBox(
+public <a href="T_MSCLoader_SettingsCheckBox">SettingsCheckBox</a> AddCheckBox(
 	string settingID,
 	string name,
-	bool value = false
+	bool value = false,
+	Action onValueChanged = null,
+	bool visibleByDefault = true
 )
 ```
 
 
+
 #### Parameters
-&nbsp;<dl><dt>settingID</dt><dd>Type: System.String<br />Unique settings ID for your mod</dd><dt>name</dt><dd>Type: System.String<br />Name of the setting</dd><dt>value (Optional)</dt><dd>Type: System.Boolean<br />Default Value for this setting</dd></dl>
+<dl><dt>  String</dt><dd>Unique settings ID for your mod</dd><dt>  String</dt><dd>Name of the setting</dd><dt>  Boolean  (Optional)</dt><dd>Default Value for this setting</dd><dt>  Action  (Optional)</dt><dd>Do something when value is changed</dd><dt>  Boolean  (Optional)</dt><dd>Should this setting be visible by default</dd></dl>
+
+#### Return Value
+<a href="T_MSCLoader_SettingsCheckBox">SettingsCheckBox</a>  
+SettingsCheckBox
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_PopupSetting">PopupSetting Class</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_PopupSetting">PopupSetting Class</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

@@ -1,13 +1,15 @@
-# ModConsole.Log Method (IList, Boolean)
- 
+# Log(IList, Boolean) Method
+
 
 Logs a list (and optionally its elements) to the ModConsole and output_log.txt
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 public static void Log(
 	IList list,
@@ -15,13 +17,21 @@ public static void Log(
 )
 ```
 
-<a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModConsole.cs" title="View the source code">View Source</a><br />
+
+
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/ModConsole.cs" title="View the source code">
+
+View Source</a>
+
+
 
 #### Parameters
-&nbsp;<dl><dt>list</dt><dd>Type: System.Collections.IList<br />List to print.</dd><dt>printAllElements (Optional)</dt><dd>Type: System.Boolean<br />(Optional) Should it log all elements of the list/array or should it only log the list/array itself. (default: true)</dd></dl>
+<dl><dt>  IList</dt><dd>List to print.</dd><dt>  Boolean  (Optional)</dt><dd>(Optional) Should it log all elements of the list/array or should it only log the list/array itself. (default: true)</dd></dl>
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_ModConsole">ModConsole Class</a><br /><a href="Overload_MSCLoader_ModConsole_Log">Log Overload</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_ModConsole">ModConsole Class</a>  
+<a href="Overload_MSCLoader_ModConsole_Log">Log Overload</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

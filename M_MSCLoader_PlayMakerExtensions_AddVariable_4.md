@@ -1,13 +1,15 @@
-# PlayMakerExtensions.AddVariable Method (T:PlayMakerFSM, FsmInt)
- 
+# AddVariable(T:PlayMakerFSM, FsmInt) Method
+
 
 Add FsmInt variable to PlayMakerFSM
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 public static void AddVariable(
 	this PlayMakerFSM pm,
@@ -15,16 +17,28 @@ public static void AddVariable(
 )
 ```
 
-<a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/PlayMakerExtensions.cs" title="View the source code">View Source</a><br />
+
+
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/PlayMakerExtensions.cs" title="View the source code">
+
+View Source</a>
+
+
 
 #### Parameters
-&nbsp;<dl><dt>pm</dt><dd>Type: PlayMakerFSM<br />PlayMakerFSM</dd><dt>fsmVariable</dt><dd>Type: FsmInt<br />FsmInt variable</dd></dl>
+<dl><dt>  PlayMakerFSM</dt><dd>PlayMakerFSM</dd><dt>  FsmInt</dt><dd>FsmInt variable</dd></dl>
 
 #### Usage Note
-In Visual Basic and C#, you can call this method as an instance method on any object of type PlayMakerFSM. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="https://docs.microsoft.com/dotnet/visual-basic/programming-guide/language-features/procedures/extension-methods">Extension Methods (Visual Basic)</a> or <a href="https://docs.microsoft.com/dotnet/csharp/programming-guide/classes-and-structs/extension-methods">Extension Methods (C# Programming Guide)</a>.
+In Visual Basic and C#, you can call this method as an instance method on any object of type PlayMakerFSM. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="https://docs.microsoft.com/dotnet/visual-basic/programming-guide/language-features/procedures/extension-methods" target="_blank" rel="noopener noreferrer">
+
+Extension Methods (Visual Basic)</a> or <a href="https://docs.microsoft.com/dotnet/csharp/programming-guide/classes-and-structs/extension-methods" target="_blank" rel="noopener noreferrer">
+
+Extension Methods (C# Programming Guide)</a>.
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_PlayMakerExtensions">PlayMakerExtensions Class</a><br /><a href="Overload_MSCLoader_PlayMakerExtensions_AddVariable">AddVariable Overload</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_PlayMakerExtensions">PlayMakerExtensions Class</a>  
+<a href="Overload_MSCLoader_PlayMakerExtensions_AddVariable">AddVariable Overload</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

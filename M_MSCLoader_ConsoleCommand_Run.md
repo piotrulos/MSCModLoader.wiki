@@ -1,26 +1,35 @@
-# ConsoleCommand.Run Method 
- 
+# Run Method
+
 
 The function that will get called when the command is ran.
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 public abstract void Run(
 	string[] args
 )
 ```
 
-<a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ConsoleCommand.cs" title="View the source code">View Source</a><br />
+
+
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/ConsoleCommand.cs" title="View the source code">
+
+View Source</a>
+
+
 
 #### Parameters
-&nbsp;<dl><dt>args</dt><dd>Type: System.String[]<br />The arguments the user passed after the command.</dd></dl>
+<dl><dt>  String[]</dt><dd>The arguments the user passed after the command.</dd></dl>
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_ConsoleCommand">ConsoleCommand Class</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_ConsoleCommand">ConsoleCommand Class</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

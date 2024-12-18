@@ -1,27 +1,36 @@
-# PopupSetting.AddButton Method 
- 
+# AddButton Method
+
 
 Add button to popup menu (doesn't return anything on confirm)
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
-public void AddButton(
+public <a href="T_MSCLoader_SettingsButton">SettingsButton</a> AddButton(
 	string name,
 	Action onClick,
-	<a href="T_MSCLoader_SettingsButton_ButtonIcon">SettingsButton.ButtonIcon</a> predefinedIcon = <a href="T_MSCLoader_SettingsButton_ButtonIcon">SettingsButton.ButtonIcon</a>.None
+	<a href="T_MSCLoader_SettingsButton_ButtonIcon">SettingsButton.ButtonIcon</a> predefinedIcon = <a href="T_MSCLoader_SettingsButton_ButtonIcon">SettingsButton.ButtonIcon</a>.None,
+	bool visibleByDefault = true
 )
 ```
 
 
+
 #### Parameters
-&nbsp;<dl><dt>name</dt><dd>Type: System.String<br />Button name</dd><dt>onClick</dt><dd>Type: System.Action<br />Do something when button is clicked</dd><dt>predefinedIcon (Optional)</dt><dd>Type: <a href="T_MSCLoader_SettingsButton_ButtonIcon">MSCLoader.SettingsButton.ButtonIcon</a><br />Add optional icon</dd></dl>
+<dl><dt>  String</dt><dd>Button name</dd><dt>  Action</dt><dd>Do something when button is clicked</dd><dt>  <a href="T_MSCLoader_SettingsButton_ButtonIcon">SettingsButton.ButtonIcon</a>  (Optional)</dt><dd>Add optional icon</dd><dt>  Boolean  (Optional)</dt><dd>Should this setting be visible by default</dd></dl>
+
+#### Return Value
+<a href="T_MSCLoader_SettingsButton">SettingsButton</a>  
+SettingsButton
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_PopupSetting">PopupSetting Class</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_PopupSetting">PopupSetting Class</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

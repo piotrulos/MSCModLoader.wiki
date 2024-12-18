@@ -1,28 +1,38 @@
-# PopupSetting.AddTextBox Method (String, String, String, String)
- 
+# AddTextBox(String, String, String, String, Boolean) Method
+
 
 Add TextBox where user can type any text (string value returns on confirm)
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
-public void AddTextBox(
+public <a href="T_MSCLoader_SettingsTextBox">SettingsTextBox</a> AddTextBox(
 	string settingID,
 	string name,
 	string value,
-	string placeholderText
+	string placeholderText,
+	bool visibleByDefault = true
 )
 ```
 
 
+
 #### Parameters
-&nbsp;<dl><dt>settingID</dt><dd>Type: System.String<br />Your unique settings ID</dd><dt>name</dt><dd>Type: System.String<br />Name of text box</dd><dt>value</dt><dd>Type: System.String<br />Default TextBox value</dd><dt>placeholderText</dt><dd>Type: System.String<br />Placeholder text (like "Enter text...")</dd></dl>
+<dl><dt>  String</dt><dd>Your unique settings ID</dd><dt>  String</dt><dd>Name of text box</dd><dt>  String</dt><dd>Default TextBox value</dd><dt>  String</dt><dd>Placeholder text (like "Enter text...")</dd><dt>  Boolean  (Optional)</dt><dd>Show text box by default (default true)</dd></dl>
+
+#### Return Value
+<a href="T_MSCLoader_SettingsTextBox">SettingsTextBox</a>  
+SettingsTextBox
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_PopupSetting">PopupSetting Class</a><br /><a href="Overload_MSCLoader_PopupSetting_AddTextBox">AddTextBox Overload</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_PopupSetting">PopupSetting Class</a>  
+<a href="Overload_MSCLoader_PopupSetting_AddTextBox">AddTextBox Overload</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

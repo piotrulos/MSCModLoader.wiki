@@ -1,13 +1,15 @@
-# Settings.AddButton Method (String, Action, Texture2D, Boolean)
- 
+# AddButton(String, Action, Texture2D, Boolean) Method
+
 
 Add button that can execute function.
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 public static <a href="T_MSCLoader_SettingsButton">SettingsButton</a> AddButton(
 	string name,
@@ -17,16 +19,25 @@ public static <a href="T_MSCLoader_SettingsButton">SettingsButton</a> AddButton(
 )
 ```
 
-<a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
+
+
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/Settings.cs" title="View the source code">
+
+View Source</a>
+
+
 
 #### Parameters
-&nbsp;<dl><dt>name</dt><dd>Type: System.String<br />Text on the button</dd><dt>onClick</dt><dd>Type: System.Action<br />What to do when button is clicked</dd><dt>customIcon</dt><dd>Type: Texture2D<br />Custom icon (Texture2D, should be POT minimum 16x16, no bigger than 64x64)</dd><dt>visibleByDefault (Optional)</dt><dd>Type: System.Boolean<br />Visible by default (default=true)</dd></dl>
+<dl><dt>  String</dt><dd>Text on the button</dd><dt>  Action</dt><dd>What to do when button is clicked</dd><dt>  Texture2D</dt><dd>Custom icon (Texture2D, should be POT minimum 16x16, no bigger than 64x64)</dd><dt>  Boolean  (Optional)</dt><dd>Visible by default (default=true)</dd></dl>
 
 #### Return Value
-Type: <a href="T_MSCLoader_SettingsButton">SettingsButton</a><br />SettingsButton
+<a href="T_MSCLoader_SettingsButton">SettingsButton</a>  
+SettingsButton
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_Settings">Settings Class</a><br /><a href="Overload_MSCLoader_Settings_AddButton">AddButton Overload</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_Settings">Settings Class</a>  
+<a href="Overload_MSCLoader_Settings_AddButton">AddButton Overload</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

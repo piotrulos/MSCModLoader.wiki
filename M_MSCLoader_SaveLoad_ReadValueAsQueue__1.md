@@ -1,13 +1,15 @@
-# SaveLoad.ReadValueAsQueue(*T*) Method 
- 
+# ReadValueAsQueue&lt;T&gt; Method
+
 
 Read saved value as Queue
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 public static Queue<T> ReadValueAsQueue<T>(
 	<a href="T_MSCLoader_Mod">Mod</a> mod,
@@ -16,19 +18,27 @@ public static Queue<T> ReadValueAsQueue<T>(
 
 ```
 
-<a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/SaveLoad.cs" title="View the source code">View Source</a><br />
+
+
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/SaveLoad.cs" title="View the source code">
+
+View Source</a>
+
+
 
 #### Parameters
-&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Mod Instance</dd><dt>valueID</dt><dd>Type: System.String<br />ID of saved value</dd></dl>
+<dl><dt>  <a href="T_MSCLoader_Mod">Mod</a></dt><dd>Mod Instance</dd><dt>  String</dt><dd>ID of saved value</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>Type of the saved Queue</dd></dl>
+<dl><dt /><dd>Type of the saved Queue</dd></dl>
 
 #### Return Value
-Type: Queue(*T*)<br />Your saved value
+Queue(T)  
+Your saved value
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_SaveLoad">SaveLoad Class</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_SaveLoad">SaveLoad Class</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

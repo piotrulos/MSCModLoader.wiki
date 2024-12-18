@@ -1,13 +1,15 @@
-# SaveLoad.WriteValue(*T*) Method (Mod, String, Stack(*T*))
- 
+# WriteValue&lt;T&gt;(Mod, String, Stack&lt;T&gt;) Method
+
 
 Write Stack to save file
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 public static void WriteValue<T>(
 	<a href="T_MSCLoader_Mod">Mod</a> mod,
@@ -17,16 +19,24 @@ public static void WriteValue<T>(
 
 ```
 
-<a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/SaveLoad.cs" title="View the source code">View Source</a><br />
+
+
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/SaveLoad.cs" title="View the source code">
+
+View Source</a>
+
+
 
 #### Parameters
-&nbsp;<dl><dt>mod</dt><dd>Type: <a href="T_MSCLoader_Mod">MSCLoader.Mod</a><br />Mod Instance</dd><dt>valueID</dt><dd>Type: System.String<br />unique ID under this value will be saved</dd><dt>value</dt><dd>Type: System.Collections.Generic.Stack(*T*)<br />Stack to save</dd></dl>
+<dl><dt>  <a href="T_MSCLoader_Mod">Mod</a></dt><dd>Mod Instance</dd><dt>  String</dt><dd>unique ID under this value will be saved</dd><dt>  Stack(T)</dt><dd>Stack to save</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>value type</dd></dl>
+<dl><dt /><dd>value type</dd></dl>
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_SaveLoad">SaveLoad Class</a><br /><a href="Overload_MSCLoader_SaveLoad_WriteValue">WriteValue Overload</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_SaveLoad">SaveLoad Class</a>  
+<a href="Overload_MSCLoader_SaveLoad_WriteValue">WriteValue Overload</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

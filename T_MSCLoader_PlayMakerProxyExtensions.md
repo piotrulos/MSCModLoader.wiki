@@ -1,31 +1,36 @@
 # PlayMakerProxyExtensions Class
- 
+
 
 Extension methods for PlayMakerArrayListProxy and PlayMakerHashTableProxy
 
 
-## Inheritance Hierarchy
-System.Object<br />&nbsp;&nbsp;MSCLoader.PlayMakerProxyExtensions<br />
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-**C#**<br />
+**C#**
 ``` C#
 public static class PlayMakerProxyExtensions
 ```
 
-The PlayMakerProxyExtensions type exposes the following members.
+<table><tr><td><strong>Inheritance</strong></td><td>Object  →  PlayMakerProxyExtensions</td></tr>
+</table>
+
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_PlayMakerProxyExtensions_GetArrayListProxy">GetArrayListProxy</a></td><td>
-Returns PlayMakerArrayListProxy with specified referenceName</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_PlayMakerProxyExtensions_GetHashTableProxy">GetHashTableProxy</a></td><td>
-Returns PlayMakerHashTableProxy with specified referenceName</td></tr></table>&nbsp;
-<a href="#playmakerproxyextensions-class">Back to Top</a>
+<table>
+<tr>
+<td><a href="M_MSCLoader_PlayMakerProxyExtensions_GetArrayListProxy">GetArrayListProxy</a></td>
+<td>Returns PlayMakerArrayListProxy with specified referenceName</td></tr>
+<tr>
+<td><a href="M_MSCLoader_PlayMakerProxyExtensions_GetHashTableProxy">GetHashTableProxy</a></td>
+<td>Returns PlayMakerHashTableProxy with specified referenceName</td></tr>
+</table>
 
 ## See Also
 
 
 #### Reference
-<a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

@@ -1,15 +1,18 @@
-# ModLoader.GetMod Method 
- 
+# GetMod Method
+<blockquote><strong>Note: This API is now obsolete.</strong></blockquote>
 
-**Note: This API is now obsolete.**
+
+
 
 Get Mod class of modID
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 [ObsoleteAttribute("Proloader BS", true)]
 public static <a href="T_MSCLoader_Mod">Mod</a> GetMod(
@@ -18,16 +21,24 @@ public static <a href="T_MSCLoader_Mod">Mod</a> GetMod(
 )
 ```
 
-<a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModLoader.cs" title="View the source code">View Source</a><br />
+
+
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/ModLoader.cs" title="View the source code">
+
+View Source</a>
+
+
 
 #### Parameters
-&nbsp;<dl><dt>modID</dt><dd>Type: System.String<br />Mod ID of other mod to check (Case sensitive)</dd><dt>ignoreEnabled (Optional)</dt><dd>Type: System.Boolean<br />Include disabled mods [yes it's DUMB proloader variable name]</dd></dl>
+<dl><dt>  String</dt><dd>Mod ID of other mod to check (Case sensitive)</dd><dt>  Boolean  (Optional)</dt><dd>Include disabled mods [yes it's DUMB proloader variable name]</dd></dl>
 
 #### Return Value
-Type: <a href="T_MSCLoader_Mod">Mod</a><br />Mod class
+<a href="T_MSCLoader_Mod">Mod</a>  
+Mod class
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_ModLoader">ModLoader Class</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_ModLoader">ModLoader Class</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

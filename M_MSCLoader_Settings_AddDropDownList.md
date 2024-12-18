@@ -1,13 +1,15 @@
-# Settings.AddDropDownList Method 
- 
+# AddDropDownList Method
+
 
 Add DropDown List
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 public static <a href="T_MSCLoader_SettingsDropDownList">SettingsDropDownList</a> AddDropDownList(
 	string settingID,
@@ -19,16 +21,24 @@ public static <a href="T_MSCLoader_SettingsDropDownList">SettingsDropDownList</a
 )
 ```
 
-<a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
+
+
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/Settings.cs" title="View the source code">
+
+View Source</a>
+
+
 
 #### Parameters
-&nbsp;<dl><dt>settingID</dt><dd>Type: System.String<br />unique settings ID</dd><dt>name</dt><dd>Type: System.String<br />Name of the dropdown list</dd><dt>arrayOfItems</dt><dd>Type: System.String[]<br />array of items that will be displayed in list</dd><dt>defaultSelected (Optional)</dt><dd>Type: System.Int32<br />default selected Index ID (default 0)</dd><dt>OnSelectionChanged (Optional)</dt><dd>Type: System.Action<br />Action when item is selected</dd><dt>visibleByDefault (Optional)</dt><dd>Type: System.Boolean<br />Visible by default (default=true)</dd></dl>
+<dl><dt>  String</dt><dd>unique settings ID</dd><dt>  String</dt><dd>Name of the dropdown list</dd><dt>  String[]</dt><dd>array of items that will be displayed in list</dd><dt>  Int32  (Optional)</dt><dd>default selected Index ID (default 0)</dd><dt>  Action  (Optional)</dt><dd>Action when item is selected</dd><dt>  Boolean  (Optional)</dt><dd>Visible by default (default=true)</dd></dl>
 
 #### Return Value
-Type: <a href="T_MSCLoader_SettingsDropDownList">SettingsDropDownList</a><br />SettingsDropDownList
+<a href="T_MSCLoader_SettingsDropDownList">SettingsDropDownList</a>  
+SettingsDropDownList
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_Settings">Settings Class</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_Settings">Settings Class</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

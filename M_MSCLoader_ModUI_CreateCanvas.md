@@ -1,13 +1,15 @@
-# ModUI.CreateCanvas Method 
- 
+# CreateCanvas Method
+
 
 Create Canvas for your UI.
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 public static GameObject CreateCanvas(
 	string name,
@@ -15,16 +17,24 @@ public static GameObject CreateCanvas(
 )
 ```
 
-<a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModUI.cs" title="View the source code">View Source</a><br />
+
+
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/ModUI.cs" title="View the source code">
+
+View Source</a>
+
+
 
 #### Parameters
-&nbsp;<dl><dt>name</dt><dd>Type: System.String<br />Name for your canvas</dd><dt>dontDestroyOnLoad (Optional)</dt><dd>Type: System.Boolean<br />Add dont destroy on load flag (optional)</dd></dl>
+<dl><dt>  String</dt><dd>Name for your canvas</dd><dt>  Boolean  (Optional)</dt><dd>Add dont destroy on load flag (optional)</dd></dl>
 
 #### Return Value
-Type: GameObject<br />Created canvas as GameObject
+GameObject  
+Created canvas as GameObject
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_ModUI">ModUI Class</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_ModUI">ModUI Class</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

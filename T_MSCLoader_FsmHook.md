@@ -1,34 +1,43 @@
 # FsmHook Class
- 
+<blockquote><strong>Note: This API is now obsolete.</strong></blockquote>
 
-**Note: This API is now obsolete.**
+
+
 
 Playmaker hook inject method.
 
 
-## Inheritance Hierarchy
-System.Object<br />&nbsp;&nbsp;MSCLoader.FsmHook<br />
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-**C#**<br />
+**C#**
 ``` C#
 [ObsoleteAttribute("Obsolete", true)]
 public class FsmHook
 ```
 
-<a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/FsmHook.cs" title="View the source code">View Source</a><br />
-The FsmHook type exposes the following members.
+
+
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/FsmHook.cs" title="View the source code">
+
+View Source</a>
+
+<table><tr><td><strong>Inheritance</strong></td><td>Object  →  FsmHook</td></tr>
+</table>
+
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_FsmHook_FsmInject">FsmInject</a></td><td> **Obsolete. **
-Hook to playmaker state</td></tr></table>&nbsp;
-<a href="#fsmhook-class">Back to Top</a>
+<table>
+<tr>
+<td><a href="M_MSCLoader_FsmHook_FsmInject">FsmInject</a></td>
+<td>Hook to playmaker state<br /><strong>Obsolete.</strong></td></tr>
+</table>
 
 ## See Also
 
 
 #### Reference
-<a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

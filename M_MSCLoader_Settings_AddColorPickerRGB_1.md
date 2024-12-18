@@ -1,13 +1,15 @@
-# Settings.AddColorPickerRGB Method (String, String, Color32, Action, Boolean)
- 
+# AddColorPickerRGB(String, String, Color32, Action, Boolean) Method
+
 
 Add Color Picker with RGB sliders
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 public static <a href="T_MSCLoader_SettingsColorPicker">SettingsColorPicker</a> AddColorPickerRGB(
 	string settingID,
@@ -18,16 +20,25 @@ public static <a href="T_MSCLoader_SettingsColorPicker">SettingsColorPicker</a> 
 )
 ```
 
-<a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">View Source</a><br />
+
+
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/Settings.cs" title="View the source code">
+
+View Source</a>
+
+
 
 #### Parameters
-&nbsp;<dl><dt>settingID</dt><dd>Type: System.String<br />unique settings ID</dd><dt>name</dt><dd>Type: System.String<br />Title of color picker</dd><dt>defaultColor</dt><dd>Type: Color32<br />Default selected color</dd><dt>OnColorChanged (Optional)</dt><dd>Type: System.Action<br />Action on color changed</dd><dt>visibleByDefault (Optional)</dt><dd>Type: System.Boolean<br />Visible by default (default=true)</dd></dl>
+<dl><dt>  String</dt><dd>unique settings ID</dd><dt>  String</dt><dd>Title of color picker</dd><dt>  Color32</dt><dd>Default selected color</dd><dt>  Action  (Optional)</dt><dd>Action on color changed</dd><dt>  Boolean  (Optional)</dt><dd>Visible by default (default=true)</dd></dl>
 
 #### Return Value
-Type: <a href="T_MSCLoader_SettingsColorPicker">SettingsColorPicker</a><br />SettingsColorPicker
+<a href="T_MSCLoader_SettingsColorPicker">SettingsColorPicker</a>  
+SettingsColorPicker
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_Settings">Settings Class</a><br /><a href="Overload_MSCLoader_Settings_AddColorPickerRGB">AddColorPickerRGB Overload</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_Settings">Settings Class</a>  
+<a href="Overload_MSCLoader_Settings_AddColorPickerRGB">AddColorPickerRGB Overload</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

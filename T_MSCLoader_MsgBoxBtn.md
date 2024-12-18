@@ -1,23 +1,26 @@
 # MsgBoxBtn Class
- 
+
 
 MsgBoxBtn class
 
 
-## Inheritance Hierarchy
-System.Object<br />&nbsp;&nbsp;MSCLoader.MsgBoxBtn<br />
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-**C#**<br />
+**C#**
 ``` C#
 public class MsgBoxBtn
 ```
+
+<table><tr><td><strong>Inheritance</strong></td><td>Object  →  MsgBoxBtn</td></tr>
+</table>
+
 
 
 ## See Also
 
 
 #### Reference
-<a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

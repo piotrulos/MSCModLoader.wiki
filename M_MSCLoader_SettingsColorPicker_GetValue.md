@@ -1,23 +1,28 @@
-# SettingsColorPicker.GetValue Method 
- 
+# GetValue Method
+
 
 Get Color32 value
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 public Color32 GetValue()
 ```
 
 
+
 #### Return Value
-Type: Color32<br />TextBox string value
+Color32  
+TextBox string value
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_SettingsColorPicker">SettingsColorPicker Class</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_SettingsColorPicker">SettingsColorPicker Class</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

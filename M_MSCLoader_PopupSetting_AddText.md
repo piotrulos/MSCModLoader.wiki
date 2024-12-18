@@ -1,25 +1,34 @@
-# PopupSetting.AddText Method 
- 
+# AddText Method
+
 
 Add just a text (doesn't return anything on confirm)
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
-public void AddText(
-	string text
+public <a href="T_MSCLoader_SettingsText">SettingsText</a> AddText(
+	string text,
+	bool visibleByDefault = true
 )
 ```
 
 
+
 #### Parameters
-&nbsp;<dl><dt>text</dt><dd>Type: System.String<br />Just a text (supports unity rich text)</dd></dl>
+<dl><dt>  String</dt><dd>Just a text (supports unity rich text)</dd><dt>  Boolean  (Optional)</dt><dd>Should this setting be visible by default</dd></dl>
+
+#### Return Value
+<a href="T_MSCLoader_SettingsText">SettingsText</a>  
+SettingsText
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_PopupSetting">PopupSetting Class</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_PopupSetting">PopupSetting Class</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

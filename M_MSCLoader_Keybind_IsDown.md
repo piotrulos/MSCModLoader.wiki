@@ -1,28 +1,37 @@
-# Keybind.IsDown Method 
- 
+# IsDown Method
+<blockquote><strong>Note: This API is now obsolete.</strong></blockquote>
 
-**Note: This API is now obsolete.**
 
 [DEPRECATED] Checks if the Keybind was just pressed.
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 [ObsoleteAttribute("IsDown() is deprecated, just rename it to GetKeybindDown()", 
 	true)]
 public bool IsDown()
 ```
 
-<a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/Keybind.cs" title="View the source code">View Source</a><br />
+
+
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/Keybind.cs" title="View the source code">
+
+View Source</a>
+
+
 
 #### Return Value
-Type: Boolean<br />true, if the Keybind is being pressed.
+Boolean  
+true, if the Keybind is being pressed.
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_Keybind">Keybind Class</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_Keybind">Keybind Class</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

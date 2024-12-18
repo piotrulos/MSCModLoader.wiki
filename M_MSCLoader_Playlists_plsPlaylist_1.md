@@ -1,29 +1,40 @@
-# Playlists.plsPlaylist Method (String)
- 
+# plsPlaylist(String) Method
+
 
 Parse *.pls playlist file and return List of paths
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 public static List<string> plsPlaylist(
 	string path
 )
 ```
 
-<a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/AudioLibrary/Playlists.cs" title="View the source code">View Source</a><br />
+
+
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/AudioLibrary/Playlists.cs" title="View the source code">
+
+View Source</a>
+
+
 
 #### Parameters
-&nbsp;<dl><dt>path</dt><dd>Type: System.String<br />Path to *.pls file</dd></dl>
+<dl><dt>  String</dt><dd>Path to *.pls file</dd></dl>
 
 #### Return Value
-Type: List(String)<br />List of paths to files/urls
+List(String)  
+List of paths to files/urls
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_Playlists">Playlists Class</a><br /><a href="Overload_MSCLoader_Playlists_plsPlaylist">plsPlaylist Overload</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_Playlists">Playlists Class</a>  
+<a href="Overload_MSCLoader_Playlists_plsPlaylist">plsPlaylist Overload</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

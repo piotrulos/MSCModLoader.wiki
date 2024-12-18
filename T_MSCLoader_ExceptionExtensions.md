@@ -1,30 +1,33 @@
 # ExceptionExtensions Class
- 
+
 
 Exception extensions
 
 
-## Inheritance Hierarchy
-System.Object<br />&nbsp;&nbsp;MSCLoader.ExceptionExtensions<br />
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-**C#**<br />
+**C#**
 ``` C#
 public static class ExceptionExtensions
 ```
 
-The ExceptionExtensions type exposes the following members.
+<table><tr><td><strong>Inheritance</strong></td><td>Object  →  ExceptionExtensions</td></tr>
+</table>
+
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MSCLoader_ExceptionExtensions_GetFullMessage">GetFullMessage</a></td><td>
-Get Full Exception messages (including inner exceptions) without stack trace.</td></tr></table>&nbsp;
-<a href="#exceptionextensions-class">Back to Top</a>
+<table>
+<tr>
+<td><a href="M_MSCLoader_ExceptionExtensions_GetFullMessage">GetFullMessage</a></td>
+<td>Get Full Exception messages (including inner exceptions) without stack trace.</td></tr>
+</table>
 
 ## See Also
 
 
 #### Reference
-<a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

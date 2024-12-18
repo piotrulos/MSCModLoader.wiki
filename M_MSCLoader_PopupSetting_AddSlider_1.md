@@ -1,30 +1,41 @@
-# PopupSetting.AddSlider Method (String, String, Single, Single, Single, Int32)
- 
+# AddSlider(String, String, Single, Single, Single, Int32, Action, Boolean) Method
+
 
 Add Slider to popup menu (float value returns on confirm)
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
-public void AddSlider(
+public <a href="T_MSCLoader_SettingsSlider">SettingsSlider</a> AddSlider(
 	string settingID,
 	string name,
 	float minValue,
 	float maxValue,
 	float value = 0f,
-	int decimalPoints = 2
+	int decimalPoints = 2,
+	Action onValueChanged = null,
+	bool visibleByDefault = true
 )
 ```
 
 
+
 #### Parameters
-&nbsp;<dl><dt>settingID</dt><dd>Type: System.String<br />Unique settings ID for your mod</dd><dt>name</dt><dd>Type: System.String<br />Name of the setting</dd><dt>minValue</dt><dd>Type: System.Single<br />minimum float value</dd><dt>maxValue</dt><dd>Type: System.Single<br />maximum float value</dd><dt>value (Optional)</dt><dd>Type: System.Single<br />Default Value for this setting</dd><dt>decimalPoints (Optional)</dt><dd>Type: System.Int32<br />Round value to number of decimal points</dd></dl>
+<dl><dt>  String</dt><dd>Unique settings ID for your mod</dd><dt>  String</dt><dd>Name of the setting</dd><dt>  Single</dt><dd>minimum float value</dd><dt>  Single</dt><dd>maximum float value</dd><dt>  Single  (Optional)</dt><dd>Default Value for this setting</dd><dt>  Int32  (Optional)</dt><dd>Round value to number of decimal points</dd><dt>  Action  (Optional)</dt><dd>Do something when value is changed</dd><dt>  Boolean  (Optional)</dt><dd>Should this setting be visible by default</dd></dl>
+
+#### Return Value
+<a href="T_MSCLoader_SettingsSlider">SettingsSlider</a>  
+SettingsSlider
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_PopupSetting">PopupSetting Class</a><br /><a href="Overload_MSCLoader_PopupSetting_AddSlider">AddSlider Overload</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_PopupSetting">PopupSetting Class</a>  
+<a href="Overload_MSCLoader_PopupSetting_AddSlider">AddSlider Overload</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

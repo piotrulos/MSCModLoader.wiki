@@ -1,13 +1,15 @@
-# SettingsHeader.Expand Method (Boolean)
- 
+# Expand(Boolean) Method
+
 
 Expand this Header without animation
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 public void Expand(
 	bool skipAnimation
@@ -15,11 +17,14 @@ public void Expand(
 ```
 
 
+
 #### Parameters
-&nbsp;<dl><dt>skipAnimation</dt><dd>Type: System.Boolean<br />true = skip expanding animation</dd></dl>
+<dl><dt>  Boolean</dt><dd>true = skip expanding animation</dd></dl>
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_SettingsHeader">SettingsHeader Class</a><br /><a href="Overload_MSCLoader_SettingsHeader_Expand">Expand Overload</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_SettingsHeader">SettingsHeader Class</a>  
+<a href="Overload_MSCLoader_SettingsHeader_Expand">Expand Overload</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

@@ -1,31 +1,36 @@
 # SettingsColorPicker Class
- 
+
 
 Settings Color Picker
 
 
-## Inheritance Hierarchy
-System.Object<br />&nbsp;&nbsp;<a href="T_MSCLoader_ModSetting">MSCLoader.ModSetting</a><br />&nbsp;&nbsp;&nbsp;&nbsp;MSCLoader.SettingsColorPicker<br />
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-**C#**<br />
+**C#**
 ``` C#
 public class SettingsColorPicker : <a href="T_MSCLoader_ModSetting">ModSetting</a>
 ```
 
-The SettingsColorPicker type exposes the following members.
+<table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModSetting">ModSetting</a>  →  SettingsColorPicker</td></tr>
+</table>
+
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_SettingsColorPicker_GetValue">GetValue</a></td><td>
-Get Color32 value</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MSCLoader_SettingsColorPicker_SetValue">SetValue</a></td><td>
-Set Color32 value</td></tr></table>&nbsp;
-<a href="#settingscolorpicker-class">Back to Top</a>
+<table>
+<tr>
+<td><a href="M_MSCLoader_SettingsColorPicker_GetValue">GetValue</a></td>
+<td>Get Color32 value</td></tr>
+<tr>
+<td><a href="M_MSCLoader_SettingsColorPicker_SetValue">SetValue</a></td>
+<td>Set Color32 value</td></tr>
+</table>
 
 ## See Also
 
 
 #### Reference
-<a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

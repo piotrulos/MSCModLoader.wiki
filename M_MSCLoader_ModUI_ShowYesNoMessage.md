@@ -1,13 +1,15 @@
-# ModUI.ShowYesNoMessage Method (String, Action)
- 
+# ShowYesNoMessage(String, Action) Method
+
 
 Show simple question message, and do something when user click yes.
 
-**Namespace:**&nbsp;<a href="N_MSCLoader">MSCLoader</a><br />**Assembly:**&nbsp;MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
 
-## Syntax
 
-**C#**<br />
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+
+**C#**
 ``` C#
 public static void ShowYesNoMessage(
 	string message,
@@ -15,13 +17,21 @@ public static void ShowYesNoMessage(
 )
 ```
 
-<a href="https://github.com/piotrulos/MSCModLoader/tree/master/MSCLoader/MSCLoader/ModUI.cs" title="View the source code">View Source</a><br />
+
+
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/ModUI.cs" title="View the source code">
+
+View Source</a>
+
+
 
 #### Parameters
-&nbsp;<dl><dt>message</dt><dd>Type: System.String<br />Message content</dd><dt>ifYes</dt><dd>Type: System.Action<br />What to do when user click yes</dd></dl>
+<dl><dt>  String</dt><dd>Message content</dd><dt>  Action</dt><dd>What to do when user click yes</dd></dl>
 
 ## See Also
 
 
 #### Reference
-<a href="T_MSCLoader_ModUI">ModUI Class</a><br /><a href="Overload_MSCLoader_ModUI_ShowYesNoMessage">ShowYesNoMessage Overload</a><br /><a href="N_MSCLoader">MSCLoader Namespace</a><br />
+<a href="T_MSCLoader_ModUI">ModUI Class</a>  
+<a href="Overload_MSCLoader_ModUI_ShowYesNoMessage">ShowYesNoMessage Overload</a>  
+<a href="N_MSCLoader">MSCLoader Namespace</a>  
