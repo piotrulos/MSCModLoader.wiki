@@ -25,3 +25,8 @@
 * [[Create Mod Settings]]
 * [[LoadAssets methods]]
 * [[Unified SaveLoad methods]]
+
+### New API Features (as of version 1.3)
+* [[Toggle visibility for settings elements]]
+* [[Popup settings window]]
+* [[Unified Raycast]]
