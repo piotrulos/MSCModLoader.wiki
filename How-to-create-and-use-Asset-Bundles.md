@@ -6,11 +6,12 @@ Best way to start with unity is official documentation ([click here for version 
 # What do you need?
 * [Unity 5.0.0f4 (32-bit) or (64-bit)](https://unity3d.com/get-unity/download/archive) (current unity used in game, kinda old but still can download from archive, go to unity 5.x and scroll all way to bottom) or use [Direct Link](https://unity.com/releases/editor/whats-new/5.0.0)    
 **NOTE:** The old unity licensing system is broken, you first need to install unity 5.6.7f1, then launch it directly (from desktop shortcut, not unity hub) and go through the license activation, then create a project and open it. Then you should be able to use 5.0.0f4.       
-* [Prepared project for unity with assetbundle script](https://github.com/piotrulos/MSCModLoader/files/7288793/MSC.Asset.Bundles.zip)    
+* Download `MSC_AssetBundle_Template.unitypackage` file from [Releases](https://github.com/piotrulos/MSCModLoader/releases)  
 
 # Let's start
-* Install unity
-* Open prepared project you downloaded in previous step.
+* Install unity 5.0.0
+* Create new Project
+* Double-click `MSC_AssetBundle_Template.unitypackage` and import it to your project
 * Create some prefab (with everything you need, complex objects, animations, etc.)  
 * Select created prefab, and on bottom left you should have AssetBundle  
 ![prefab](https://i.imgur.com/wuY2YGN.png)
