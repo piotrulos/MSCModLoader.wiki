@@ -1,7 +1,7 @@
 # Popup Settings Window
 In version 1.3+ there is new type of customizable window, called **PopupSettings**. It's designed in similar way to **ModSettings** but unlike ModSettings any values put there are not saved by default. It's designed to act as custom form that user can submit, and it's your job to parse the values and use them however your want.     
 
-##Example
+## Example
 ```cs
 private void Mod_Settings()
 {
