@@ -7,7 +7,7 @@ SettingsHeader header;
 SettingsCheckBox checkbox;
 private void Mod_Settings()
 {
-    checkbox =  Settings.AddCheckBox(this, "wtf", "test", false, CheckboxAction); //checkbox that enables header if true
+    checkbox =  Settings.AddCheckBox("checkbox1", "This enables header below", false, CheckboxAction); //checkbox that enables header if true
     header = Settings.AddHeader("Some Header", false, false); //header invisible by default
 }
 void CheckboxAction()
