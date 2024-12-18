@@ -21,7 +21,7 @@ private void MyResult(string response)
     MyParsedResult myParsedResult = ModUI.ParsePopupResponse<MyParsedResult>(response);
     for(int i = 0; i < myParsedResult.manyTimes; i++) 
     {
-        ModConsole.Print(response);
+        ModConsole.Warning(response);
     }
 }
 class MyParsedResult
@@ -30,3 +30,5 @@ class MyParsedResult
     public int manyTimes;
 }               
 ```
+
+Response in popup result comes as json string that uses format "settingID":"value", there is many more features for this, you can control visibility just like in settings, you can also specify for some fields to not return a value by calling `DontReturnValue()` (like you have checkbox that only controls visibility of some elemets)
