@@ -1,11 +1,11 @@
 # Prepare for debugging
-To start you need installed **MSCLoader 0.4** or later, installed visual studio with unity debugger (if you install using tutorial on this wiki, you mostly have this, check if you have `Debug > Attach unity debugger` option in VS menu)   
-* First you need to enable debugging in MSCPatcher. Open MSCPatcher and go to settings tab.  
-![Debugging](https://i.imgur.com/hXicYv1.png)
-* Check that you understad what is debugging and press Enable Debugging
+To start you need installed **MSCLoader**, installed visual studio with unity debugger (if you install using tutorial on this wiki, you mostly have this, check if you have `Debug > Attach unity debugger` option in VS menu)   
+* First you need to enable debugging in MSCLInstaller. Open **MSCLInstaller** and on selection screen click "**Show Advanced Options**".   
+![dbg](https://github.com/user-attachments/assets/2df4b6b4-9929-4649-a03a-4bf676199f19)
+* If you see above screen, click "Enable Debbuging"
 * Say YES to UAC prompt and in windows console screen press any key if prompted.
 * You should get this message if everything you did right.  
-![good](https://i.imgur.com/jfP0VXO.png)
+![good](https://github.com/user-attachments/assets/3207a4bd-72e7-4dbe-8973-48b8a4cab643)
 * **Sometimes you need to restart your PC to get next step to work**   
 
 # Debugging with breakpoints
