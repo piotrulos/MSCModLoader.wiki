@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called [PlayMaker](http://my-summer-car.ovh/playmaker/), here are all known global variables and events.
 
-Date updated: **17.09.2021** 
+Date updated: **30.12.2024** 
 
 # Variables
 
@@ -74,6 +74,7 @@ Date updated: **17.09.2021**
 * **[FsmFloat]** `TimeRotationMinute`
 * **[FsmFloat]** `ToolWrenchSize`
 * **[FsmInt]** `GlobalDay`
+* **[FsmInt]** `GlobalHour`
 * **[FsmInt]** `OptionsFFBClamp`
 * **[FsmInt]** `OptionsFFBFactor`
 * **[FsmInt]** `OptionsRenderer`
@@ -125,6 +126,7 @@ Date updated: **17.09.2021**
 * **[FsmBool]** `RallyPlayerOnStage`
 * **[FsmBool]** `RallyTV`
 * **[FsmBool]** `SongImported`
+* **[FsmBool]** `TrafficReset`
 * **[FsmString]** `GUIgear`
 * **[FsmString]** `GUIinteraction`
 * **[FsmString]** `GUIsubtitle`
@@ -166,6 +168,7 @@ Date updated: **17.09.2021**
 * **[FsmGameObject]** `BodyHood`
 * **[FsmGameObject]** `CarRadio`
 * **[FsmGameObject]** `CarTireDB`
+* **[FsmGameObject]** `FridgePoint1`
 * **[FsmGameObject]** `GUIGearObject`
 * **[FsmGameObject]** `HoistHook`
 * **[FsmGameObject]** `ItemInHand`
@@ -286,6 +289,7 @@ Date updated: **17.09.2021**
 # Change Log
 | date | info |
 |------|------|
+|**30.12.2024**|Updated the list to latest release|
 |**17.09.2021**|Added `PlayerRoadLane` variable|
 |**01.04.2021**|Added 5 new variables from 01.04 update| 
 |**29.05.2020**|Added 3 new variables and `GREETINGS` event from 29.05 update|
