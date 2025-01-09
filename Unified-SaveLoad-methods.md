@@ -1,5 +1,5 @@
 # SaveLoad methods
-In MSCLoader 1.2.8+ there is a new method to store your saved stuff, based on feedback from other modders it brigs a unified save location for all mods into a signle file.     
+In MSCLoader 1.2.8+ there is a new method to store your saved stuff, based on feedback from other modders it brigs a unified save location for all mods into a single file.     
 
 Best part is you don't need to trash your current save system, instead of saving your current save to file, you can save and load it as `byte[]` array into this new save method.    
 
