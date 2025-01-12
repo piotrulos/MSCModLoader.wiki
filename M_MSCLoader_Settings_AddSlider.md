@@ -7,7 +7,7 @@ Add Integer Slider to settings menu
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
 
 **C#**
 ``` C#
@@ -25,7 +25,7 @@ public static <a href="T_MSCLoader_SettingsSliderInt">SettingsSliderInt</a> AddS
 
 
 
-<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/Settings.cs" title="View the source code">
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">
 
 View Source</a>
 

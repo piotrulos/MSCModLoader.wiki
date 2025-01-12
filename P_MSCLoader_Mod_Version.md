@@ -7,7 +7,7 @@ The current version of the mod. (prefered standard version format: 2, 3 or 4 dig
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
 
 **C#**
 ``` C#
@@ -16,7 +16,7 @@ public abstract string Version { get; }
 
 
 
-<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/Mod.cs" title="View the source code">
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoader/Mod.cs" title="View the source code">
 
 View Source</a>
 

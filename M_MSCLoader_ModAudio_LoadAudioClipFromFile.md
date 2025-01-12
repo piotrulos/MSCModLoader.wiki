@@ -7,7 +7,7 @@ Load audio from file and return as AudioClip (supported formats: *.mp3, *.ogg, *
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
 
 **C#**
 ``` C#
@@ -19,7 +19,7 @@ public static AudioClip LoadAudioClipFromFile(
 
 
 
-<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/ModAudio.cs" title="View the source code">
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoader/ModAudio.cs" title="View the source code">
 
 View Source</a>
 

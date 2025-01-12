@@ -7,7 +7,7 @@ Popup Setting Window
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
 
 **C#**
 ``` C#
@@ -45,6 +45,9 @@ public class PopupSetting
 <tr>
 <td><a href="M_MSCLoader_PopupSetting_AddTextBox_1">AddTextBox(String, String, String, String, ContentType, Boolean)</a></td>
 <td>Add TextBox where user can type any text (string value returns on confirm)</td></tr>
+<tr>
+<td><a href="M_MSCLoader_PopupSetting_ClosePopup">ClosePopup</a></td>
+<td>Close popup manually if you used dontCloseOnConfirm</td></tr>
 <tr>
 <td><a href="M_MSCLoader_PopupSetting_ShowPopup">ShowPopup</a></td>
 <td>Show popup window</td></tr>

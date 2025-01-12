@@ -21,9 +21,6 @@
 <td><a href="P_MSCLoader_Mod_isDisabled">isDisabled</a></td>
 <td>true if mod is disabled</td></tr>
 <tr>
-<td><a href="P_MSCLoader_Mod_LoadInMenu">LoadInMenu</a></td>
-<td>Load this mod in Main Menu.</td></tr>
-<tr>
 <td><a href="P_MSCLoader_Mod_Name">Name</a></td>
 <td>The name of mod that will be displayed in settings. (if not set, will be same as ID)</td></tr>
 <tr>

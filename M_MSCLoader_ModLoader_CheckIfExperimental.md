@@ -7,7 +7,7 @@ Check if steam release is from experimental branch
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
 
 **C#**
 ``` C#
@@ -16,7 +16,7 @@ public static bool CheckIfExperimental()
 
 
 
-<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/ModLoader.cs" title="View the source code">
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoader/ModLoader.cs" title="View the source code">
 
 View Source</a>
 

@@ -7,7 +7,7 @@ Save and Load Class for gameobject and custom class
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
 
 **C#**
 ``` C#
@@ -16,7 +16,7 @@ public class SaveLoad
 
 
 
-<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/SaveLoad.cs" title="View the source code">
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoader/SaveLoad.cs" title="View the source code">
 
 View Source</a>
 
@@ -36,9 +36,6 @@ View Source</a>
 <tr>
 <td><a href="M_MSCLoader_SaveLoad_DeserializeSaveFile__1">DeserializeSaveFile(T)</a></td>
 <td>Deserialize custom save class to custom file (see example)</td></tr>
-<tr>
-<td><a href="M_MSCLoader_SaveLoad_LoadGameObject">LoadGameObject</a></td>
-<td>Load position and rotation of single gameobject from file Call this AFTER you load your gameobject<br /><strong>Obsolete.</strong></td></tr>
 <tr>
 <td><a href="M_MSCLoader_SaveLoad_ReadValue__1">ReadValue(T)</a></td>
 <td>Read saved value</td></tr>
@@ -64,14 +61,11 @@ View Source</a>
 <td><a href="M_MSCLoader_SaveLoad_ReadValueAsStack__1">ReadValueAsStack(T)</a></td>
 <td>Read saved value as Stack</td></tr>
 <tr>
-<td><a href="M_MSCLoader_SaveLoad_SaveGameObject">SaveGameObject</a></td>
-<td>Save position and rotation of single gameobject to file (DO NOT loop this for multiple gameobjects) Call this in <a href="M_MSCLoader_Mod_OnSave">OnSave()</a> function<br /><strong>Obsolete.</strong></td></tr>
-<tr>
 <td><a href="M_MSCLoader_SaveLoad_SerializeClass__1">SerializeClass(T)</a></td>
 <td>Serialize custom class under custom ID in Unified save system</td></tr>
 <tr>
 <td><a href="M_MSCLoader_SaveLoad_SerializeSaveFile__1">SerializeSaveFile(T)</a></td>
-<td>Serialize custom save class to custom file (see example) Call Only in <a href="M_MSCLoader_Mod_OnSave">OnSave()</a></td></tr>
+<td>Serialize custom save class to custom file (see example) Call Only in OnSave()</td></tr>
 <tr>
 <td><a href="M_MSCLoader_SaveLoad_ValueExists">ValueExists</a></td>
 <td>Check if saved value exists in save file.</td></tr>

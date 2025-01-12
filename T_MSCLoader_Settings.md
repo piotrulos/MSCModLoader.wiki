@@ -7,7 +7,7 @@ Add simple settings for mods.
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
 
 **C#**
 ``` C#
@@ -16,7 +16,7 @@ public class Settings
 
 
 
-<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/Settings.cs" title="View the source code">
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoader/Settings.cs" title="View the source code">
 
 View Source</a>
 
@@ -24,29 +24,6 @@ View Source</a>
 </table>
 
 
-
-## Constructors
-<table>
-<tr>
-<td><a href="M_MSCLoader_Settings__ctor">Settings(String, String, Action)</a></td>
-<td>Constructor for Settings<br /><strong>Obsolete.</strong></td></tr>
-<tr>
-<td><a href="M_MSCLoader_Settings__ctor_1">Settings(String, String, Object)</a></td>
-<td>Constructor for Settings<br /><strong>Obsolete.</strong></td></tr>
-<tr>
-<td><a href="M_MSCLoader_Settings__ctor_2">Settings(String, String, Object, Action)</a></td>
-<td>Constructor for Settings<br /><strong>Obsolete.</strong></td></tr>
-</table>
-
-## Properties
-<table>
-<tr>
-<td><a href="P_MSCLoader_Settings_Name">Name</a></td>
-<td>Visible name for your setting.</td></tr>
-<tr>
-<td><a href="P_MSCLoader_Settings_Value">Value</a></td>
-<td>Default Value for setting.</td></tr>
-</table>
 
 ## Methods
 <table>
@@ -120,27 +97,11 @@ View Source</a>
 <td><a href="M_MSCLoader_Settings_AddTextBox_1">AddTextBox(String, String, String, String, ContentType, Boolean)</a></td>
 <td>Add TextBox where user can type any text</td></tr>
 <tr>
-<td><a href="M_MSCLoader_Settings_GetValue">GetValue</a></td>
-<td>Get value of setting.<br /><strong>Obsolete.</strong></td></tr>
+<td><a href="M_MSCLoader_Settings_Get">Get</a></td>
+<td>Undocumented crap don't use<br /><strong>Obsolete.</strong></td></tr>
 <tr>
 <td><a href="M_MSCLoader_Settings_HideResetAllButton">HideResetAllButton</a></td>
 <td>Hides "reset all settings to default" button.</td></tr>
-</table>
-
-## Fields
-<table>
-<tr>
-<td><a href="F_MSCLoader_Settings_DoAction">DoAction</a></td>
-<td>Action to execute for specifed setting.</td></tr>
-<tr>
-<td><a href="F_MSCLoader_Settings_ID">ID</a></td>
-<td>The ID of the settings (Should only be used once in your mod).</td></tr>
-<tr>
-<td><a href="F_MSCLoader_Settings_Mod">Mod</a></td>
-<td>The Mod this Setting belongs to (This is set when using Add whatever).</td></tr>
-<tr>
-<td><a href="F_MSCLoader_Settings_Vals">Vals</a></td>
-<td>Helpful additional variables.</td></tr>
 </table>
 
 ## See Also

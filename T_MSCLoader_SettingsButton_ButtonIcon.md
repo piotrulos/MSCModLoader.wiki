@@ -7,7 +7,7 @@ Predefined button icons
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
 
 **C#**
 ``` C#
@@ -85,11 +85,19 @@ public enum ButtonIcon
 <tr>
 <td>Update</td>
 <td>15</td>
-<td>Update icon</td></tr>
+<td>"Update" icon</td></tr>
 <tr>
 <td>CloudArrow</td>
 <td>16</td>
-<td>Upload icon</td></tr>
+<td>"Upload" icon</td></tr>
+<tr>
+<td>Add</td>
+<td>17</td>
+<td>"Add" icon</td></tr>
+<tr>
+<td>Edit</td>
+<td>18</td>
+<td>"Edit" icon</td></tr>
 <tr>
 <td>None</td>
 <td>-2</td>

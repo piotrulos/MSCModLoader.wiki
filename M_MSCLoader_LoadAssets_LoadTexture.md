@@ -7,7 +7,7 @@ Load texture (*.dds, *.jpg, *.png, *.tga) from mod assets folder
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.0.339
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
 
 **C#**
 ``` C#
@@ -20,7 +20,7 @@ public static Texture2D LoadTexture(
 
 
 
-<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoaderMSCLoader/LoadAssets.cs" title="View the source code">
+<a href="https://github.com/piotrulos/MSCModLoader/blob/master/MSCLoader/MSCLoader/LoadAssets.cs" title="View the source code">
 
 View Source</a>
 

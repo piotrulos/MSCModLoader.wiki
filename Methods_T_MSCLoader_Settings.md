@@ -75,8 +75,8 @@
 <td><a href="M_MSCLoader_Settings_AddTextBox_1">AddTextBox(String, String, String, String, ContentType, Boolean)</a></td>
 <td>Add TextBox where user can type any text</td></tr>
 <tr>
-<td><a href="M_MSCLoader_Settings_GetValue">GetValue</a></td>
-<td>Get value of setting.<br /><strong>Obsolete.</strong></td></tr>
+<td><a href="M_MSCLoader_Settings_Get">Get</a></td>
+<td>Undocumented crap don't use<br /><strong>Obsolete.</strong></td></tr>
 <tr>
 <td><a href="M_MSCLoader_Settings_HideResetAllButton">HideResetAllButton</a></td>
 <td>Hides "reset all settings to default" button.</td></tr>
