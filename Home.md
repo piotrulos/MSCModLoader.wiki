@@ -18,7 +18,7 @@ Welcome to the MSCLoader wiki!
 * [[How to create and use Asset Bundles]]
 
 # MSCLoader API
-Raw MSCLoader API structure (as of version 1.2.11)
+Raw MSCLoader API structure (as of version 1.3.1.346)
 * [[MSCLoader API]]
 
 ## MSCLoader API examples
