@@ -14,8 +14,10 @@
 * [[Debugging your mods in Visual Studio]]
 * [[Enable DevMode to help with debugging]]
 * [[Uploading and creating Self update feature for your mod or reference]]
-* [[All Playmaker Global Variables and Events]]
 * [[How to create and use Asset Bundles]]
+
+## MSC Specific Stuff
+* [[All Playmaker Global Variables and Events]]
 
 # MSCLoader API
 * [[MSCLoader API]]
