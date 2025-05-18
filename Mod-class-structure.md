@@ -1,6 +1,6 @@
 # MSCLoader 1.2+
 
-MSCLoader 1.2+ has new optional mod class structure, that is less likely to crash when references are missing. (It's much simpler on backend)
+MSCLoader 1.2+ has new mod class structure, that is less likely to crash when references are missing. (It's much simpler on backend)
 ```csharp
 public class MyMod1 : Mod
 {
