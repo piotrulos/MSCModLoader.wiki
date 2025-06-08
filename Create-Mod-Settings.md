@@ -1,3 +1,7 @@
+> [!IMPORTANT] 
+> As of version **1.3**+ old constructor based settings (V1) are hard obsoleted, please switch to current (V3) format of creating settings to futureproof your mods            
+
+
 # Mod Settings
 Mod settings need to be created in main Mod class by creating function using `Setup.ModSettings`
 ```csharp
@@ -44,9 +48,6 @@ public class MyMod1 : Mod
     } 
 }
 ```
-
-## Mod Settings
-In version 1.3 old constructor based settings (V1) are hard obsoleted, please switch to current (V3) format of creating settings to futureproof your mods            
 
 ## SettingsSlider and SettingsSliderInt
 Used to add slider to mod settings
