@@ -56,5 +56,5 @@ This example is easy to follow:
   * `GetKeybindDown()` works exactly same as unity's `GetKeyDown()`
   * `GetKeybindUp()` works exactly same as unity's `GetKeyUp()`
   * `GetKeybind()` works exactly same as unity's `GetKey()`
-* Rebindable keys shows in separate settings menu
+* Rebindable keys shows in separate settings menu     
 ![keybinds](https://github.com/user-attachments/assets/10d305b3-a845-4ea3-9790-718d1a016c84)
