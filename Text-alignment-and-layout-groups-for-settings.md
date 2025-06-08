@@ -19,8 +19,8 @@ private void Mod_Settings()
     Settings.AddText("Below is an example of 3 buttons in a horizontal group");
     Settings.CreateGroup(true); // true = horizontal, false = vertical
     Settings.AddButton("Button 1", () => ModConsole.Warning("Button 1 pressed"));
-    Settings.AddButton("Button 2", () => ModConsole.Warning("Button 1 pressed"));
-    Settings.AddButton("Button 3", () => ModConsole.Warning("Button 1 pressed"));
+    Settings.AddButton("Button 2", () => ModConsole.Warning("Button 2 pressed"));
+    Settings.AddButton("Button 3", () => ModConsole.Warning("Button 3 pressed"));
     Settings.EndGroup(); // End, closes the group and goes back to default layout.
 }
 ```
