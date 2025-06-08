@@ -1,7 +1,8 @@
 > [!IMPORTANT] 
 > As of version **1.3**+ old constructor based settings (V1) are hard obsoleted, please switch to current (V3) format of creating settings to futureproof your mods            
 
-
+# Updated features for settings
+* [[Text alignment and layout groups for settings]]
 # Mod Settings
 Mod settings need to be created in main Mod class by creating function using `Setup.ModSettings`
 ```csharp
