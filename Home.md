@@ -29,6 +29,7 @@ Examples and documentantion for MSCLoader API
 * [[Create Mod Settings]]
 * [[LoadAssets methods]]
 * [[Unified SaveLoad methods]]
+* [[Keybinding]]
 
 ### New API Features (as of version 1.3)
 Examples and documentantion for features added in versions 1.3.x   
