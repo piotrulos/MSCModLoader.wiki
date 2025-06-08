@@ -1,3 +1,6 @@
+> [!IMPORTANT] 
+> Below example shows newest keybind format creation updated in version **1.3.3 build 355**, old have been obsoleted but are still backwards compatible in existing mods
+
 # Keybinding   
 You can add Keybind Settings that allows you to have rebindable keybinds for custom actions.    
 
