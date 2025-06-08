@@ -267,6 +267,7 @@ AddHeader(string HeaderTitle, Color backgroundColor, Color textColor, bool colla
 
 ## AddText
 Add just a text (It supports unity rich text tags)
+Supports [[Text Alignment|Text alignment and layout groups for settings]]
 ```csharp
 AddText(string text, bool visibleByDefault = true)
 ```
