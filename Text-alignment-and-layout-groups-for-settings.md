@@ -25,3 +25,18 @@ private void Mod_Settings()
 }
 ```
 ![horizontal group](https://github.com/user-attachments/assets/52f09cb8-89a6-433b-a32a-d738058a7c95)
+
+## Text alignment
+`AddText` now supports `TextAlignment`
+
+### Example usage
+```csharp
+private void Mod_Settings()
+{
+    Settings.AddHeader("Text alignment example");
+    Settings.AddText("Left aligned text", TextAlignment.Left);
+    Settings.AddText("Center aligned text", TextAlignment.Center);
+    Settings.AddText("Right aligned text", TextAlignment.Right);
+}
+```
+![text](https://github.com/user-attachments/assets/0f6f74ee-fc97-4496-bde0-fc9893d25850)
