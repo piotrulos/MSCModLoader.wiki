@@ -27,9 +27,10 @@ Raw MSCLoader API structure (as of version 1.3.1.346)
 Examples and documentantion for MSCLoader API    
 * [[Mod class structure]]
 * [[Create Mod Settings]]
+* [[Create Keybinding in Settings]]
 * [[LoadAssets methods]]
 * [[Unified SaveLoad methods]]
-* [[Keybinding]]
+
 
 ### New API Features (as of version 1.3)
 Examples and documentantion for features added in versions 1.3.x   
