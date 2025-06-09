@@ -1,13 +1,13 @@
 # ModAudio Class
 
 
-Audio library (play local *.mp3, *.ogg, *.wav, *.aiff, *.flac)
+Audio library (play local ".ogg", ".ogv", ".mp3", ".flac", ".wav", ".aiff" files)
 
 
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
@@ -52,6 +52,9 @@ View Source</a>
 
 ## Fields
 <table>
+<tr>
+<td><a href="F_MSCLoader_ModAudio_allowedExtensions">allowedExtensions</a></td>
+<td>Allowed audio extensions (for easy string comparation)</td></tr>
 <tr>
 <td><a href="F_MSCLoader_ModAudio_audioSource">audioSource</a></td>
 <td>Your AudioSource goes here</td></tr>

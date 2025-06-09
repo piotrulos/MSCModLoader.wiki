@@ -15,10 +15,13 @@
 <td>Exception extensions</td></tr>
 <tr>
 <td><a href="T_MSCLoader_FsmHook">FsmHook</a></td>
-<td>Playmaker hook inject method.<br /><strong>Obsolete.</strong></td></tr>
+<td>Playmaker hook inject method.<br /><strong>Obsolete</strong> </td></tr>
 <tr>
 <td><a href="T_MSCLoader_Keybind">Keybind</a></td>
 <td>Add easily rebindable keybinds.</td></tr>
+<tr>
+<td><a href="T_MSCLoader_KeybindHeader">KeybindHeader</a></td>
+<td>Keybind Header</td></tr>
 <tr>
 <td><a href="T_MSCLoader_LoadAssets">LoadAssets</a></td>
 <td>Class for Loading custom assets from Assets folder</td></tr>
@@ -27,13 +30,16 @@
 <td>The base mod class, all mods should have this class.</td></tr>
 <tr>
 <td><a href="T_MSCLoader_ModAudio">ModAudio</a></td>
-<td>Audio library (play local *.mp3, *.ogg, *.wav, *.aiff, *.flac)</td></tr>
+<td>Audio library (play local ".ogg", ".ogv", ".mp3", ".flac", ".wav", ".aiff" files)</td></tr>
 <tr>
 <td><a href="T_MSCLoader_ModAudioStream">ModAudioStream</a></td>
 <td>Audio library (Play online mp3 streams)</td></tr>
 <tr>
 <td><a href="T_MSCLoader_ModConsole">ModConsole</a></td>
 <td>MSCLoader console related functions.</td></tr>
+<tr>
+<td><a href="T_MSCLoader_ModKeybind">ModKeybind</a></td>
+<td>Mod Setting base class</td></tr>
 <tr>
 <td><a href="T_MSCLoader_ModLoader">ModLoader</a></td>
 <td>This is main Mod Loader class.</td></tr>
@@ -90,13 +96,19 @@
 <td>Settings DropDown List</td></tr>
 <tr>
 <td><a href="T_MSCLoader_SettingsDynamicHeader">SettingsDynamicHeader</a></td>
-<td>Settings Dynamic Header<br /><strong>Obsolete.</strong></td></tr>
+<td>Settings Dynamic Header<br /><strong>Obsolete</strong> </td></tr>
 <tr>
 <td><a href="T_MSCLoader_SettingsDynamicText">SettingsDynamicText</a></td>
-<td>Settings Dynamic Text<br /><strong>Obsolete.</strong></td></tr>
+<td>Settings Dynamic Text<br /><strong>Obsolete</strong> </td></tr>
+<tr>
+<td><a href="T_MSCLoader_SettingsGroupLayout">SettingsGroupLayout</a></td>
+<td>Settings Horizontal/Vertical Group</td></tr>
 <tr>
 <td><a href="T_MSCLoader_SettingsHeader">SettingsHeader</a></td>
 <td>Settings Header</td></tr>
+<tr>
+<td><a href="T_MSCLoader_SettingsKeybind">SettingsKeybind</a></td>
+<td>Keybind</td></tr>
 <tr>
 <td><a href="T_MSCLoader_SettingsResetButton">SettingsResetButton</a></td>
 <td>Settings Reset Button</td></tr>

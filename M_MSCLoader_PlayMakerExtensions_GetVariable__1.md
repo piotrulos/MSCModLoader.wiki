@@ -7,7 +7,7 @@ Get a variable of specified type and name.
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
@@ -15,7 +15,7 @@ public static T GetVariable<T>(
 	this PlayMakerFSM pm,
 	string ID
 )
-where T : new()
+where T : class, new()
 
 ```
 
@@ -28,14 +28,14 @@ View Source</a>
 
 
 #### Parameters
-<dl><dt>  PlayMakerFSM</dt><dd>PlayMakerFSM</dd><dt>  String</dt><dd>Name of the variable to find.</dd></dl>
+<dl><dt>  PlayMakerFSM</dt><dd>PlayMakerFSM from which to get the variable.</dd><dt>  String</dt><dd>Name of the variable to find.</dd></dl>
 
 #### Type Parameters
-<dl><dt /><dd>Type of variable to get.</dd></dl>
+<dl><dt /><dd>Type of FSM Variable to get.</dd></dl>
 
 #### Return Value
 T  
-PlayMaker variable
+The specified variable if it is found, otherwise null.
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type PlayMakerFSM. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="https://docs.microsoft.com/dotnet/visual-basic/programming-guide/language-features/procedures/extension-methods" target="_blank" rel="noopener noreferrer">

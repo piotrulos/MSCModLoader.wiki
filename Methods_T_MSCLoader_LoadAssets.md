@@ -16,10 +16,10 @@
 <td>Loads assetbundle from Assets folder</td></tr>
 <tr>
 <td><a href="M_MSCLoader_LoadAssets_LoadOBJ">LoadOBJ</a></td>
-<td>Load (*.obj) file from mod assets folder and return as GameObject<br /><strong>Obsolete.</strong></td></tr>
+<td>Load (*.obj) file from mod assets folder and return as GameObject<br /><strong>Obsolete</strong> </td></tr>
 <tr>
 <td><a href="M_MSCLoader_LoadAssets_LoadOBJMesh">LoadOBJMesh</a></td>
-<td>Load (*.obj) file from mod assets folder and return as Mesh<br /><strong>Obsolete.</strong></td></tr>
+<td>Load (*.obj) file from mod assets folder and return as Mesh<br /><strong>Obsolete</strong> </td></tr>
 <tr>
 <td><a href="M_MSCLoader_LoadAssets_LoadTexture">LoadTexture</a></td>
 <td>Load texture (*.dds, *.jpg, *.png, *.tga) from mod assets folder</td></tr>

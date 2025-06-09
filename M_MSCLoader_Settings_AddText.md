@@ -1,4 +1,4 @@
-# AddText Method
+# AddText(String, Boolean) Method
 
 
 Add just a text
@@ -7,7 +7,7 @@ Add just a text
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
@@ -37,4 +37,5 @@ SettingsText
 
 #### Reference
 <a href="T_MSCLoader_Settings">Settings Class</a>  
+<a href="Overload_MSCLoader_Settings_AddText">AddText Overload</a>  
 <a href="N_MSCLoader">MSCLoader Namespace</a>  

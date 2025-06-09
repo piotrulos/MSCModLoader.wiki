@@ -1,16 +1,20 @@
 # Get Method
+<blockquote><strong>Stop using undocumented crap</strong></blockquote>
 
 
-Return all keybinds for mod.
+
+
+Undocumented crap don't use
 
 
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
+[ObsoleteAttribute("Stop using undocumented crap", true)]
 public static List<<a href="T_MSCLoader_Keybind">Keybind</a>> Get(
 	<a href="T_MSCLoader_Mod">Mod</a> mod
 )
@@ -25,11 +29,11 @@ View Source</a>
 
 
 #### Parameters
-<dl><dt>  <a href="T_MSCLoader_Mod">Mod</a></dt><dd>The mod to get the Keybinds for.</dd></dl>
+<dl><dt>  <a href="T_MSCLoader_Mod">Mod</a></dt><dd>\[Missing &lt;param name="mod"/&gt; documentation for "M:MSCLoader.Keybind.Get(MSCLoader.Mod)"\]</dd></dl>
 
 #### Return Value
 List(<a href="T_MSCLoader_Keybind">Keybind</a>)  
-List of Keybinds for the mod.
+\[Missing &lt;returns&gt; documentation for "M:MSCLoader.Keybind.Get(MSCLoader.Mod)"\]
 
 ## See Also
 

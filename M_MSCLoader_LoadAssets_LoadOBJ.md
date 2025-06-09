@@ -1,5 +1,5 @@
 # LoadOBJ Method
-<blockquote><strong>Note: This API is now obsolete.</strong></blockquote>
+<blockquote><strong>LoadOBJ is deprecated, please use AssetBundles instead.</strong></blockquote>
 
 
 
@@ -10,7 +10,7 @@ Load (*.obj) file from mod assets folder and return as GameObject
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#

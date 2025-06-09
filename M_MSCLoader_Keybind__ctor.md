@@ -1,4 +1,7 @@
 # Keybind(String, String, KeyCode) Constructor
+<blockquote><strong>Please switch to new settings format</strong></blockquote>
+
+
 
 
 Constructor for Keybind without modifier
@@ -7,10 +10,11 @@ Constructor for Keybind without modifier
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
+[ObsoleteAttribute("Please switch to new settings format", true)]
 public Keybind(
 	string id,
 	string name,

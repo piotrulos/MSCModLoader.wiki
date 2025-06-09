@@ -7,7 +7,7 @@ PlayMaker extensions for Unity API
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
@@ -92,7 +92,7 @@ View Source</a>
 <td>Add FsmVector3 variable to PlayMakerFSM</td></tr>
 <tr>
 <td><a href="M_MSCLoader_PlayMakerExtensions_FsmInject_1">FsmInject(GameObject, String, Action)</a></td>
-<td>FSM Inject as extension (same as old FsmHook.FsmInject)<br /><strong>Obsolete.</strong></td></tr>
+<td>FSM Inject as extension (same as old FsmHook.FsmInject)<br /><strong>Obsolete</strong> </td></tr>
 <tr>
 <td><a href="M_MSCLoader_PlayMakerExtensions_FsmInject">FsmInject(PlayMakerFSM, String, Action, Boolean, Int32, Boolean)</a></td>
 <td>Insert custom Action to the Playmaker</td></tr>

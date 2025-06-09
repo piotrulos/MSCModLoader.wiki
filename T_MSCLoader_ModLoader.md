@@ -7,7 +7,7 @@ This is main Mod Loader class.
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
@@ -48,16 +48,22 @@ View Source</a>
 <td>Get Current Game Scene</td></tr>
 <tr>
 <td><a href="M_MSCLoader_ModLoader_GetMod">GetMod</a></td>
-<td>Get Mod class of modID<br /><strong>Obsolete.</strong></td></tr>
+<td>Get Mod class of modID<br /><strong>Obsolete</strong> </td></tr>
 <tr>
 <td><a href="M_MSCLoader_ModLoader_GetModAssetsFolder">GetModAssetsFolder</a></td>
 <td>Mod assets folder, use this if you want load custom content.</td></tr>
 <tr>
 <td><a href="M_MSCLoader_ModLoader_GetModConfigFolder">GetModConfigFolder</a></td>
-<td>[Obsolete] Change to GetModSettingsFolder()<br /><strong>Obsolete.</strong></td></tr>
+<td>[Obsolete] Change to GetModSettingsFolder()<br /><strong>Obsolete</strong> </td></tr>
 <tr>
 <td><a href="M_MSCLoader_ModLoader_GetModSettingsFolder">GetModSettingsFolder</a></td>
 <td>Mod settings folder, use this if you want save something.</td></tr>
+<tr>
+<td><a href="M_MSCLoader_ModLoader_GetModVersionByID">GetModVersionByID</a></td>
+<td>Get version of mod by modID (returns 0.0.0.0 if not found)</td></tr>
+<tr>
+<td><a href="M_MSCLoader_ModLoader_GetReferenceVersionByID">GetReferenceVersionByID</a></td>
+<td>Get version of reference by AssemblyID (returns 0.0.0.0 if not found)</td></tr>
 <tr>
 <td><a href="M_MSCLoader_ModLoader_IsModPresent">IsModPresent(String)</a></td>
 <td>Check if other ModID is present and enabled</td></tr>

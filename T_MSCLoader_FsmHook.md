@@ -1,5 +1,5 @@
 # FsmHook Class
-<blockquote><strong>Note: This API is now obsolete.</strong></blockquote>
+<blockquote><strong>Obsolete</strong></blockquote>
 
 
 
@@ -10,7 +10,7 @@ Playmaker hook inject method.
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
@@ -33,7 +33,7 @@ View Source</a>
 <table>
 <tr>
 <td><a href="M_MSCLoader_FsmHook_FsmInject">FsmInject</a></td>
-<td>Hook to playmaker state<br /><strong>Obsolete.</strong></td></tr>
+<td>Hook to playmaker state<br /><strong>Obsolete</strong> </td></tr>
 </table>
 
 ## See Also

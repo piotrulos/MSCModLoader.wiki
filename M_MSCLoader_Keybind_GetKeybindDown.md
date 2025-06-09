@@ -1,4 +1,7 @@
 # GetKeybindDown Method
+<blockquote><strong>Please switch to SettingsKeybind variable</strong></blockquote>
+
+
 
 
 Check if the keybind was just pressed once. (Same behaviour as GetKeyDown)
@@ -7,10 +10,11 @@ Check if the keybind was just pressed once. (Same behaviour as GetKeyDown)
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
+[ObsoleteAttribute("Please switch to SettingsKeybind variable", true)]
 public bool GetKeybindDown()
 ```
 

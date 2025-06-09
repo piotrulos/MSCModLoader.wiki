@@ -7,7 +7,7 @@ Predefined button icons
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
@@ -99,9 +99,17 @@ public enum ButtonIcon
 <td>18</td>
 <td>"Edit" icon</td></tr>
 <tr>
+<td>PayPal</td>
+<td>19</td>
+<td>"PayPal" icon</td></tr>
+<tr>
 <td>None</td>
 <td>-2</td>
 <td>No icon</td></tr>
+<tr>
+<td>KoFi</td>
+<td>20</td>
+<td>"Ko-fi" icon</td></tr>
 </table>
 
 ## See Also

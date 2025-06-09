@@ -1,4 +1,7 @@
 # GetKeybindUp Method
+<blockquote><strong>Please switch to SettingsKeybind variable</strong></blockquote>
+
+
 
 
 Check if the keybind was just released. (Same behaviour as GetKeyUp)
@@ -7,10 +10,11 @@ Check if the keybind was just released. (Same behaviour as GetKeyUp)
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
+[ObsoleteAttribute("Please switch to SettingsKeybind variable", true)]
 public bool GetKeybindUp()
 ```
 

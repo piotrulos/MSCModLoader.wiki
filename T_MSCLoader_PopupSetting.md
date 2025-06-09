@@ -7,7 +7,7 @@ Popup Setting Window
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
@@ -37,7 +37,10 @@ public class PopupSetting
 <td><a href="M_MSCLoader_PopupSetting_AddSlider_1">AddSlider(String, String, Single, Single, Single, Int32, Action, Boolean)</a></td>
 <td>Add Slider to popup menu (float value returns on confirm)</td></tr>
 <tr>
-<td><a href="M_MSCLoader_PopupSetting_AddText">AddText</a></td>
+<td><a href="M_MSCLoader_PopupSetting_AddText">AddText(String, Boolean)</a></td>
+<td>Add just a text (doesn't return anything on confirm)</td></tr>
+<tr>
+<td><a href="M_MSCLoader_PopupSetting_AddText_1">AddText(String, TextAlignment, Boolean)</a></td>
 <td>Add just a text (doesn't return anything on confirm)</td></tr>
 <tr>
 <td><a href="M_MSCLoader_PopupSetting_AddTextBox">AddTextBox(String, String, String, String, Boolean)</a></td>
@@ -48,6 +51,12 @@ public class PopupSetting
 <tr>
 <td><a href="M_MSCLoader_PopupSetting_ClosePopup">ClosePopup</a></td>
 <td>Close popup manually if you used dontCloseOnConfirm</td></tr>
+<tr>
+<td><a href="M_MSCLoader_PopupSetting_CreateGroup">CreateGroup</a></td>
+<td>Create Settings Group, you can group settings to easily toggle visibility of multiple elements or create horizontal layout group.</td></tr>
+<tr>
+<td><a href="M_MSCLoader_PopupSetting_EndGroup">EndGroup</a></td>
+<td>End and close previously created group</td></tr>
 <tr>
 <td><a href="M_MSCLoader_PopupSetting_ShowPopup">ShowPopup</a></td>
 <td>Show popup window</td></tr>

@@ -7,7 +7,7 @@ Add simple settings for mods.
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
@@ -88,7 +88,10 @@ View Source</a>
 <td><a href="M_MSCLoader_Settings_AddSlider_1">AddSlider(String, String, Single, Single, Single, Action, Int32, Boolean)</a></td>
 <td>Add Slider to settings menu</td></tr>
 <tr>
-<td><a href="M_MSCLoader_Settings_AddText">AddText</a></td>
+<td><a href="M_MSCLoader_Settings_AddText">AddText(String, Boolean)</a></td>
+<td>Add just a text</td></tr>
+<tr>
+<td><a href="M_MSCLoader_Settings_AddText_1">AddText(String, TextAlignment, Boolean)</a></td>
 <td>Add just a text</td></tr>
 <tr>
 <td><a href="M_MSCLoader_Settings_AddTextBox">AddTextBox(String, String, String, String, Boolean)</a></td>
@@ -97,8 +100,14 @@ View Source</a>
 <td><a href="M_MSCLoader_Settings_AddTextBox_1">AddTextBox(String, String, String, String, ContentType, Boolean)</a></td>
 <td>Add TextBox where user can type any text</td></tr>
 <tr>
+<td><a href="M_MSCLoader_Settings_CreateGroup">CreateGroup</a></td>
+<td>Create Settings Group, you can group settings to easily toggle visibility of multiple elements or create horizontal layout group.</td></tr>
+<tr>
+<td><a href="M_MSCLoader_Settings_EndGroup">EndGroup</a></td>
+<td>End and close previously created group</td></tr>
+<tr>
 <td><a href="M_MSCLoader_Settings_Get">Get</a></td>
-<td>Undocumented crap don't use<br /><strong>Obsolete.</strong></td></tr>
+<td>Undocumented crap don't use<br /><strong>Obsolete</strong> </td></tr>
 <tr>
 <td><a href="M_MSCLoader_Settings_HideResetAllButton">HideResetAllButton</a></td>
 <td>Hides "reset all settings to default" button.</td></tr>

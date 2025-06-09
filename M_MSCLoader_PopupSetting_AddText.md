@@ -1,4 +1,4 @@
-# AddText Method
+# AddText(String, Boolean) Method
 
 
 Add just a text (doesn't return anything on confirm)
@@ -7,7 +7,7 @@ Add just a text (doesn't return anything on confirm)
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
@@ -31,4 +31,5 @@ SettingsText
 
 #### Reference
 <a href="T_MSCLoader_PopupSetting">PopupSetting Class</a>  
+<a href="Overload_MSCLoader_PopupSetting_AddText">AddText Overload</a>  
 <a href="N_MSCLoader">MSCLoader Namespace</a>  

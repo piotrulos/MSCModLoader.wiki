@@ -1,5 +1,5 @@
 # SettingsDynamicText Class
-<blockquote><strong>Note: This API is now obsolete.</strong></blockquote>
+<blockquote><strong>Moved to =&gt; SettingsText</strong></blockquote>
 
 
 
@@ -10,7 +10,7 @@ Settings Dynamic Text
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#

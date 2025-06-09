@@ -19,7 +19,7 @@
 <td>Create Popup Setting Window</td></tr>
 <tr>
 <td><a href="M_MSCLoader_ModUI_GetCanvas">GetCanvas</a></td>
-<td>Get UI canvas<br /><strong>Obsolete.</strong></td></tr>
+<td>Get UI canvas<br /><strong>Obsolete</strong> </td></tr>
 <tr>
 <td><a href="M_MSCLoader_ModUI_ParsePopupResponse__1">ParsePopupResponse(T)</a></td>
 <td>Parse popup response by deserializing it.</td></tr>

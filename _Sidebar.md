@@ -23,12 +23,14 @@
 * [[MSCLoader API]]
 
 ## MSCLoader API examples
-* [[Mod class structure]]
-* [[Create Mod Settings]]
-* [[LoadAssets methods]]
-* [[Unified SaveLoad methods]]
+* [[Mod class structure]]   
+* [[Create Mod Settings]]   
+* [[Create Keybinding in Settings]]   
+* [[LoadAssets methods]]   
+* [[Unified SaveLoad methods]]   
 
-### New API Features (as of version 1.3)
-* [[Toggle visibility for settings elements]]
-* [[Popup settings window]]
-* [[Unified Raycast]]
+### New API Features (as of version 1.3) 
+* [[Toggle visibility for settings elements]]  
+* [[Text alignment and layout groups for settings]]        
+* [[Popup settings window]]    
+* [[Unified Raycast]]   

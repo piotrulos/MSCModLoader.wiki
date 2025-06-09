@@ -1,0 +1,26 @@
+# SettingsGroupLayout Class
+
+
+Settings Horizontal/Vertical Group
+
+
+
+## Definition
+**Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
+
+**C#**
+``` C#
+public class SettingsGroupLayout : <a href="T_MSCLoader_ModSetting">ModSetting</a>
+```
+
+<table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModSetting">ModSetting</a>  →  SettingsGroupLayout</td></tr>
+</table>
+
+
+
+## See Also
+
+
+#### Reference
+<a href="N_MSCLoader">MSCLoader Namespace</a>  

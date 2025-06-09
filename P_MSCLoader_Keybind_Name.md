@@ -1,4 +1,7 @@
 # Name Property
+<blockquote><strong>Please switch to new settings format</strong></blockquote>
+
+
 
 
 The name that will be displayed in settings
@@ -7,10 +10,11 @@ The name that will be displayed in settings
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
+[ObsoleteAttribute("Please switch to new settings format", true)]
 public string Name { get; set; }
 ```
 

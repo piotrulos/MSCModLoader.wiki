@@ -1,4 +1,7 @@
 # Mod Property
+<blockquote><strong>Please switch to new settings format</strong></blockquote>
+
+
 
 
 The Mod this Keybind belongs to (This is set when using Keybind.Add).
@@ -7,10 +10,11 @@ The Mod this Keybind belongs to (This is set when using Keybind.Add).
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
+[ObsoleteAttribute("Please switch to new settings format", true)]
 public <a href="T_MSCLoader_Mod">Mod</a> Mod { get; set; }
 ```
 

@@ -1,4 +1,7 @@
 # Add(Mod, String, String, KeyCode, KeyCode) Method
+<blockquote><strong>Remove 'this ,' parameter to switch to new format</strong></blockquote>
+
+
 
 
 Add a keybind.
@@ -7,10 +10,12 @@ Add a keybind.
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.1.346
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
 
 **C#**
 ``` C#
+[ObsoleteAttribute("Remove 'this ,' parameter to switch to new format", 
+	true)]
 public static <a href="T_MSCLoader_Keybind">Keybind</a> Add(
 	<a href="T_MSCLoader_Mod">Mod</a> mod,
 	string id,
