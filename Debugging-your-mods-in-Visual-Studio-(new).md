@@ -4,12 +4,14 @@
 
 # Prepare for debugging
 To start you need to have installed **MSCLoader** first, installed visual studio with unity debugger (if you install using tutorial on this wiki, you mostly have this, check if you have `Debug > Attach unity debugger` option in VS menu)   
-* Make sure you are on **Doorstop 4.4.0** if not fully update MSCLoader using MSCLInstaller.    
+* Make sure you are on **Doorstop 4.4.0** if not fully update MSCLoader using MSCLInstaller. (Below method will just crash game on older version of doorstop)    
 You can check version at the bottom of MSCLoader settings     
   <img width="419" height="140" alt="doorstop ver" src="https://github.com/user-attachments/assets/652ee456-aa3e-4aa7-9454-9487ea8b6e1b" />
 * Open **MSCLInstaller** and on selection screen click "**Show Advanced Options**". Click "Copy debug files" to copy debug symbols converter script to Mods folder. (if you have old debug files it will say first to disable old debug)        
   <img width="263" height="107" alt="debug" src="https://github.com/user-attachments/assets/79aac402-97e1-444e-8ea2-01030d308847" />     
-* To enable debugging just launch game with this launch parameters `--doorstop-mono-debug-enabled true --doorstop-mono-debug-address 127.0.0.1:56000` or click here to launch it from browser or create shortcut with this steam url `steam://run/516750//--doorstop-mono-debug-enabled true --doorstop-mono-debug-address 127.0.0.1:56000`
+* To enable debugging just launch game with this launch parameters `--doorstop-mono-debug-enabled true --doorstop-mono-debug-address 127.0.0.1:56000` or click here to launch it from browser or create shortcut with this steam url     
+`steam://run/516750//--doorstop-mono-debug-enabled true --doorstop-mono-debug-address 127.0.0.1:56000`       
+  <img width="376" height="63" alt="en" src="https://github.com/user-attachments/assets/397c2c53-dbdf-416e-ac07-aa8aab960c0a" />    
 
 # Debugging with breakpoints
 * Set your project to `Debug` (remember to use `Release` when you ready to publish your mod)  
