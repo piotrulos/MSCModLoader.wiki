@@ -1,3 +1,6 @@
+> [!IMPORTANT] 
+> This method is oudated, check current one > [[Debugging your mods in Visual Studio]]
+
 # Prepare for debugging
 To start you need installed **MSCLoader**, installed visual studio with unity debugger (if you install using tutorial on this wiki, you mostly have this, check if you have `Debug > Attach unity debugger` option in VS menu)   
 * First you need to enable debugging in MSCLInstaller. Open **MSCLInstaller** and on selection screen click "**Show Advanced Options**".   
