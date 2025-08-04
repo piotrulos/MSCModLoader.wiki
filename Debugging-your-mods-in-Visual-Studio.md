@@ -1,5 +1,5 @@
 > [!IMPORTANT] 
-> Below debug method works on version **1.3.4 build 360** and **Doorstop 4.4.0** or newer    
+> Below debug method works on version **1.3.4 build 360** and **Doorstop 4.4.0** (or newer)    
 > Old version is here > [[Debugging your mods in Visual Studio (old)]]
 
 # Prepare for debugging
