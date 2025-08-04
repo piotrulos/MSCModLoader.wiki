@@ -31,7 +31,7 @@ copy "$(TargetPath)" "D:\Steam\steamapps\common\My Summer Car\Mods" /y
 * You can automate this process further by using "Start browser with URL"
     * Go to "Project > YourMod Properties..." (last option) then go to "Debug" under "Start Action" (at the top) go to      "Start browser with URL" and paste this:
 ```
-steam://rungameid/516750
+steam://run/516750//--doorstop-mono-debug-enabled true --doorstop-mono-debug-address 127.0.0.1:56000
 ```
 * This will run the game after building and coping files to Mods directory.
 * Now set some breakpoints run MSC and in VS go to `Debug > Attach Unity Debugger`
