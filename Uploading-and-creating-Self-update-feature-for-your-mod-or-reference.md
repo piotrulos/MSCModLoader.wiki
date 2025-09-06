@@ -1,3 +1,6 @@
+> [!IMPORTANT] 
+> Due to API changes **MSCLoader 1.3+** is now required to execute below commands.
+
 Starting in **MSCLoader 1.1** you can add more info for your mods, like: custom icons, descriptions, download links, mod conflicts, required mods, etc.   
 This feature doesn't need any code changes, so everyone will benefit this feature as soon as you publish it.   
 
