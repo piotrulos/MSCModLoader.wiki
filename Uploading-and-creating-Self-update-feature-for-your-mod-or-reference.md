@@ -10,7 +10,7 @@ Starting in **MSCLoader 1.2.2** you can create self-update file of your mod or r
 Make sure you running **MSCLoader 1.3** or later, open console in main menu by pressing `~` key by default, and type this command:   
 * First you need to auth yourself through steam, go to [This website](http://my-summer-car.ovh/manage/) and login via steam   
 * Copy into mscloader console specified command listed on that webiste.
-(On above website you can also manage your current mods info (like icons, descriptions, current files etc.) and references    
+(On above website you can also manage your current mods info (**like icons, descriptions, current files etc.**) and references    
 
 To register your mod into database type:   
 * `metadata create YourModID` (replace YourModID with correct modID)   
