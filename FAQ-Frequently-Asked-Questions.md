@@ -3,6 +3,9 @@
 **Q: What is default keybinds for console?**  
 A: For console it's standard console key `~`, it can be changed in main settings tab.
 
+**Q: VirusTotal shows Trojan.Malware.300983.susgen**
+A: It's very common false positive by no-name MaxSecure antivirus. You can read more by googling **Trojan.Malware.300983.susgen false positive**
+
 **Q: MSCLInstaller crashes, can't find file, shows error Help!**  
 A: **Make sure you unpacked all included files**.  
 
