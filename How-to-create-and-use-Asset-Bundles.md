@@ -9,7 +9,7 @@ Best way to start with unity is official documentation ([click here for version 
 * Download `MSC_AssetBundle_Template.unitypackage` file from [Releases](https://github.com/piotrulos/MSCModLoader/releases)  
 
 # Let's start
-* Install unity 5.0.0
+* Install unity 5.0.0f4 (Other newer versions will NOT work)
 * Create new Project
 * Double-click `MSC_AssetBundle_Template.unitypackage` and import it to your project
 * Create some prefab (with everything you need, complex objects, animations, etc.)  
