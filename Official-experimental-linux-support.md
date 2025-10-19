@@ -1,3 +1,8 @@
+> [!IMPORTANT] 
+> Some people report that this is broken by steam update or some linux changes
+> Everything depends on distro or environment you use if it will work or not
+
+
 Here is a guide how to install **experimental** native linux support for My Summer Car and MSCLoader.      
 
 **KEEP IN MIND THIS IS EXPERIMENTAL**
