@@ -1,5 +1,5 @@
 > [!IMPORTANT] 
-> Some people report that this is broken by steam update or some linux changes
+> Some people report that this was broken by steam update or some linux changes
 > Everything depends on distro or environment you use if it will work or not
 
 
