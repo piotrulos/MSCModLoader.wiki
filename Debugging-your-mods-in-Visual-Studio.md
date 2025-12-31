@@ -13,6 +13,9 @@ You can check version at the bottom of MSCLoader settings
 `steam://run/516750//--doorstop-mono-debug-enabled true --doorstop-mono-debug-address 127.0.0.1:56000`       
   <img width="376" height="63" alt="en" src="https://github.com/user-attachments/assets/397c2c53-dbdf-416e-ac07-aa8aab960c0a" />    
 
+> [!IMPORTANT] 
+> Keeping debugging enabled with `--doorstop-mono-debug-enabled true` impacts game performance (sometimes up to 20fps) keep it enabled only when you need it (best way is to use shortcut with steam url to enable only when needed)
+
 # Debugging with breakpoints
 * Set your project to `Debug` (remember to use `Release` when you ready to publish your mod)  
 ![Debug](https://user-images.githubusercontent.com/4009096/76169484-fbff3e00-6178-11ea-8305-7788b61b06b5.png)
