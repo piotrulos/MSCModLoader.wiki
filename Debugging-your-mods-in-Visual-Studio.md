@@ -49,4 +49,4 @@ steam://run/516750//--doorstop-mono-debug-enabled true --doorstop-mono-debug-add
 * Now you can view variables and other values in real-time. To unfreeze game click continue in visual studio until you left all your breakpoints.
 
 > [!IMPORTANT] 
-> Some newer versions of VS2022 have a bug when value variables are not displayed, it's bug with visual studio, either downgrade or wait for microsoft to fix it.
+> Some newer versions of VS2022 have a bug when value variables are not displayed, it's bug with visual studio, either downgrade (I think to version lower than 17.10) or wait for microsoft to fix it.
