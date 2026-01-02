@@ -19,6 +19,9 @@ Welcome to the MSCLoader wiki!
 ## MSC Specific Stuff
 * [[All Playmaker Global Variables and Events]]
 
+## MWC Specific Stuff
+* [[(MWC) All Playmaker Global Variables and Events]]
+
 # MSCLoader API
 Raw MSCLoader API structure (as of version 1.3.3.356)
 * [[MSCLoader API]]
