@@ -9,7 +9,8 @@ public class MyMod1 : Mod
     public override string Author => "someone"; //Your Username
     public override string Version => "1.0"; //Version
     public override string Description => "This is test mod..."; //Short description of your mod
-
+    public override Game SupportedGames => Game.MySummerCar; //Supported Games
+    
     public override void ModSetup()
     {
         SetupFunction(Setup.OnLoad, Mod_OnLoad);
