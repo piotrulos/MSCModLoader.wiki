@@ -6,6 +6,12 @@ A: For console it's standard console key `~`, it can be changed in main settings
 **Q: VirusTotal shows Trojan.Malware.300983.susgen**       
 A: It's very common false positive by no-name MaxSecure antivirus (that flags even txt files as "trojan"). You can read more by googling **Trojan.Malware.300983.susgen false positive** like  [﻿here](https://tinyurl.com/5cuz5482) for example          
 
+**Q: Does MWC version support old MSC mods?**    
+A: No. There is really low chance that old MSC mods work on MWC, you can disable compatibility check, but there is no magic.     
+
+**Q: Does MWC version support BepInEx, MelonLoader, whatever else?**    
+A: No. 
+
 **Q: MSCLInstaller crashes, can't find file, shows error Help!**  
 A: **Make sure you unpacked all included files**.  
 
