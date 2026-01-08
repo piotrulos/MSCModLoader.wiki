@@ -10,7 +10,9 @@ You can check version at the bottom of MSCLoader settings
 * Open **MSCLInstaller** and on selection screen click "**Show Advanced Options**". Click "Copy debug files" to copy debug symbols converter script to Mods folder. (if you have old debug files it will say first to disable old debug)        
   <img width="263" height="107" alt="debug" src="https://github.com/user-attachments/assets/79aac402-97e1-444e-8ea2-01030d308847" />     
 * To enable debugging just launch game with this launch parameters `--doorstop-mono-debug-enabled true --doorstop-mono-debug-address 127.0.0.1:56000` or click here to launch it from browser or create shortcut with this steam url     
-`steam://run/516750//--doorstop-mono-debug-enabled true --doorstop-mono-debug-address 127.0.0.1:56000`       
+`steam://run/516750//--doorstop-mono-debug-enabled true --doorstop-mono-debug-address 127.0.0.1:56000`   
+(or for MWC)    
+`steam://run/4164420//--doorstop-mono-debug-enabled true --doorstop-mono-debug-address 127.0.0.1:56000`    
   <img width="376" height="63" alt="en" src="https://github.com/user-attachments/assets/397c2c53-dbdf-416e-ac07-aa8aab960c0a" />    
 
 > [!IMPORTANT] 
@@ -40,6 +42,9 @@ copy "$(TargetPath)" "D:\Steam\steamapps\common\My Summer Car\Mods" /y
 ```
 steam://run/516750//--doorstop-mono-debug-enabled true --doorstop-mono-debug-address 127.0.0.1:56000
 ```
+(or for MWC)    
+`steam://run/4164420//--doorstop-mono-debug-enabled true --doorstop-mono-debug-address 127.0.0.1:56000`    
+
 * This will run the game after building and coping files to Mods directory.
 * Now set some breakpoints run MSC and in VS go to `Debug > Attach Unity Debugger`
 * In new window click `Input IP` and type IP `127.0.0.1:56000` (auto-filled IP should also work) and press OK  
