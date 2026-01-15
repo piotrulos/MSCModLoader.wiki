@@ -1,4 +1,7 @@
 # GetCurrentScene Method
+<blockquote><strong>Use CurrentScene instead</strong></blockquote>
+
+
 
 
 Get Current Game Scene
@@ -7,10 +10,11 @@ Get Current Game Scene
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
 
 **C#**
 ``` C#
+[ObsoleteAttribute("Use CurrentScene instead", true)]
 public static <a href="T_MSCLoader_CurrentScene">CurrentScene</a> GetCurrentScene()
 ```
 

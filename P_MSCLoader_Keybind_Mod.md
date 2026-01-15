@@ -10,7 +10,7 @@ The Mod this Keybind belongs to (This is set when using Keybind.Add).
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
 
 **C#**
 ``` C#

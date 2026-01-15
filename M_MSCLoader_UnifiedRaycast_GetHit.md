@@ -1,13 +1,13 @@
 # GetHit Method
 
 
-Returns true if provided collider is hit as first element
+Returns true if provided collider is hit as first element on all layers
 
 
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
 
 **C#**
 ``` C#

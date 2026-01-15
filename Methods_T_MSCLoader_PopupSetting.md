@@ -27,6 +27,9 @@
 <td><a href="M_MSCLoader_PopupSetting_AddText_1">AddText(String, TextAlignment, Boolean)</a></td>
 <td>Add just a text (doesn't return anything on confirm)</td></tr>
 <tr>
+<td><a href="M_MSCLoader_PopupSetting_AddTextArea">AddTextArea</a></td>
+<td>Add Text Area where user can type any multiline text (string value returns on confirm)</td></tr>
+<tr>
 <td><a href="M_MSCLoader_PopupSetting_AddTextBox">AddTextBox(String, String, String, String, Boolean)</a></td>
 <td>Add TextBox where user can type any text (string value returns on confirm)</td></tr>
 <tr>

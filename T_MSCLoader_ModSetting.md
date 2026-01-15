@@ -7,7 +7,7 @@ Mod Setting base class
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
 
 **C#**
 ``` C#
@@ -21,7 +21,7 @@ public class ModSetting
 View Source</a>
 
 <table><tr><td><strong>Inheritance</strong></td><td>Object  →  ModSetting</td></tr>
-<tr><td><strong>Derived</strong></td><td><a href="T_MSCLoader_SettingsButton">MSCLoader.SettingsButton</a><br /><a href="T_MSCLoader_SettingsCheckBox">MSCLoader.SettingsCheckBox</a><br /><a href="T_MSCLoader_SettingsCheckBoxGroup">MSCLoader.SettingsCheckBoxGroup</a><br /><a href="T_MSCLoader_SettingsColorPicker">MSCLoader.SettingsColorPicker</a><br /><a href="T_MSCLoader_SettingsDropDownList">MSCLoader.SettingsDropDownList</a><br /><a href="T_MSCLoader_SettingsGroupLayout">MSCLoader.SettingsGroupLayout</a><br /><a href="T_MSCLoader_SettingsHeader">MSCLoader.SettingsHeader</a><br /><a href="T_MSCLoader_SettingsResetButton">MSCLoader.SettingsResetButton</a><br /><a href="T_MSCLoader_SettingsSlider">MSCLoader.SettingsSlider</a><br /><a href="T_MSCLoader_SettingsSliderInt">MSCLoader.SettingsSliderInt</a><br /><a href="T_MSCLoader_SettingsText">MSCLoader.SettingsText</a><br /><a href="T_MSCLoader_SettingsTextBox">MSCLoader.SettingsTextBox</a></td></tr>
+<tr><td><strong>Derived</strong></td><td><a href="T_MSCLoader_SettingsButton">MSCLoader.SettingsButton</a><br /><a href="T_MSCLoader_SettingsCheckBox">MSCLoader.SettingsCheckBox</a><br /><a href="T_MSCLoader_SettingsCheckBoxGroup">MSCLoader.SettingsCheckBoxGroup</a><br /><a href="T_MSCLoader_SettingsColorPicker">MSCLoader.SettingsColorPicker</a><br /><a href="T_MSCLoader_SettingsDropDownList">MSCLoader.SettingsDropDownList</a><br /><a href="T_MSCLoader_SettingsGroupLayout">MSCLoader.SettingsGroupLayout</a><br /><a href="T_MSCLoader_SettingsHeader">MSCLoader.SettingsHeader</a><br /><a href="T_MSCLoader_SettingsResetButton">MSCLoader.SettingsResetButton</a><br /><a href="T_MSCLoader_SettingsSlider">MSCLoader.SettingsSlider</a><br /><a href="T_MSCLoader_SettingsSliderInt">MSCLoader.SettingsSliderInt</a><br /><a href="T_MSCLoader_SettingsText">MSCLoader.SettingsText</a><br /><a href="T_MSCLoader_SettingsTextArea">MSCLoader.SettingsTextArea</a><br /><a href="T_MSCLoader_SettingsTextBox">MSCLoader.SettingsTextBox</a></td></tr>
 </table>
 
 

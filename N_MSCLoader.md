@@ -122,6 +122,9 @@
 <td><a href="T_MSCLoader_SettingsText">SettingsText</a></td>
 <td>Settings Text</td></tr>
 <tr>
+<td><a href="T_MSCLoader_SettingsTextArea">SettingsTextArea</a></td>
+<td>Settings TextArea</td></tr>
+<tr>
 <td><a href="T_MSCLoader_SettingsTextBox">SettingsTextBox</a></td>
 <td>Settings TextBox</td></tr>
 <tr>
@@ -134,6 +137,9 @@
 <tr>
 <td><a href="T_MSCLoader_CurrentScene">CurrentScene</a></td>
 <td>List of possible scenes</td></tr>
+<tr>
+<td><a href="T_MSCLoader_Game">Game</a></td>
+<td>List of supported games</td></tr>
 <tr>
 <td><a href="T_MSCLoader_Mod_Setup">Mod.Setup</a></td>
 <td>Type of Function to setup</td></tr>

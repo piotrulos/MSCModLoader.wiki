@@ -7,7 +7,7 @@ Mod assets folder, use this if you want load custom content.
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
 
 **C#**
 ``` C#

@@ -7,7 +7,7 @@ This is main Mod Loader class.
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.3.3.356
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
 
 **C#**
 ``` C#
@@ -45,7 +45,7 @@ View Source</a>
 <td>Check if steam is present</td></tr>
 <tr>
 <td><a href="M_MSCLoader_ModLoader_GetCurrentScene">GetCurrentScene</a></td>
-<td>Get Current Game Scene</td></tr>
+<td>Get Current Game Scene<br /><strong>Obsolete</strong> </td></tr>
 <tr>
 <td><a href="M_MSCLoader_ModLoader_GetMod">GetMod</a></td>
 <td>Get Mod class of modID<br /><strong>Obsolete</strong> </td></tr>
