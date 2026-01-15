@@ -19,6 +19,9 @@
 ## MSC Specific Stuff
 * [[All Playmaker Global Variables and Events]]
 
+## MWC Specific Stuff        
+* [[(MWC) All Playmaker Global Variables and Events]]      
+
 # MSCLoader API
 * [[MSCLoader API]]
 
