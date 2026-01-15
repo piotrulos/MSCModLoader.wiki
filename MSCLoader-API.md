@@ -1,7 +1,7 @@
 # MSCLoader Namespace
- 
 
-
+> [!IMPORTANT] 
+> My Winter Car version is stripped from all legacy code that was marked as "obsolete" as of MSCLoader version 1.3.6 for better performance. (This change doesn't affect My Summer Car version)
 
 
 ## Classes
