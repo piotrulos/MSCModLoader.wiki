@@ -55,7 +55,7 @@ View Source</a>
 <table>
 <tr>
 <td><a href="M_MSCLoader_Mod_ModSetup">ModSetup</a></td>
-<td>Setup your mod.</td></tr>
+<td>Setup your mod. IMPORTANT! Only SetupFunction() is allowed here</td></tr>
 <tr>
 <td><a href="M_MSCLoader_Mod_SetupFunction">SetupFunction</a></td>
 <td>Setup selected function for your mod</td></tr>
