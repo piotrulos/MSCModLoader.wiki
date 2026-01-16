@@ -34,8 +34,8 @@ Example above setups `OnLoad` with custon name `Mod_OnLoad()`
 
 # MSCLoader before 1.2 update
 
-> [!IMPORTANT] 
-> This format is obsolete and do not use it in new mods (it's only there for legacy purpose, if you want to know how to upgrade from old format)
+> [!WARNING]
+> This format is **obsolete ** and do not use it in new mods (it's only there for legacy purpose, if you want to know how to upgrade from old format)
 
 Before 1.2 update all fuctions was overrides (do not use in versions 1.2+)
 ```csharp
