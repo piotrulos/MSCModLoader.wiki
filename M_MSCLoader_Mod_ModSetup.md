@@ -1,7 +1,7 @@
 # ModSetup Method
 
 
-Setup your mod.
+Setup your mod. IMPORTANT! Only SetupFunction() is allowed here
 
 
 
