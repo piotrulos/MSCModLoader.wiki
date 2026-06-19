@@ -132,7 +132,7 @@
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SettingsCheckBox">SettingsCheckBox</a></td>
 <td>Settings checkbox</td></tr>
-<td>[Settings Checkbox](Create-Mod-Settings#settingscheckbox)</td>
+<td>[[Settings Checkbox|Create-Mod-Settings#settingscheckbox]]</td>
 <tr>
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SettingsCheckBoxGroup">SettingsCheckBoxGroup</a></td>
@@ -142,7 +142,7 @@
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SettingsColorPicker">SettingsColorPicker</a></td>
 <td>Settings Color Picker</td></tr>
-<td>[Settings ColorPicker](Create-Mod-Settings#settingscolorpicker)</td>
+<td>[[Settings ColorPicker|Create-Mod-Settings#settingscolorpicker]]</td>
 <tr>
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SettingsDropDownList">SettingsDropDownList</a></td>
@@ -152,7 +152,7 @@
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SettingsGroupLayout">SettingsGroupLayout</a></td>
 <td>Settings Horizontal/Vertical Group</td></tr>
-<td>[Settings DropDownList](Create-Mod-Settings#settingsdropdownlist) </td>
+<td>[[Settings DropDownList|Create-Mod-Settings#settingsdropdownlist]] </td>
 <tr>
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SettingsHeader">SettingsHeader</a></td>
@@ -172,12 +172,12 @@
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SettingsSlider">SettingsSlider</a></td>
 <td>Settings Slider</td></tr>
-<td>[Settings Slider](Create-Mod-Settings#settingsslider-and-settingssliderint)</td>
+<td>[[Settings Slider|Create-Mod-Settings#settingsslider-and-settingssliderint]]</td>
 <tr>
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SettingsSliderInt">SettingsSliderInt</a></td>
 <td>Integer version of Settings Slider</td></tr>
-<td>[Settings Slider Int](Create-Mod-Settings#settingsslider-and-settingssliderint)</td>
+<td>[[Settings Slider Int|Create-Mod-Settings#settingsslider-and-settingssliderint]]</td>
 <tr>
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SettingsText">SettingsText</a></td>
@@ -192,7 +192,7 @@
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SettingsTextBox">SettingsTextBox</a></td>
 <td>Settings TextBox</td></tr>
-<td>[Settings TextBox](Create-Mod-Settings#settingstextbox)</td>
+<td>[[Settings TextBox|Create-Mod-Settings#settingstextbox]]</td>
 <tr>
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_UnifiedRaycast">UnifiedRaycast</a></td>
