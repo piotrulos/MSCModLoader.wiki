@@ -1,13 +1,13 @@
 # SerializeSaveFile&lt;T&gt; Method
 
 
-Serialize custom save class to custom file (see example) Call Only in OnSave()
+Serialize custom save class to custom file (see example) Call Only in OnSave
 
 
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#

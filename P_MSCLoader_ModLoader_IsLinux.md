@@ -1,17 +1,17 @@
-# experimental Field
+# IsLinux Property
 
 
-Is this version of ModLoader experimental (this is NOT game experimental branch)
+Is running native Linux executable
 
 
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
-public static readonly bool experimental
+public static bool IsLinux { get; }
 ```
 
 
@@ -22,7 +22,7 @@ View Source</a>
 
 
 
-#### Field Value
+#### Property Value
 Boolean
 
 ## See Also

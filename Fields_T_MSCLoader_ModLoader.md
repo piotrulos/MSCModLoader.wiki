@@ -6,9 +6,6 @@
 ## Fields
 <table>
 <tr>
-<td><a href="F_MSCLoader_ModLoader_experimental">experimental</a></td>
-<td>Is this version of ModLoader experimental (this is NOT game experimental branch)</td></tr>
-<tr>
 <td><a href="F_MSCLoader_ModLoader_MSCLoader_Ver">MSCLoader_Ver</a></td>
 <td>The current version of the ModLoader.</td></tr>
 </table>

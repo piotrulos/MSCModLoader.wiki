@@ -1,4 +1,4 @@
-# SetupFunction Method
+# SetupFunction(Mod.Setup, Action) Method
 
 
 Setup selected function for your mod
@@ -7,7 +7,7 @@ Setup selected function for your mod
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
@@ -33,4 +33,5 @@ View Source</a>
 
 #### Reference
 <a href="T_MSCLoader_Mod">Mod Class</a>  
+<a href="Overload_MSCLoader_Mod_SetupFunction">SetupFunction Overload</a>  
 <a href="N_MSCLoader">MSCLoader Namespace</a>  

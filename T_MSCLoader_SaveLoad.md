@@ -7,7 +7,7 @@ Save and Load Class for gameobject and custom class
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
@@ -65,7 +65,7 @@ View Source</a>
 <td>Serialize custom class under custom ID in Unified save system</td></tr>
 <tr>
 <td><a href="M_MSCLoader_SaveLoad_SerializeSaveFile__1">SerializeSaveFile(T)</a></td>
-<td>Serialize custom save class to custom file (see example) Call Only in OnSave()</td></tr>
+<td>Serialize custom save class to custom file (see example) Call Only in OnSave</td></tr>
 <tr>
 <td><a href="M_MSCLoader_SaveLoad_ValueExists">ValueExists</a></td>
 <td>Check if saved value exists in save file.</td></tr>

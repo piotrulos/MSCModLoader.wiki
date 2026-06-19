@@ -24,6 +24,9 @@
 <td><a href="P_MSCLoader_Mod_Name">Name</a></td>
 <td>The name of mod that will be displayed in settings. (if not set, will be same as ID)</td></tr>
 <tr>
+<td><a href="P_MSCLoader_Mod_SupportedGames">SupportedGames</a></td>
+<td>List of games supported by this mod</td></tr>
+<tr>
 <td><a href="P_MSCLoader_Mod_Version">Version</a></td>
 <td>The current version of the mod. (prefered standard version format: 2, 3 or 4 digits)</td></tr>
 </table>

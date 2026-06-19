@@ -43,7 +43,7 @@
 <td>Serialize custom class under custom ID in Unified save system</td></tr>
 <tr>
 <td><a href="M_MSCLoader_SaveLoad_SerializeSaveFile__1">SerializeSaveFile(T)</a></td>
-<td>Serialize custom save class to custom file (see example) Call Only in OnSave()</td></tr>
+<td>Serialize custom save class to custom file (see example) Call Only in OnSave</td></tr>
 <tr>
 <td><a href="M_MSCLoader_SaveLoad_ValueExists">ValueExists</a></td>
 <td>Check if saved value exists in save file.</td></tr>

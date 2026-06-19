@@ -1,24 +1,19 @@
-# AddHeader(Mod, String) Method
-<blockquote><strong>Remove 'this ,' parameter to switch to new format</strong></blockquote>
+# AddHeader(String, Boolean) Method
 
 
-
-
-Add Header, blue title bar that can be used to separate settings.
+Add Header, that can be used to group keybinds.
 
 
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
-[ObsoleteAttribute("Remove 'this ,' parameter to switch to new format", 
-	true)]
-public static void AddHeader(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
-	string HeaderTitle
+public static <a href="T_MSCLoader_KeybindHeader">KeybindHeader</a> AddHeader(
+	string HeaderTitle,
+	bool collapsedByDefault = false
 )
 ```
 
@@ -31,7 +26,11 @@ View Source</a>
 
 
 #### Parameters
-<dl><dt>  <a href="T_MSCLoader_Mod">Mod</a></dt><dd>Your mod instance</dd><dt>  String</dt><dd>Title of your header</dd></dl>
+<dl><dt>  String</dt><dd>Title of your header</dd><dt>  Boolean  (Optional)</dt><dd>Collapsed by default</dd></dl>
+
+#### Return Value
+<a href="T_MSCLoader_KeybindHeader">KeybindHeader</a>  
+KeybindHeader
 
 ## See Also
 

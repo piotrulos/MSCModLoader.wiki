@@ -7,7 +7,7 @@ Settings Text
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
@@ -15,7 +15,6 @@ public class SettingsText : <a href="T_MSCLoader_ModSetting">ModSetting</a>
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModSetting">ModSetting</a>  →  SettingsText</td></tr>
-<tr><td><strong>Derived</strong></td><td><a href="T_MSCLoader_SettingsDynamicText">MSCLoader.SettingsDynamicText</a></td></tr>
 </table>
 
 

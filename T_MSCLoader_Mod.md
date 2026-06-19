@@ -7,7 +7,7 @@ The base mod class, all mods should have this class.
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
@@ -47,6 +47,9 @@ View Source</a>
 <td><a href="P_MSCLoader_Mod_Name">Name</a></td>
 <td>The name of mod that will be displayed in settings. (if not set, will be same as ID)</td></tr>
 <tr>
+<td><a href="P_MSCLoader_Mod_SupportedGames">SupportedGames</a></td>
+<td>List of games supported by this mod</td></tr>
+<tr>
 <td><a href="P_MSCLoader_Mod_Version">Version</a></td>
 <td>The current version of the mod. (prefered standard version format: 2, 3 or 4 digits)</td></tr>
 </table>
@@ -55,9 +58,12 @@ View Source</a>
 <table>
 <tr>
 <td><a href="M_MSCLoader_Mod_ModSetup">ModSetup</a></td>
-<td>Setup your mod. IMPORTANT! Only SetupFunction() is allowed here</td></tr>
+<td>Setup your mod. IMPORTANT! Only SetupFunction() is allowed here Please disclose AI generated code in Description and AssemblyInfo inside AssemblyTrademark field</td></tr>
 <tr>
-<td><a href="M_MSCLoader_Mod_SetupFunction">SetupFunction</a></td>
+<td><a href="M_MSCLoader_Mod_SetupFunction">SetupFunction(Mod.Setup, Action)</a></td>
+<td>Setup selected function for your mod</td></tr>
+<tr>
+<td><a href="M_MSCLoader_Mod_SetupFunction_1">SetupFunction(Mod.Setup, Action, String)</a></td>
 <td>Setup selected function for your mod</td></tr>
 </table>
 

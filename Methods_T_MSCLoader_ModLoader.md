@@ -12,17 +12,8 @@
 <td><a href="M_MSCLoader_ModLoader_CheckSteam">CheckSteam</a></td>
 <td>Check if steam is present</td></tr>
 <tr>
-<td><a href="M_MSCLoader_ModLoader_GetCurrentScene">GetCurrentScene</a></td>
-<td>Get Current Game Scene<br /><strong>Obsolete</strong> </td></tr>
-<tr>
-<td><a href="M_MSCLoader_ModLoader_GetMod">GetMod</a></td>
-<td>Get Mod class of modID<br /><strong>Obsolete</strong> </td></tr>
-<tr>
 <td><a href="M_MSCLoader_ModLoader_GetModAssetsFolder">GetModAssetsFolder</a></td>
 <td>Mod assets folder, use this if you want load custom content.</td></tr>
-<tr>
-<td><a href="M_MSCLoader_ModLoader_GetModConfigFolder">GetModConfigFolder</a></td>
-<td>[Obsolete] Change to GetModSettingsFolder()<br /><strong>Obsolete</strong> </td></tr>
 <tr>
 <td><a href="M_MSCLoader_ModLoader_GetModSettingsFolder">GetModSettingsFolder</a></td>
 <td>Mod settings folder, use this if you want save something.</td></tr>

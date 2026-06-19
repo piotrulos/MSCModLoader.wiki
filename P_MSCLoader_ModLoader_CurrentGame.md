@@ -1,21 +1,17 @@
-# GetCurrentScene Method
-<blockquote><strong>Use CurrentScene instead</strong></blockquote>
+# CurrentGame Property
 
 
-
-
-Get Current Game Scene
+Get Current Game
 
 
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
-[ObsoleteAttribute("Use CurrentScene instead", true)]
-public static <a href="T_MSCLoader_CurrentScene">CurrentScene</a> GetCurrentScene()
+public static <a href="T_MSCLoader_Game">Game</a> CurrentGame { get; }
 ```
 
 
@@ -27,8 +23,8 @@ View Source</a>
 
 
 #### Return Value
-<a href="T_MSCLoader_CurrentScene">CurrentScene</a>  
-CurrentScene enum
+<a href="T_MSCLoader_Game">Game</a>  
+Game enum
 
 ## See Also
 

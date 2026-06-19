@@ -7,7 +7,7 @@ Add event to PlayMakerFSM
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
@@ -30,7 +30,7 @@ View Source</a>
 
 #### Return Value
 FsmEvent  
-\[Missing &lt;returns&gt; documentation for "M:MSCLoader.PlayMakerExtensions.AddEvent(PlayMakerFSM,System.String)"\]
+FsmEvent
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type PlayMakerFSM. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="https://docs.microsoft.com/dotnet/visual-basic/programming-guide/language-features/procedures/extension-methods" target="_blank" rel="noopener noreferrer">

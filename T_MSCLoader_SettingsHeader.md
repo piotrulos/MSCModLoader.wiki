@@ -7,7 +7,7 @@ Settings Header
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
@@ -15,7 +15,6 @@ public class SettingsHeader : <a href="T_MSCLoader_ModSetting">ModSetting</a>
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModSetting">ModSetting</a>  →  SettingsHeader</td></tr>
-<tr><td><strong>Derived</strong></td><td><a href="T_MSCLoader_SettingsDynamicHeader">MSCLoader.SettingsDynamicHeader</a></td></tr>
 </table>
 
 

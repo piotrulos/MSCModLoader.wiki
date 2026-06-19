@@ -1,24 +1,24 @@
-# FsmInject(GameObject, String, Action) Method
-<blockquote><strong>Please use the other FsmInject extension</strong></blockquote>
+# FsmInject(GameObject, String, String, Action, Boolean, Int32, Boolean) Method
 
 
-
-
-FSM Inject as extension (same as old FsmHook.FsmInject)
+Insert custom Action to the Playmaker
 
 
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
-[ObsoleteAttribute("Please use the other FsmInject extension", true)]
-public static void FsmInject(
-	this GameObject gameObject,
+public static bool FsmInject(
+	this GameObject go,
+	string playmakerName,
 	string stateName,
-	Action hook
+	Action hook,
+	bool everyFrame = false,
+	int index = -1,
+	bool replace = false
 )
 ```
 
@@ -31,7 +31,11 @@ View Source</a>
 
 
 #### Parameters
-<dl><dt>  GameObject</dt><dd>GameObject where to hook</dd><dt>  String</dt><dd>Name of the state</dd><dt>  Action</dt><dd>Your function to hook</dd></dl>
+<dl><dt>  GameObject</dt><dd>Owner gameobject</dd><dt>  String</dt><dd>Target Playmaker name</dd><dt>  String</dt><dd>Target state name</dd><dt>  Action</dt><dd>Action callback</dd><dt>  Boolean  (Optional)</dt><dd>Execute this function every frame while the state is active</dd><dt>  Int32  (Optional)</dt><dd>The index where to insert the action</dd><dt>  Boolean  (Optional)</dt><dd>If true, replaces the action at specified index, otherwise inserts it.</dd></dl>
+
+#### Return Value
+Boolean  
+Whether the injection was successful
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type GameObject. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="https://docs.microsoft.com/dotnet/visual-basic/programming-guide/language-features/procedures/extension-methods" target="_blank" rel="noopener noreferrer">

@@ -7,7 +7,7 @@ Type of Function to setup
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
@@ -47,7 +47,7 @@ View Source</a>
 <tr>
 <td>OnSave</td>
 <td>5</td>
-<td>OnSave - Executed once after game is being saved.</td></tr>
+<td>OnSave - Executed once after game is being saved</td></tr>
 <tr>
 <td>OnGUI</td>
 <td>6</td>
@@ -71,11 +71,11 @@ View Source</a>
 <tr>
 <td>ModSettingsLoaded</td>
 <td>11</td>
-<td>ModSettingsLoaded - Called after saved settings have been loaded from file.</td></tr>
+<td>ModSettingsLoaded - Called after saved settings have been loaded from file or after "Reset Settings to default" is pressed</td></tr>
 <tr>
 <td>ModSettings</td>
 <td>12</td>
-<td>ModSettings - All settings and Keybinds should be created here.</td></tr>
+<td>ModSettings - All settings and Keybinds should be created here</td></tr>
 </table>
 
 ## See Also

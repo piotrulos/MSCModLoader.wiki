@@ -7,7 +7,7 @@ Change title background color
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
@@ -19,7 +19,7 @@ public void SetBackgroundColor(
 
 
 #### Parameters
-<dl><dt>  Color</dt><dd>\[Missing &lt;param name="color"/&gt; documentation for "M:MSCLoader.KeybindHeader.SetBackgroundColor(UnityEngine.Color)"\]</dd></dl>
+<dl><dt>  Color</dt><dd>Color value</dd></dl>
 
 ## See Also
 

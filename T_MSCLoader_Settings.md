@@ -7,7 +7,7 @@ Add simple settings for mods.
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
@@ -105,9 +105,6 @@ View Source</a>
 <tr>
 <td><a href="M_MSCLoader_Settings_EndGroup">EndGroup</a></td>
 <td>End and close previously created group</td></tr>
-<tr>
-<td><a href="M_MSCLoader_Settings_Get">Get</a></td>
-<td>Undocumented crap don't use<br /><strong>Obsolete</strong> </td></tr>
 <tr>
 <td><a href="M_MSCLoader_Settings_HideResetAllButton">HideResetAllButton</a></td>
 <td>Hides "reset all settings to default" button.</td></tr>

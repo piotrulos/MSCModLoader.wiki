@@ -7,7 +7,7 @@ This is main Mod Loader class.
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
@@ -28,8 +28,17 @@ View Source</a>
 ## Properties
 <table>
 <tr>
+<td><a href="P_MSCLoader_ModLoader_CurrentGame">CurrentGame</a></td>
+<td>Get Current Game</td></tr>
+<tr>
 <td><a href="P_MSCLoader_ModLoader_CurrentScene">CurrentScene</a></td>
 <td>Current scene</td></tr>
+<tr>
+<td><a href="P_MSCLoader_ModLoader_IsLinux">IsLinux</a></td>
+<td>Is running native Linux executable</td></tr>
+<tr>
+<td><a href="P_MSCLoader_ModLoader_IsWineOrProton">IsWineOrProton</a></td>
+<td>Is running on Wine or Proton</td></tr>
 <tr>
 <td><a href="P_MSCLoader_ModLoader_LoadedMods">LoadedMods</a></td>
 <td>A list of all loaded mods.</td></tr>
@@ -44,17 +53,8 @@ View Source</a>
 <td><a href="M_MSCLoader_ModLoader_CheckSteam">CheckSteam</a></td>
 <td>Check if steam is present</td></tr>
 <tr>
-<td><a href="M_MSCLoader_ModLoader_GetCurrentScene">GetCurrentScene</a></td>
-<td>Get Current Game Scene<br /><strong>Obsolete</strong> </td></tr>
-<tr>
-<td><a href="M_MSCLoader_ModLoader_GetMod">GetMod</a></td>
-<td>Get Mod class of modID<br /><strong>Obsolete</strong> </td></tr>
-<tr>
 <td><a href="M_MSCLoader_ModLoader_GetModAssetsFolder">GetModAssetsFolder</a></td>
 <td>Mod assets folder, use this if you want load custom content.</td></tr>
-<tr>
-<td><a href="M_MSCLoader_ModLoader_GetModConfigFolder">GetModConfigFolder</a></td>
-<td>[Obsolete] Change to GetModSettingsFolder()<br /><strong>Obsolete</strong> </td></tr>
 <tr>
 <td><a href="M_MSCLoader_ModLoader_GetModSettingsFolder">GetModSettingsFolder</a></td>
 <td>Mod settings folder, use this if you want save something.</td></tr>
@@ -77,9 +77,6 @@ View Source</a>
 
 ## Fields
 <table>
-<tr>
-<td><a href="F_MSCLoader_ModLoader_experimental">experimental</a></td>
-<td>Is this version of ModLoader experimental (this is NOT game experimental branch)</td></tr>
 <tr>
 <td><a href="F_MSCLoader_ModLoader_MSCLoader_Ver">MSCLoader_Ver</a></td>
 <td>The current version of the ModLoader.</td></tr>

@@ -14,9 +14,6 @@
 <td><a href="T_MSCLoader_ExceptionExtensions">ExceptionExtensions</a></td>
 <td>Exception extensions</td></tr>
 <tr>
-<td><a href="T_MSCLoader_FsmHook">FsmHook</a></td>
-<td>Playmaker hook inject method.<br /><strong>Obsolete</strong> </td></tr>
-<tr>
 <td><a href="T_MSCLoader_Keybind">Keybind</a></td>
 <td>Add easily rebindable keybinds.</td></tr>
 <tr>
@@ -33,7 +30,7 @@
 <td>Audio library (play local ".ogg", ".ogv", ".mp3", ".flac", ".wav", ".aiff" files)</td></tr>
 <tr>
 <td><a href="T_MSCLoader_ModAudioStream">ModAudioStream</a></td>
-<td>Audio library (Play online mp3 streams)</td></tr>
+<td>Audio library (Play online "audio/mpeg" streams)</td></tr>
 <tr>
 <td><a href="T_MSCLoader_ModConsole">ModConsole</a></td>
 <td>MSCLoader console related functions.</td></tr>
@@ -58,9 +55,6 @@
 <tr>
 <td><a href="T_MSCLoader_MsgBoxBtn">MsgBoxBtn</a></td>
 <td>MsgBoxBtn class</td></tr>
-<tr>
-<td><a href="T_MSCLoader_OBJLoader">OBJLoader</a></td>
-<td>OBJLoader (obsoloete)</td></tr>
 <tr>
 <td><a href="T_MSCLoader_Playlists">Playlists</a></td>
 <td>Parse playlists files</td></tr>
@@ -94,12 +88,6 @@
 <tr>
 <td><a href="T_MSCLoader_SettingsDropDownList">SettingsDropDownList</a></td>
 <td>Settings DropDown List</td></tr>
-<tr>
-<td><a href="T_MSCLoader_SettingsDynamicHeader">SettingsDynamicHeader</a></td>
-<td>Settings Dynamic Header<br /><strong>Obsolete</strong> </td></tr>
-<tr>
-<td><a href="T_MSCLoader_SettingsDynamicText">SettingsDynamicText</a></td>
-<td>Settings Dynamic Text<br /><strong>Obsolete</strong> </td></tr>
 <tr>
 <td><a href="T_MSCLoader_SettingsGroupLayout">SettingsGroupLayout</a></td>
 <td>Settings Horizontal/Vertical Group</td></tr>

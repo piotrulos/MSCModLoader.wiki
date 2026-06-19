@@ -7,7 +7,7 @@ Gets a FsmStateAction from the FsmState
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
@@ -31,11 +31,11 @@ View Source</a>
 <dl><dt>  FsmState</dt><dd>FsmState</dd><dt>  Int32</dt><dd>index in state array</dd></dl>
 
 #### Type Parameters
-<dl><dt /><dd>\[Missing &lt;typeparam name="T"/&gt; documentation for "M:MSCLoader.PlayMakerExtensions.GetAction``1(HutongGames.PlayMaker.FsmState,System.Int32)"\]</dd></dl>
+<dl><dt /><dd>FsmStateAction Action type</dd></dl>
 
 #### Return Value
 T  
-\[Missing &lt;returns&gt; documentation for "M:MSCLoader.PlayMakerExtensions.GetAction``1(HutongGames.PlayMaker.FsmState,System.Int32)"\]
+FsmStateAction
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type FsmState. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="https://docs.microsoft.com/dotnet/visual-basic/programming-guide/language-features/procedures/extension-methods" target="_blank" rel="noopener noreferrer">

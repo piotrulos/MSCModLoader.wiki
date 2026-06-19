@@ -7,7 +7,7 @@ List of supported games
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
@@ -26,6 +26,10 @@ public enum Game
 <td>MyWinterCar</td>
 <td>2</td>
 <td>Designed for My Winter Car</td></tr>
+<tr>
+<td>MySummerCar_And_MyWinterCar</td>
+<td>3</td>
+<td>Designed for both My Summer Car and My Winter Car</td></tr>
 </table>
 
 ## See Also

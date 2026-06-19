@@ -7,7 +7,7 @@ Insert custom Action to the Playmaker
 
 ## Definition
 **Namespace:** <a href="N_MSCLoader">MSCLoader</a>  
-**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.0.388
+**Assembly:** MSCLoader (in MSCLoader.dll) Version: 1.4.2.410
 
 **C#**
 ``` C#
@@ -34,7 +34,7 @@ View Source</a>
 <dl><dt>  PlayMakerFSM</dt><dd>Target Playmaker</dd><dt>  String</dt><dd>Target state name</dd><dt>  T</dt><dd>Custom FsmStateAction</dd><dt>  Int32  (Optional)</dt><dd>The index where to insert the action</dd><dt>  Boolean  (Optional)</dt><dd>If true, replaces the action at specified index, otherwise inserts it.</dd></dl>
 
 #### Type Parameters
-<dl><dt /><dd>\[Missing &lt;typeparam name="T"/&gt; documentation for "M:MSCLoader.PlayMakerExtensions.FsmInject``1(PlayMakerFSM,System.String,``0,System.Int32,System.Boolean)"\]</dd></dl>
+<dl><dt /><dd>FsmStateAction Action type</dd></dl>
 
 #### Return Value
 Boolean  
