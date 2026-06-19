@@ -11,7 +11,7 @@ Create Settings Group, you can group settings to easily toggle visibility of mul
 
 **C#**
 ``` C#
-public <a href="T_MSCLoader_SettingsGroupLayout">SettingsGroupLayout</a> CreateGroup(
+public SettingsGroupLayout CreateGroup(
 	bool isHorizontal = false,
 	bool visibleByDefault = true
 )

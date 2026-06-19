@@ -11,7 +11,7 @@ Add Text Area where user can type any multiline text (string value returns on co
 
 **C#**
 ``` C#
-public <a href="T_MSCLoader_SettingsTextArea">SettingsTextArea</a> AddTextArea(
+public SettingsTextArea AddTextArea(
 	string settingID,
 	string name,
 	string value,

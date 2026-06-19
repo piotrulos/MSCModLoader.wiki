@@ -11,7 +11,7 @@ Add DropDown List
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_SettingsDropDownList">SettingsDropDownList</a> AddDropDownList(
+public static SettingsDropDownList AddDropDownList(
 	string settingID,
 	string name,
 	string[] arrayOfItems,

@@ -11,7 +11,7 @@ Create Popup Setting Window
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_PopupSetting">PopupSetting</a> CreatePopupSetting(
+public static PopupSetting CreatePopupSetting(
 	string title,
 	string submitButtonText
 )

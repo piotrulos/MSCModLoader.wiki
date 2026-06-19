@@ -12,7 +12,7 @@ Write Dictionary to save file
 **C#**
 ``` C#
 public static void WriteValue<TKey, TValue>(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	string valueID,
 	Dictionary<TKey, TValue> value
 )

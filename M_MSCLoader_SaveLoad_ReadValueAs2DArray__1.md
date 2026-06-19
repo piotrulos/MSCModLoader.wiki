@@ -12,7 +12,7 @@ Read saved value as 2D Array
 **C#**
 ``` C#
 public static T[,] ReadValueAs2DArray<T>(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	string valueID
 )
 

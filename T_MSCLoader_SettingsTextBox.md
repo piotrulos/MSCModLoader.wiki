@@ -11,7 +11,7 @@ Settings TextBox
 
 **C#**
 ``` C#
-public class SettingsTextBox : <a href="T_MSCLoader_ModSetting">ModSetting</a>
+public class SettingsTextBox : ModSetting
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModSetting">ModSetting</a>  →  SettingsTextBox</td></tr>

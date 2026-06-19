@@ -12,7 +12,7 @@ Check if saved value exists in save file.
 **C#**
 ``` C#
 public static bool ValueExists(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	string valueID
 )
 ```

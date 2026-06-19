@@ -12,7 +12,7 @@ Mod settings folder, use this if you want save something.
 **C#**
 ``` C#
 public static string GetModSettingsFolder(
-	<a href="T_MSCLoader_Mod">Mod</a> mod
+	Mod mod
 )
 ```
 

@@ -11,7 +11,7 @@ List of games supported by this mod
 
 **C#**
 ``` C#
-public virtual <a href="T_MSCLoader_Game">Game</a> SupportedGames { get; }
+public virtual Game SupportedGames { get; }
 ```
 
 

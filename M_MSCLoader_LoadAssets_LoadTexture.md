@@ -12,7 +12,7 @@ Load texture (*.dds, *.jpg, *.png, *.tga) from mod assets folder
 **C#**
 ``` C#
 public static Texture2D LoadTexture(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	string fileName,
 	bool normalMap = false
 )

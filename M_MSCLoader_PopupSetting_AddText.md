@@ -11,7 +11,7 @@ Add just a text (doesn't return anything on confirm)
 
 **C#**
 ``` C#
-public <a href="T_MSCLoader_SettingsText">SettingsText</a> AddText(
+public SettingsText AddText(
 	string text,
 	bool visibleByDefault = true
 )

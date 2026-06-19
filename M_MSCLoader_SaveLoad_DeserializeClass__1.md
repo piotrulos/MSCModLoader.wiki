@@ -12,7 +12,7 @@ Deserialize custom class from Unified save system
 **C#**
 ``` C#
 public static T DeserializeClass<T>(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	string valueID,
 	bool encrypted = false
 )

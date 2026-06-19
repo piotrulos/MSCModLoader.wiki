@@ -11,7 +11,7 @@ Keybind Header
 
 **C#**
 ``` C#
-public class KeybindHeader : <a href="T_MSCLoader_ModKeybind">ModKeybind</a>
+public class KeybindHeader : ModKeybind
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModKeybind">ModKeybind</a>  →  KeybindHeader</td></tr>

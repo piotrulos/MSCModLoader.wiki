@@ -11,7 +11,7 @@ Add Integer Slider to settings menu
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_SettingsSliderInt">SettingsSliderInt</a> AddSlider(
+public static SettingsSliderInt AddSlider(
 	string settingID,
 	string name,
 	int minValue,

@@ -12,7 +12,7 @@ Read saved value as Dictionary
 **C#**
 ``` C#
 public static Dictionary<TKey, TValue> ReadValueAsDictionary<TKey, TValue>(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	string valueID
 )
 

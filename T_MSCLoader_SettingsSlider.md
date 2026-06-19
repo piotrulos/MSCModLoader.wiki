@@ -11,7 +11,7 @@ Settings Slider
 
 **C#**
 ``` C#
-public class SettingsSlider : <a href="T_MSCLoader_ModSetting">ModSetting</a>
+public class SettingsSlider : ModSetting
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModSetting">ModSetting</a>  →  SettingsSlider</td></tr>

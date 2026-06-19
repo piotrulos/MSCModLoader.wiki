@@ -14,8 +14,8 @@ Show Custom message, you can create MessageBox with custom buttons using CreateM
 public static void ShowCustomMessage(
 	string message,
 	string title,
-	<a href="T_MSCLoader_MsgBoxBtn">MsgBoxBtn</a>[] buttons,
-	<a href="T_MSCLoader_MsgBoxBtn">MsgBoxBtn</a>[] buttons2
+	MsgBoxBtn[] buttons,
+	MsgBoxBtn[] buttons2
 )
 ```
 

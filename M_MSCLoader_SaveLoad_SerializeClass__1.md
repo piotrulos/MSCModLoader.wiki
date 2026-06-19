@@ -12,7 +12,7 @@ Serialize custom class under custom ID in Unified save system
 **C#**
 ``` C#
 public static void SerializeClass<T>(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	T saveDataClass,
 	string valueID,
 	bool encrypt = false

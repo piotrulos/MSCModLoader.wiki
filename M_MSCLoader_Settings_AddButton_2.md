@@ -11,12 +11,12 @@ Add button that can execute function.
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_SettingsButton">SettingsButton</a> AddButton(
+public static SettingsButton AddButton(
 	string name,
 	Action onClick,
 	Color btnColor,
 	Color buttonTextColor,
-	<a href="T_MSCLoader_SettingsButton_ButtonIcon">SettingsButton.ButtonIcon</a> predefinedIcon,
+	SettingsButton.ButtonIcon predefinedIcon,
 	bool visibleByDefault = true
 )
 ```

@@ -11,7 +11,7 @@ Add Slider to popup menu (float value returns on confirm)
 
 **C#**
 ``` C#
-public <a href="T_MSCLoader_SettingsSlider">SettingsSlider</a> AddSlider(
+public SettingsSlider AddSlider(
 	string settingID,
 	string name,
 	float minValue,

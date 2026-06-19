@@ -12,7 +12,7 @@ Delete value from Mods.txt (if exists)
 **C#**
 ``` C#
 public static void DeleteValue(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	string valueID
 )
 ```

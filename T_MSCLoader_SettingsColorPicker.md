@@ -11,7 +11,7 @@ Settings Color Picker
 
 **C#**
 ``` C#
-public class SettingsColorPicker : <a href="T_MSCLoader_ModSetting">ModSetting</a>
+public class SettingsColorPicker : ModSetting
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModSetting">ModSetting</a>  →  SettingsColorPicker</td></tr>

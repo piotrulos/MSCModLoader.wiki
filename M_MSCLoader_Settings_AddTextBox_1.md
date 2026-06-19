@@ -11,7 +11,7 @@ Add TextBox where user can type any text
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_SettingsTextBox">SettingsTextBox</a> AddTextBox(
+public static SettingsTextBox AddTextBox(
 	string settingID,
 	string name,
 	string value,

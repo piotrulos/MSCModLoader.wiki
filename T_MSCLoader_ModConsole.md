@@ -11,7 +11,7 @@ MSCLoader console related functions.
 
 **C#**
 ``` C#
-public class ModConsole : <a href="T_MSCLoader_Mod">Mod</a>
+public class ModConsole : Mod
 ```
 
 

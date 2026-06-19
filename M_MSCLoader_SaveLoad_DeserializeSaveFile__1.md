@@ -12,7 +12,7 @@ Deserialize custom save class to custom file (see example)
 **C#**
 ``` C#
 public static T DeserializeSaveFile<T>(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	string fileName
 )
 where T : new()

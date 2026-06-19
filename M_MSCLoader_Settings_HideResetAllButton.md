@@ -12,7 +12,7 @@ Hides "reset all settings to default" button.
 **C#**
 ``` C#
 public static void HideResetAllButton(
-	<a href="T_MSCLoader_Mod">Mod</a> mod
+	Mod mod
 )
 ```
 

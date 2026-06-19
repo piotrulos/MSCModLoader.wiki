@@ -12,7 +12,7 @@ Mod assets folder, use this if you want load custom content.
 **C#**
 ``` C#
 public static string GetModAssetsFolder(
-	<a href="T_MSCLoader_Mod">Mod</a> mod
+	Mod mod
 )
 ```
 

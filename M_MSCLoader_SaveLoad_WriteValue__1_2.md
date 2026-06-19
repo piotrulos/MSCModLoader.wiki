@@ -12,7 +12,7 @@ Write Queue to save file
 **C#**
 ``` C#
 public static void WriteValue<T>(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	string valueID,
 	Queue<T> value
 )

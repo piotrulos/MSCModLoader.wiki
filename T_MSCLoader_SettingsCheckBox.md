@@ -11,7 +11,7 @@ Settings checkbox
 
 **C#**
 ``` C#
-public class SettingsCheckBox : <a href="T_MSCLoader_ModSetting">ModSetting</a>
+public class SettingsCheckBox : ModSetting
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModSetting">ModSetting</a>  →  SettingsCheckBox</td></tr>

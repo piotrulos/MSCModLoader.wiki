@@ -12,7 +12,7 @@ Serialize custom save class to custom file (see example) Call Only in OnSave
 **C#**
 ``` C#
 public static void SerializeSaveFile<T>(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	T saveDataClass,
 	string fileName
 )

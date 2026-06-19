@@ -12,7 +12,7 @@ Read saved value as HashSet
 **C#**
 ``` C#
 public static HashSet<T> ReadValueAsHashSet<T>(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	string valueID
 )
 

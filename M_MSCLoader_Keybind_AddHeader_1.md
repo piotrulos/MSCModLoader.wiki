@@ -11,7 +11,7 @@ Add Header, that can be used to group keybinds..
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_KeybindHeader">KeybindHeader</a> AddHeader(
+public static KeybindHeader AddHeader(
 	string HeaderTitle,
 	Color backgroundColor,
 	Color textColor,

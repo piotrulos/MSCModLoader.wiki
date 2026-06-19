@@ -11,7 +11,7 @@ Add Integer Slider to popup menu (int value returns on confirm)
 
 **C#**
 ``` C#
-public <a href="T_MSCLoader_SettingsSliderInt">SettingsSliderInt</a> AddSlider(
+public SettingsSliderInt AddSlider(
 	string settingID,
 	string name,
 	int minValue,

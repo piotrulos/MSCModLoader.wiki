@@ -11,7 +11,7 @@ Add Slider to settings menu
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_SettingsSlider">SettingsSlider</a> AddSlider(
+public static SettingsSlider AddSlider(
 	string settingID,
 	string name,
 	float minValue,

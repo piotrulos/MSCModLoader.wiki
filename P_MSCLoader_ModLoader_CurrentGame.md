@@ -11,7 +11,7 @@ Get Current Game
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_Game">Game</a> CurrentGame { get; }
+public static Game CurrentGame { get; }
 ```
 
 

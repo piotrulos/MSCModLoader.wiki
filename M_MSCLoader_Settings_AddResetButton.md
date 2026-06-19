@@ -11,9 +11,9 @@ Add custom reset to default button
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_SettingsResetButton">SettingsResetButton</a> AddResetButton(
+public static SettingsResetButton AddResetButton(
 	string name,
-	<a href="T_MSCLoader_ModSetting">ModSetting</a>[] sets
+	ModSetting[] sets
 )
 ```
 

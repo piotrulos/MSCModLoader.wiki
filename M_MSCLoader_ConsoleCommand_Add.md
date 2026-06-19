@@ -12,7 +12,7 @@ Adds a console command.
 **C#**
 ``` C#
 public static void Add(
-	<a href="T_MSCLoader_ConsoleCommand">ConsoleCommand</a> cmd
+	ConsoleCommand cmd
 )
 ```
 

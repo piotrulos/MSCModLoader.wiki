@@ -12,7 +12,7 @@ Read saved value as Queue
 **C#**
 ``` C#
 public static Queue<T> ReadValueAsQueue<T>(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	string valueID
 )
 

@@ -12,7 +12,7 @@ Loads assetbundle from Assets folder
 **C#**
 ``` C#
 public static AssetBundle LoadBundle(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	string bundleName
 )
 ```

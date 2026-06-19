@@ -11,7 +11,7 @@ Add DropDown List to popup menu (int [array index] value returns on confirm)
 
 **C#**
 ``` C#
-public <a href="T_MSCLoader_SettingsDropDownList">SettingsDropDownList</a> AddDropDownList(
+public SettingsDropDownList AddDropDownList(
 	string settingID,
 	string name,
 	string[] arrayOfItems,

@@ -11,7 +11,7 @@ Settings TextArea
 
 **C#**
 ``` C#
-public class SettingsTextArea : <a href="T_MSCLoader_ModSetting">ModSetting</a>
+public class SettingsTextArea : ModSetting
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModSetting">ModSetting</a>  →  SettingsTextArea</td></tr>

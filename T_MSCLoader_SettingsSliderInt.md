@@ -11,7 +11,7 @@ Integer version of Settings Slider
 
 **C#**
 ``` C#
-public class SettingsSliderInt : <a href="T_MSCLoader_ModSetting">ModSetting</a>
+public class SettingsSliderInt : ModSetting
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModSetting">ModSetting</a>  →  SettingsSliderInt</td></tr>

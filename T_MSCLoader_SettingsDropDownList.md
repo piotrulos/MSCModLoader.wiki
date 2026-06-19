@@ -11,7 +11,7 @@ Settings DropDown List
 
 **C#**
 ``` C#
-public class SettingsDropDownList : <a href="T_MSCLoader_ModSetting">ModSetting</a>
+public class SettingsDropDownList : ModSetting
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModSetting">ModSetting</a>  →  SettingsDropDownList</td></tr>

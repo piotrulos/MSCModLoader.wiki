@@ -11,7 +11,7 @@ Settings Button
 
 **C#**
 ``` C#
-public class SettingsButton : <a href="T_MSCLoader_ModSetting">ModSetting</a>
+public class SettingsButton : ModSetting
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModSetting">ModSetting</a>  →  SettingsButton</td></tr>

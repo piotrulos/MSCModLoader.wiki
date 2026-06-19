@@ -11,7 +11,7 @@ Settings Header
 
 **C#**
 ``` C#
-public class SettingsHeader : <a href="T_MSCLoader_ModSetting">ModSetting</a>
+public class SettingsHeader : ModSetting
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModSetting">ModSetting</a>  →  SettingsHeader</td></tr>

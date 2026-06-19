@@ -12,7 +12,7 @@ Read saved value
 **C#**
 ``` C#
 public static T ReadValue<T>(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	string valueID
 )
 

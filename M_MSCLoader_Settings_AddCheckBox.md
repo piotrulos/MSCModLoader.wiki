@@ -11,7 +11,7 @@ Add checkbox to settings menu Can execute action when its value is changed.
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_SettingsCheckBox">SettingsCheckBox</a> AddCheckBox(
+public static SettingsCheckBox AddCheckBox(
 	string settingID,
 	string name,
 	bool value = false,

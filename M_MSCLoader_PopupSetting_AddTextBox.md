@@ -11,7 +11,7 @@ Add TextBox where user can type any text (string value returns on confirm)
 
 **C#**
 ``` C#
-public <a href="T_MSCLoader_SettingsTextBox">SettingsTextBox</a> AddTextBox(
+public SettingsTextBox AddTextBox(
 	string settingID,
 	string name,
 	string value,

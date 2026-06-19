@@ -12,7 +12,7 @@ Add Reset button to reset your mod's save file (only works when using unified sa
 **C#**
 ``` C#
 public static void AddSaveResetButton(
-	<a href="T_MSCLoader_Mod">Mod</a> mod
+	Mod mod
 )
 ```
 

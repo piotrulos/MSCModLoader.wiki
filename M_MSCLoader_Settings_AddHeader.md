@@ -11,7 +11,7 @@ Add Header, header groups settings together
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_SettingsHeader">SettingsHeader</a> AddHeader(
+public static SettingsHeader AddHeader(
 	string HeaderTitle,
 	bool collapsedByDefault = false,
 	bool visibleByDefault = true

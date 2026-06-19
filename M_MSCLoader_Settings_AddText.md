@@ -11,7 +11,7 @@ Add just a text
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_SettingsText">SettingsText</a> AddText(
+public static SettingsText AddText(
 	string text,
 	bool visibleByDefault = true
 )

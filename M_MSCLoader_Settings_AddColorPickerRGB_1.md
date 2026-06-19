@@ -11,7 +11,7 @@ Add Color Picker with RGB sliders
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_SettingsColorPicker">SettingsColorPicker</a> AddColorPickerRGB(
+public static SettingsColorPicker AddColorPickerRGB(
 	string settingID,
 	string name,
 	Color32 defaultColor,

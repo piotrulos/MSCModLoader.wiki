@@ -11,7 +11,7 @@ Add checkbox group (radio buttons) to settings menu Can execute action when its 
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_SettingsCheckBoxGroup">SettingsCheckBoxGroup</a> AddCheckBoxGroup(
+public static SettingsCheckBoxGroup AddCheckBoxGroup(
 	string settingID,
 	string name,
 	bool value = false,

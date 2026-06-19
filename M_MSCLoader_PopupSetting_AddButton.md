@@ -11,10 +11,10 @@ Add button to popup menu (doesn't return anything on confirm)
 
 **C#**
 ``` C#
-public <a href="T_MSCLoader_SettingsButton">SettingsButton</a> AddButton(
+public SettingsButton AddButton(
 	string name,
 	Action onClick,
-	<a href="T_MSCLoader_SettingsButton_ButtonIcon">SettingsButton.ButtonIcon</a> predefinedIcon = <a href="T_MSCLoader_SettingsButton_ButtonIcon">SettingsButton.ButtonIcon</a>.None,
+	SettingsButton.ButtonIcon predefinedIcon = SettingsButton.ButtonIcon.None,
 	bool visibleByDefault = true
 )
 ```

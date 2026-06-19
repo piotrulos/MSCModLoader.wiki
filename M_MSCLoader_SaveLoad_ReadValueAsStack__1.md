@@ -12,7 +12,7 @@ Read saved value as Stack
 **C#**
 ``` C#
 public static Stack<T> ReadValueAsStack<T>(
-	<a href="T_MSCLoader_Mod">Mod</a> mod,
+	Mod mod,
 	string valueID
 )
 

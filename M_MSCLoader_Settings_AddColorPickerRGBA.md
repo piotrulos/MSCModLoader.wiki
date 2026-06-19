@@ -11,7 +11,7 @@ Add Color Picker with RGBA sliders
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_SettingsColorPicker">SettingsColorPicker</a> AddColorPickerRGBA(
+public static SettingsColorPicker AddColorPickerRGBA(
 	string settingID,
 	string name,
 	Action OnColorChanged = null,

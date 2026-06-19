@@ -11,7 +11,7 @@ Add a keybind with modifier.
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_SettingsKeybind">SettingsKeybind</a> Add(
+public static SettingsKeybind Add(
 	string id,
 	string name,
 	KeyCode key,

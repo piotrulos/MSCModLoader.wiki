@@ -12,7 +12,7 @@ Setup selected function for your mod
 **C#**
 ``` C#
 public void SetupFunction(
-	<a href="T_MSCLoader_Mod_Setup">Mod.Setup</a> functionType,
+	Mod.Setup functionType,
 	Action function,
 	string customStatusText
 )

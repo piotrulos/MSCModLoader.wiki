@@ -11,7 +11,7 @@ Create Message Box Button for ShowCustomMessage(...);
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_MsgBoxBtn">MsgBoxBtn</a> CreateMessageBoxBtn(
+public static MsgBoxBtn CreateMessageBoxBtn(
 	string ButtonText,
 	Action ifClicked = null,
 	bool noClosing = false

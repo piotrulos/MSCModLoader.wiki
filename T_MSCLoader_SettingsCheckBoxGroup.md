@@ -11,7 +11,7 @@ CheckBox group (aka radio button)
 
 **C#**
 ``` C#
-public class SettingsCheckBoxGroup : <a href="T_MSCLoader_ModSetting">ModSetting</a>
+public class SettingsCheckBoxGroup : ModSetting
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModSetting">ModSetting</a>  →  SettingsCheckBoxGroup</td></tr>

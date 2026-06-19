@@ -11,7 +11,7 @@ Add checkbox to popup menu (bool value returns on confirm)
 
 **C#**
 ``` C#
-public <a href="T_MSCLoader_SettingsCheckBox">SettingsCheckBox</a> AddCheckBox(
+public SettingsCheckBox AddCheckBox(
 	string settingID,
 	string name,
 	bool value = false,

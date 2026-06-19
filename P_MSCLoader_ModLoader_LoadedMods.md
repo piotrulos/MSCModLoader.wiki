@@ -11,7 +11,7 @@ A list of all loaded mods.
 
 **C#**
 ``` C#
-public static List<<a href="T_MSCLoader_Mod">Mod</a>> LoadedMods { get; }
+public static List<Mod> LoadedMods { get; }
 ```
 
 

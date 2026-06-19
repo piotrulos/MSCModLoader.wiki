@@ -11,7 +11,7 @@ Current scene
 
 **C#**
 ``` C#
-public static <a href="T_MSCLoader_CurrentScene">CurrentScene</a> CurrentScene { get; }
+public static CurrentScene CurrentScene { get; }
 ```
 
 

@@ -11,7 +11,7 @@ Keybind
 
 **C#**
 ``` C#
-public class SettingsKeybind : <a href="T_MSCLoader_ModKeybind">ModKeybind</a>
+public class SettingsKeybind : ModKeybind
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td>Object  →  <a href="T_MSCLoader_ModKeybind">ModKeybind</a>  →  SettingsKeybind</td></tr>
