@@ -147,12 +147,12 @@
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SettingsDropDownList">SettingsDropDownList</a></td>
 <td>Settings DropDown List</td>
-<td></td></tr>
+<td>[[Settings DropDownList|Create-Mod-Settings#settingsdropdownlist]] </td></tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SettingsGroupLayout">SettingsGroupLayout</a></td>
 <td>Settings Horizontal/Vertical Group</td>
-<td>[[Settings DropDownList|Create-Mod-Settings#settingsdropdownlist]] </td></tr>
+<td>[[Groups and layouts|Text alignment and layout groups for settings]]</td></tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SettingsHeader">SettingsHeader</a></td>
