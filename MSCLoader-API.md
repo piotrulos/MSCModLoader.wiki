@@ -27,12 +27,12 @@
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_Keybind">Keybind</a></td>
 <td>Add easily rebindable keybinds.</td>
-<td></td></tr>
+<td>[[Create Keybinding in Settings]]</td></tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_KeybindHeader">KeybindHeader</a></td>
 <td>Keybind Header</td>
-<td></td></tr>
+<td>[[Create Keybinding in Settings]]</td></tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_LoadAssets">LoadAssets</a></td>
@@ -62,7 +62,7 @@
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_ModKeybind">ModKeybind</a></td>
 <td>Mod Setting base class</td>
-<td></td></tr>
+<td>[[Create Keybinding in Settings]]</td></tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_ModLoader">ModLoader</a></td>
