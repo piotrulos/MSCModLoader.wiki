@@ -72,7 +72,7 @@
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_ModSetting">ModSetting</a></td>
 <td>Mod Setting base class</td>
-<td></td></tr>
+<td>[[Create Mod Settings]]</td></tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_ModUI">ModUI</a></td>
