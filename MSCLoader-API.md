@@ -162,7 +162,7 @@
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SettingsKeybind">SettingsKeybind</a></td>
 <td>Keybind</td>
-<td></td></tr>
+<td>[[Create Keybinding in Settings]]</td></tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SettingsResetButton">SettingsResetButton</a></td>
