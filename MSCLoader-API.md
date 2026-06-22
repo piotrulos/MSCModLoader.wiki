@@ -112,7 +112,7 @@
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_PopupSetting">PopupSetting</a></td>
 <td>Popup Setting Window</td>
-<td></td></tr>
+<td>[[Popup Settings Window]]</td></tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_SaveLoad">SaveLoad</a></td>
@@ -197,7 +197,7 @@
 <td><img src="https://raw.githubusercontent.com/wiki/piotrulos/MSCModLoader/media/Class.png" /></td>
 <td><a href="T_MSCLoader_UnifiedRaycast">UnifiedRaycast</a></td>
 <td>Unified Raycast, use this to get interaction raycast results</td>
-<td></td></tr>
+<td>[[Unified Raycast]]</td></tr>
 </table>
 
 ## Enumerations
