@@ -1,6 +1,6 @@
 My Summer Car uses prototyping tool called [PlayMaker](http://my-summer-car.ovh/playmaker/), here are all known global variables and events.
 
-Date updated: **03.01.2026** 
+Date updated: **08.10.2026** 
 
 # Variables
 
@@ -8,6 +8,7 @@ Date updated: **03.01.2026**
 * **[FsmFloat]** `BoltScrewDistance`
 * **[FsmFloat]** `BoltingSpeed`
 * **[FsmFloat]** `CarMass`
+* **[FsmFloat]** `CarTurnsignalTolerance`
 * **[FsmFloat]** `ClockHours`
 * **[FsmFloat]** `ClockMinutes`
 * **[FsmFloat]** `ClutchWear`
@@ -25,6 +26,7 @@ Date updated: **03.01.2026**
 * **[FsmFloat]** `Fuel`
 * **[FsmFloat]** `GameVolume`
 * **[FsmFloat]** `GlobalTime`
+* **[FsmFloat]** `GlobalTimeScale`
 * **[FsmFloat]** `HouseElectricityKWH`
 * **[FsmFloat]** `HouseElectricityKWH2`
 * **[FsmFloat]** `InitateWait`
@@ -136,7 +138,9 @@ Date updated: **03.01.2026**
 * **[FsmBool]** `PlayerWanted`
 * **[FsmBool]** `RallyDay`
 * **[FsmBool]** `RallyPlayerOnStage`
+* **[FsmBool]** `RallyStageOccupied`
 * **[FsmBool]** `RallyTV`
+* **[FsmBool]** `RepairMode`
 * **[FsmBool]** `SongImported`
 * **[FsmBool]** `TrafficReset`
 * **[FsmString]** `GUIgear`
@@ -172,6 +176,7 @@ Date updated: **03.01.2026**
 * **[FsmVector3]** `PlayerDir`
 * **[FsmVector3]** `PlayerVelocity`
 * **[FsmGameObject]** `AssemblyDatabase`
+* **[FsmGameObject]** `AssemblyDatabaseOther`
 * **[FsmGameObject]** `AssemblyPart`
 * **[FsmGameObject]** `AssemblyPoint`
 * **[FsmGameObject]** `BodyBootlid`
@@ -216,6 +221,7 @@ Date updated: **03.01.2026**
 * **[FsmMaterial]** `CarLightsOff`
 * **[FsmMaterial]** `CarLightsOn`
 * **[FsmTexture]** `CarCustomPaint`
+
          
 
 # Events   
@@ -322,4 +328,5 @@ Date updated: **03.01.2026**
 # Change Log
 | date | info |
 |------|------|
+|**08.10.2026**|Updated variable list for recent version|
 |**03.01.2026**|Dump from My Winter Car|
