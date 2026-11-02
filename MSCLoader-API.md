@@ -6,6 +6,9 @@
 > [!IMPORTANT] 
 > In <a href="M_MSCLoader_Mod_ModSetup">ModSetup()</a> only <a href="M_MSCLoader_Mod_SetupFunction">SetupFunction()</a> is allowed, this is designed to only setup Mod class. Do not execute other code inside ModSetup(), follow strictly [[Order of execution in mod class]] otherwise you will break other mods or even loader itself (DO NOT guess how stuff work, read documentation and [ask questions](https://github.com/piotrulos/MSCModLoader/discussions/categories/help-me) if you don't know the answer)
 
+> [!WARNING] 
+> **DO NOT!** use contstructors in Mod class, it breaks the proper execution lifecycle of mods    
+ 
 ## Classes
 > [!WARNING] 
 > **DO NOT!** use harmony to patch playmaker actions, since this breaks entire state machine. Please learn and use <a href=T_MSCLoader_PlayMakerExtensions>PlayMakerExtensions</a> instead!   
