@@ -42,4 +42,4 @@ Examples and documentantion for features added in versions 1.3.x
 * [[Popup settings window]]
 * [[Unified Raycast]]
 ## MSC Core Library
-(TBD)
+* [MSC Core Library](https://github.com/piotrulos/MSCCoreLibrary/wiki)
