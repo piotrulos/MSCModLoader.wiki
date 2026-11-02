@@ -15,6 +15,7 @@ Welcome to the MSCLoader wiki!
 * [[Enable DevMode to help with debugging]]
 * [[Uploading and creating Self update feature for your mod or reference]]
 * [[How to create and use Asset Bundles]]
+* [[Order of execution in mod class]]
 
 ## MSC Specific Stuff
 * [[All Playmaker Global Variables and Events]]
