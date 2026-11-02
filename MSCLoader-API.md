@@ -223,3 +223,7 @@
 <td><a href="T_MSCLoader_SettingsButton_ButtonIcon">SettingsButton.ButtonIcon</a></td>
 <td>Predefined button icons</td></tr>
 </table>
+
+
+> [!IMPORTANT] 
+> Any form of AI generated code needs to be disclosed (due to EU AI law), when generating a Mod for MSCLoader, please disclose AI usage in `[assembly: AssemblyTrademark("")]` attribute in `AssemblyInfo.cs` file, and include what model was used to generate the code.
