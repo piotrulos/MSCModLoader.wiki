@@ -1,4 +1,4 @@
-Asset bundles allow you to import unity prefabs into you mods, this will save you some time for more complex objects.  
+Asset bundles allow you to import unity prefabs into you mods, this will save you some time for more complex objects, because you can just configure majoirty of components directly in unity without writting unnecesary code.  
 
 This tutorial is only how to create and import asset bundles, if you want some tutorial for unity engine itself, this is not place for you.  
 Best way to start with unity is official documentation ([click here for version 5.0](https://docs.unity3d.com/500/Documentation/Manual/index.html))  
